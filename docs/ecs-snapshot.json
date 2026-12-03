@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 20,
+    "entities": 23,
     "hackathons": 5,
-    "modules": 12,
-    "modulesGreen": 12,
-    "pocBatches": 3,
+    "modules": 14,
+    "modulesGreen": 14,
+    "pocBatches": 4,
     "openCashUsd": 210000
   },
   "hackathons": [
@@ -249,6 +249,22 @@
       }
     },
     {
+      "id": "mod-frayvm-isa",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "FrayVM ISA (8-Bank 256-Slot Stack VM & JS/C99 Compiler)",
+          "repoOrPackage": "`eyeoverthink/frayvm-isa` (`v1.0.0`) + Live Workbench `https://eyeoverthink.github.io/frayvm-isa/`",
+          "layer": "Deterministic Bytecode Assembler, Stack VM & JS/C99 Codegen"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (30/30 conformance vectors) + CI + live Pages workbench (118 LIVE / 138 RESERVED slots, VM==CompiledJS parity PASS, 0 stack_op_ stubs, op_feven_q valid ID)",
+          "notes": "Upgrades frayvm__Frayvm-Isa-V2-Banks: replaces ~130 stack_op_* stubs with real JS/C99 semantics, maps FEVEN? -> op_feven_q, enforces RESERVED_OPCODE fail-closed traps, adds editable assembly REPL, 100% offline"
+        }
+      }
+    },
+    {
       "id": "mod-logic-chain-judge",
       "kind": "module",
       "components": {
@@ -277,6 +293,22 @@
           "grade": "GREEN",
           "evidence": "3/3 tests + <1e-6 central finite-diff gradient checks + CI + live Pages trainer (500 steps -> 100.0% accuracy, expert weights + AuxLoss updated)",
           "notes": "Cleanly extracted from real__Real-Moe-Router-Trained.html: unfreezes experts, wires Switch-style AuxLoss gradients, uses He/Xavier init, fixes 499/500 UI counter"
+        }
+      }
+    },
+    {
+      "id": "mod-rigidbody-dna-sim",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Rigidbody DNA Crossover Simulator",
+          "repoOrPackage": "`eyeoverthink/rigidbody-dna-sim` (`v1.0.0`) + Live Sim `https://eyeoverthink.github.io/rigidbody-dna-sim/`",
+          "layer": "Deterministic 60Hz 2D Circle Physics, 256-bp Genetics & SHA-256 Lineage"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (200 crossover invariants pctA+pctB=100%, 600-tick bounds, tamper rejection) + CI + live Pages QA (SHA-256 Chain: VALID 70 blocks)",
+          "notes": "Upgrades rigidbody__Rigidbody-Collision-Dna-Crossover: fixes >100% inheritance bug via per-locus provenance tracking, adds seeded Mulberry32 determinism, strips unbacked WASM/quantum copy, 100% offline"
         }
       }
     },
@@ -410,14 +442,14 @@
             "category": "Compiler / Virtual Machine / ISA",
             "grade": "YELLOW",
             "reason": "Real 8-bank (256-slot) ISA explorer, search/bank/tier filters, and working 27-vector JS VM gate runner; however ~130 of 160 LIVE ops emit stack_op_* stubs (including invalid JS identifier stack_op_feven?()) with no editable bytecode REPL and external Google Fonts contradicting offline footer",
-            "nextAction": "Replace stack_op_* stubs with real backend codegen or mark RESERVED, fix FEVEN? identifier, and add editable bytecode REPL"
+            "nextAction": "Extracted, hardened & shipped zero-stub 256-slot VM, assembler, JS/C99 compilers, and offline workbench in eyeoverthink/frayvm-isa (GREEN)"
           },
           {
             "name": "rigidbody__Rigidbody-Collision-Dna-Crossover.html",
             "category": "Physics / Evolutionary Simulation",
             "grade": "YELLOW",
             "reason": "Real 60Hz 2D circle rigidbody physics on 1280x720 canvas with 256-bp ATGC genomes, Shannon entropy (1.99), 6-frame translation, midpoint crossover, and WebCrypto SHA-256 block logs; marred by >100% inheritance readout (63% A / 63% B) and phi-quantum / consciousness / unbacked WASM labels",
-            "nextAction": "Fix inheritance percentages to sum to 100%, strip Quantum/WASM/Go->Java theater copy, and retain physics+genetics core"
+            "nextAction": "Extracted, hardened & shipped (exact Parent A%+B%=100% partition, deterministic 60Hz impulse physics, WebCrypto SHA-256 chain) in eyeoverthink/rigidbody-dna-sim (GREEN)"
           },
           {
             "name": "fraymus__Fraymus-V2-Adversarial-Security.html",
@@ -474,6 +506,48 @@
             "grade": "GREEN",
             "reason": "100% offline single-file 2-bit-per-base (A=0, C=1, G=2, T=3) 64x64 grayscale + 256x256 bicubic-upscaled image codec with real binary .bin (4096B), i64 .json (512 big-endian words), and .png exports. Minor polish: generic title & Clear placeholder count/canvas clear",
             "nextAction": "Clean up title and Clear state; solid self-contained data-to-image utility"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-04",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "cpp__Cpp-Book-Wasm-Compressor-Perfect-V2.html",
+            "category": "Compiler / WASM Compression",
+            "grade": "YELLOW",
+            "reason": "Real CompressionStream('deflate') (78 9c header), genuine WebAssembly binary container (00 61 73 6d), WebCrypto SHA-256 verification, REPL, and real .wat/.wasm/.json exports; marred by leaked prompt-instruction copy in UI, generic React Artifact title, and static pre-seeded 212,800B buffer ignoring live editor edits",
+            "nextAction": "Strip leaked prompt-instruction text, set a proper title, and wire live code editor edits into the deflate + WASM rebuild pipeline"
+          },
+          {
+            "name": "scraping__scraping_x5f_wasm_x5f_emoji_x5f_stego_x5f_james_x5f_bond.html",
+            "category": "Steganography / WASM Data Encoding",
+            "grade": "YELLOW",
+            "reason": "Real custom WASM builder with fraymus.emoji custom section, genuine WebCrypto SHA-256 roundtrip, zero-width UTF-8 encoder (108 ZW chars for 27B payload), and 768x512 Canvas PNG LSB encoder; marred by 7 static mockup tabs (JPG DCT/QR/BARCODE/MORSE/BRAILLE/PIXELS/GCODE), simulated SCRAPE->WASM logs (0 requests), duplicate <=256B hex previews, and phi^75 claims",
+            "nextAction": "Remove or label the 7 unimplemented stego tabs and simulated scraper log, deduplicate small hex-dump slices, and drop unbacked compression claims"
+          },
+          {
+            "name": "merged__Merged-Living-Cell-Physics.html",
+            "category": "Simulation / Crypto / Physics",
+            "grade": "GREEN",
+            "reason": "100% offline 16,314B standalone app (0 console errors, 0 external network requests) running a live 2D Canvas multi-cell + DNA helix simulation with browser SHA-256 fingerprint, 256-bit HMAC-SHA256 Counter+Nonce auth, exact Shannon DNA entropy (1.9949..1.9994 bits) + GC%, live mutation, cell spawning, and hash-chained JSON ledger exports; minor React Artifact title & light quantum labels",
+            "nextAction": "Keep as verified working POC; update page title and normalize terminology if published externally"
+          },
+          {
+            "name": "hardware__Hardware-Singularity-Core-Vhdl.html",
+            "category": "Hardware RTL / WASM / Block Storage Simulation",
+            "grade": "YELLOW",
+            "reason": "Real interactive VHDL MOSFET I-V math + live Canvas curve, working 92B LEB128 WASM binary compiler (transmute(100)=200), and real 512B sector checksum (0xFFFFEDD8) + 64KiB BAT extent allocator (75264->140800->206336); marred by dead Google Drive URL extractor input (0 requests made), S06 Consciousness/hyperspatial/missing swarm canvas theater, and generic title",
+            "nextAction": "Remove or honestly label the dead remote URL input, strip S06 consciousness/missing-swarm theater copy, and set an accurate title"
           }
         ]
       }

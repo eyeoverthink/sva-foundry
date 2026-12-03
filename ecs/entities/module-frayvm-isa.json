@@ -1,0 +1,16 @@
+{
+  "id": "mod-frayvm-isa",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "FrayVM ISA (8-Bank 256-Slot Stack VM & JS/C99 Compiler)",
+      "repoOrPackage": "`eyeoverthink/frayvm-isa` (`v1.0.0`) + Live Workbench `https://eyeoverthink.github.io/frayvm-isa/`",
+      "layer": "Deterministic Bytecode Assembler, Stack VM & JS/C99 Codegen"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests (30/30 conformance vectors) + CI + live Pages workbench (118 LIVE / 138 RESERVED slots, VM==CompiledJS parity PASS, 0 stack_op_ stubs, op_feven_q valid ID)",
+      "notes": "Upgrades frayvm__Frayvm-Isa-V2-Banks: replaces ~130 stack_op_* stubs with real JS/C99 semantics, maps FEVEN? -> op_feven_q, enforces RESERVED_OPCODE fail-closed traps, adds editable assembly REPL, 100% offline"
+    }
+  }
+}

@@ -14,14 +14,14 @@
         "category": "Compiler / Virtual Machine / ISA",
         "grade": "YELLOW",
         "reason": "Real 8-bank (256-slot) ISA explorer, search/bank/tier filters, and working 27-vector JS VM gate runner; however ~130 of 160 LIVE ops emit stack_op_* stubs (including invalid JS identifier stack_op_feven?()) with no editable bytecode REPL and external Google Fonts contradicting offline footer",
-        "nextAction": "Replace stack_op_* stubs with real backend codegen or mark RESERVED, fix FEVEN? identifier, and add editable bytecode REPL"
+        "nextAction": "Extracted, hardened & shipped zero-stub 256-slot VM, assembler, JS/C99 compilers, and offline workbench in eyeoverthink/frayvm-isa (GREEN)"
       },
       {
         "name": "rigidbody__Rigidbody-Collision-Dna-Crossover.html",
         "category": "Physics / Evolutionary Simulation",
         "grade": "YELLOW",
         "reason": "Real 60Hz 2D circle rigidbody physics on 1280x720 canvas with 256-bp ATGC genomes, Shannon entropy (1.99), 6-frame translation, midpoint crossover, and WebCrypto SHA-256 block logs; marred by >100% inheritance readout (63% A / 63% B) and phi-quantum / consciousness / unbacked WASM labels",
-        "nextAction": "Fix inheritance percentages to sum to 100%, strip Quantum/WASM/Go->Java theater copy, and retain physics+genetics core"
+        "nextAction": "Extracted, hardened & shipped (exact Parent A%+B%=100% partition, deterministic 60Hz impulse physics, WebCrypto SHA-256 chain) in eyeoverthink/rigidbody-dna-sim (GREEN)"
       },
       {
         "name": "fraymus__Fraymus-V2-Adversarial-Security.html",

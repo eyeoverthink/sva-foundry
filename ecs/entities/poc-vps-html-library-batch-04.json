@@ -1,0 +1,42 @@
+{
+  "id": "vps-html-library-batch-04",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "cpp__Cpp-Book-Wasm-Compressor-Perfect-V2.html",
+        "category": "Compiler / WASM Compression",
+        "grade": "YELLOW",
+        "reason": "Real CompressionStream('deflate') (78 9c header), genuine WebAssembly binary container (00 61 73 6d), WebCrypto SHA-256 verification, REPL, and real .wat/.wasm/.json exports; marred by leaked prompt-instruction copy in UI, generic React Artifact title, and static pre-seeded 212,800B buffer ignoring live editor edits",
+        "nextAction": "Strip leaked prompt-instruction text, set a proper title, and wire live code editor edits into the deflate + WASM rebuild pipeline"
+      },
+      {
+        "name": "scraping__scraping_x5f_wasm_x5f_emoji_x5f_stego_x5f_james_x5f_bond.html",
+        "category": "Steganography / WASM Data Encoding",
+        "grade": "YELLOW",
+        "reason": "Real custom WASM builder with fraymus.emoji custom section, genuine WebCrypto SHA-256 roundtrip, zero-width UTF-8 encoder (108 ZW chars for 27B payload), and 768x512 Canvas PNG LSB encoder; marred by 7 static mockup tabs (JPG DCT/QR/BARCODE/MORSE/BRAILLE/PIXELS/GCODE), simulated SCRAPE->WASM logs (0 requests), duplicate <=256B hex previews, and phi^75 claims",
+        "nextAction": "Remove or label the 7 unimplemented stego tabs and simulated scraper log, deduplicate small hex-dump slices, and drop unbacked compression claims"
+      },
+      {
+        "name": "merged__Merged-Living-Cell-Physics.html",
+        "category": "Simulation / Crypto / Physics",
+        "grade": "GREEN",
+        "reason": "100% offline 16,314B standalone app (0 console errors, 0 external network requests) running a live 2D Canvas multi-cell + DNA helix simulation with browser SHA-256 fingerprint, 256-bit HMAC-SHA256 Counter+Nonce auth, exact Shannon DNA entropy (1.9949..1.9994 bits) + GC%, live mutation, cell spawning, and hash-chained JSON ledger exports; minor React Artifact title & light quantum labels",
+        "nextAction": "Keep as verified working POC; update page title and normalize terminology if published externally"
+      },
+      {
+        "name": "hardware__Hardware-Singularity-Core-Vhdl.html",
+        "category": "Hardware RTL / WASM / Block Storage Simulation",
+        "grade": "YELLOW",
+        "reason": "Real interactive VHDL MOSFET I-V math + live Canvas curve, working 92B LEB128 WASM binary compiler (transmute(100)=200), and real 512B sector checksum (0xFFFFEDD8) + 64KiB BAT extent allocator (75264->140800->206336); marred by dead Google Drive URL extractor input (0 requests made), S06 Consciousness/hyperspatial/missing swarm canvas theater, and generic title",
+        "nextAction": "Remove or honestly label the dead remote URL input, strip S06 consciousness/missing-swarm theater copy, and set an accurate title"
+      }
+    ]
+  }
+}

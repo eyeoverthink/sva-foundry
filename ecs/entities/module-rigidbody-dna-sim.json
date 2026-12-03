@@ -1,0 +1,16 @@
+{
+  "id": "mod-rigidbody-dna-sim",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Rigidbody DNA Crossover Simulator",
+      "repoOrPackage": "`eyeoverthink/rigidbody-dna-sim` (`v1.0.0`) + Live Sim `https://eyeoverthink.github.io/rigidbody-dna-sim/`",
+      "layer": "Deterministic 60Hz 2D Circle Physics, 256-bp Genetics & SHA-256 Lineage"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests (200 crossover invariants pctA+pctB=100%, 600-tick bounds, tamper rejection) + CI + live Pages QA (SHA-256 Chain: VALID 70 blocks)",
+      "notes": "Upgrades rigidbody__Rigidbody-Collision-Dna-Crossover: fixes >100% inheritance bug via per-locus provenance tracking, adds seeded Mulberry32 determinism, strips unbacked WASM/quantum copy, 100% offline"
+    }
+  }
+}
