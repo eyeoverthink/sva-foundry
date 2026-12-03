@@ -3,14 +3,14 @@
   "kind": "module",
   "components": {
     "identity": {
-      "name": "vsa-hdc-16k (AeonKronos / HyperVector core)",
-      "repoOrPackage": "Salvaged from AeonKronos25 + ReferenceHyperVector",
-      "layer": "High-Dimensional Symbolic Memory"
+      "name": "vsa-hdc-16k (SplitMix64 MAP-VSA)",
+      "repoOrPackage": "`eyeoverthink/vsa-hdc-16k` (`v1.0.0`)",
+      "layer": "High-Dimensional Symbolic Memory (Node.js + Python bit-parity)"
     },
     "verification": {
-      "grade": "YELLOW",
-      "evidence": "Standard MAP-VSA integer accumulator, cyclic PERMUTE, and XOR analogy math verified conceptually",
-      "notes": "Fix `math.sin()` 10-bit PRNG bug in `live()` with SplitMix64 and measure capacity curve"
+      "grade": "GREEN",
+      "evidence": "5/5 Node tests + 2/2 Python unittests + exact Node<->Python SplitMix64 hex parity; benchmark measured 100.0% recall through k=100 superposed items & 100.0% at 50% dims (8,192 bits)",
+      "notes": "Replaces math.sin() low-entropy seeds with SplitMix64 + FNV-1a-64, prevents XOR A^A=0 self-cancellation via Int32Array IntegerAccumulator"
     }
   }
 }

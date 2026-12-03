@@ -26,23 +26,23 @@
       {
         "name": "directive__Directive-2-Hdc-16384-Particle-Id-In-Order.html",
         "category": "VSA / HDC",
-        "grade": "YELLOW",
-        "reason": "Sound 16,384-D integer MAP-VSA accumulator pattern; check PRNG bit entropy (avoid sin()-truncated seeds)",
-        "nextAction": "Inspect source and benchmark SplitMix64 capacity curve (k items vs recall)"
+        "grade": "RED",
+        "reason": "100% static hardcoded JSON/WebP prompt template (zero 16,384-D VSA math or recall code); self-contradictory claims (calls 2KB/HV 16384-D bipolar +-1, 0.47 Hamming distance at 7.7 sigma, phi^75 seal)",
+        "nextAction": "Archive privately; real SplitMix64 16,384-D implementation built cleanly from scratch in eyeoverthink/vsa-hdc-16k (GREEN)"
       },
       {
         "name": "babel__Babel-Transmuter-Repl-Live (1).html",
         "category": "Compilers / Bytecode",
         "grade": "YELLOW",
-        "reason": "Clean ER-graph IR and opcode encoder/decoder flow; verify 0x20 RELATION parsing does not collide without explicit length byte",
-        "nextAction": "Inspect source; extract variable-length opcode decoder + explicit length header"
+        "reason": "Real client-side integer arithmetic Lexer->Parser->AST->EVAL/C/x86-64 REPL (NOT schema->ER-graph->binary opcode); bugs: -2^2 unary precedence mismatch (=4 vs -4), C float vs ASM int64 mismatch on 2^-2, empty submit no-op",
+        "nextAction": "Cleanly salvageable as an educational arithmetic compiler after fixing unary precedence & target types"
       },
       {
         "name": "periodic__Periodic-Table-V2-L0 (1) (1).html",
         "category": "ECS / Micro-Kernels",
-        "grade": "YELLOW",
-        "reason": "L0/L1/L2 Break->Swap->Measure ECS benchmark idea is strong; strip unverified fractional IP/royalty claims",
-        "nextAction": "Audit HTML source for reusable ECS micro-kernel harness"
+        "grade": "RED",
+        "reason": "No ECS micro-kernel, WASM, or benchmark; mocked genesis blocks always end in ...a1f0, RUN COPY-TRY FILTER crashes React unconditionally (TypeError .includes), contains Claude CLI billing error & SaaS royalty claims",
+        "nextAction": "Archive privately; real ECS runner already implemented cleanly in sva-foundry/ecs/systems/validate-ecs.mjs"
       },
       {
         "name": "PhiResonance.of(v) >= 0.618 (SAHOO Guard Predicate)",
@@ -68,9 +68,9 @@
       {
         "name": "directive__Directive-3-Moe-Gating-Topk-8-Experts-In-Order.html",
         "category": "AI / MoE Routing",
-        "grade": "PENDING",
-        "reason": "Top-k MoE routing prototype matching structured 8-slot logic pipeline",
-        "nextAction": "Inspect source for real routing metrics vs fixture data"
+        "grade": "RED",
+        "reason": "100% static hardcoded JSON/SVG prompt template (zero softmax, Top-K gating math, or routing code); contradictory utilization stats (0.95 utilization while tokens_per_expert shows 124..8 skew) & phi^75 / CERN labels",
+        "nextAction": "Archive privately; use real__Real-Moe-Router-Trained.html (GREEN) as genuine client-side MoE reference"
       },
       {
         "name": "nvd__Nvd-Nist-Live-Api (1) (1).html",

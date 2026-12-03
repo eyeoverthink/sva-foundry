@@ -1,0 +1,24 @@
+# Devpost Master Submission Checklist (`$210,000` Open Cash Pools)
+
+All 4 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
+
+## Submission Queue & Deadlines
+
+| Wave | Hackathon | Deadline | Eligible Cash Pool | Repository | Live Interactive URL | Status |
+| :---: | --- | --- | ---: | --- | --- | --- |
+| **1** | **QNX Global Hackathon** | **Dec 15, 2026** | **\$50,000** (+ \$3.5k Codelab) | [eyeoverthink/qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) (`v1.0.0`) | [https://eyeoverthink.github.io/qnx-sva-gate/](https://eyeoverthink.github.io/qnx-sva-gate/) | Code + CI + Pages + Codelab Ready |
+| **2** | **Codegeist 2026 (Atlassian)** | **Dec 22, 2026** | **\$120,000** | [eyeoverthink/sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) (`v1.0.1`) | [https://eyeoverthink.github.io/sva-forge-guard/](https://eyeoverthink.github.io/sva-forge-guard/) | Code + CI + Pages Ready (`forge deploy` next) |
+| **3** | **Open Agentic Web Challenge** | **Jan 11, 2027** | **\$10,000** (+ Mozilla Otari) | [eyeoverthink/sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-agentic-web/](https://eyeoverthink.github.io/sva-agentic-web/) | Code + CI + Live Agentic URL Verified |
+| **4** | **Twilio Voice AI Hackathon** | **Jan 25, 2027** | **\$30,000** | [eyeoverthink/sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-voice-shield/](https://eyeoverthink.github.io/sva-voice-shield/) | Code + CI + Pages Ready (Host + Twilio Number next) |
+
+## Open-Source Dependency Disclosure
+
+- Every project explicitly discloses its open-source dependency on `@eyeoverthink/sva-gate@1.0.0` (Apache-2.0) in its `README.md`, deployment guide, simulator footer, and Devpost submission text.
+- Frozen `#BuildHybridAI 2026` submission [`eyeoverthink/eyeoverthink-agency`](https://github.com/eyeoverthink/eyeoverthink-agency) (`7a07474`) remains completely isolated and untouched.
+
+## Human-Action Steps Per Kit
+
+- **Wave 1 ([wave-1-qnx-global-2026.md](./wave-1-qnx-global-2026.md)):** Record `<3m` walkthrough of `qnx-sva-gate` (simulator + C99 tests + `CODELAB.md`), upload screenshots, submit to *Best Codelab* bonus + main QNX track before Dec 15.
+- **Wave 2 ([wave-2-codegeist-2026.md](./wave-2-codegeist-2026.md)):** Run `forge login && forge register && forge deploy && forge install` in your Atlassian tenant, record `<4m30s` Rovo/Jira/Simulator walkthrough, submit to *Apps for Software Teams* + *Best Agents (Rovo)* + *Best Atlassian MCP App* before Dec 22.
+- **Wave 3 ([wave-3-open-agentic-web-2027.md](./wave-3-open-agentic-web-2027.md)):** Record **`<2m` human-narrated live browser video** (strict requirement: no AI voiceover; show live `https://eyeoverthink.github.io/sva-agentic-web/`), optionally open PR to `cognizant-ai-labs/agentic-web` `docs/agentic_websites.md`, submit before Jan 11.
+- **Wave 4 ([wave-4-twilio-voice-ai-2027.md](./wave-4-twilio-voice-ai-2027.md)):** Claim the `$25` Twilio promo credit, wire `POST /twiml` + `wss://.../ws` on a live HTTPS host + Twilio phone number, record `<3m` live phone call + `SVA-ER/1` receipt check, submit to Track 1 (*Voice AI Agent*) before Jan 25.

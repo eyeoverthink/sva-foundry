@@ -6,6 +6,7 @@
 **Data-Driven Entity-Component System (ECS) Mission Hub** for EyeOverThink's post-`v1.0` engineering waves, verified engine modules, and systematic empirical audit of `1,130` local/VPS proof-of-concept HTML apps (`424` unique normalized titles).
 
 - **Live Generated Mission Board:** [DASHBOARD.md](DASHBOARD.md)
+- **Devpost Submission & Demo Kits (`$210,000` Pools):** [submissions/CHECKLIST.md](submissions/CHECKLIST.md)
 - **Frozen Contest Isolation:** `#BuildHybridAI 2026` submission [`eyeoverthink/eyeoverthink-agency`](https://github.com/eyeoverthink/eyeoverthink-agency) (`7a07474`) is kept completely untouched during judging; `validate-ecs.mjs` enforces that no new build targets or mutates that repository.
 
 ---
