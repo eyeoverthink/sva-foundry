@@ -21,8 +21,9 @@
       "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0"]
     },
     "submission": {
-      "status": "planned",
-      "repoUrl": ""
+      "status": "built_ci_green_live_pages_verified",
+      "repoUrl": "https://github.com/eyeoverthink/sva-agentic-web",
+      "liveDemoUrl": "https://eyeoverthink.github.io/sva-agentic-web/"
     }
   }
 }

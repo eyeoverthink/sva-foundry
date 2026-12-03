@@ -54,9 +54,9 @@
       {
         "name": "wasm__Wasm-My-Pocket-Frayvm-Wired-V3-True-Merkle.html",
         "category": "WASM / Merkle",
-        "grade": "PENDING",
-        "reason": "Candidate WASM VM + Merkle integration for QNX / SVA tooling review",
-        "nextAction": "Inspect HTML source & compare Merkle implementation to RFC 6962"
+        "grade": "YELLOW",
+        "reason": "Real line-based stack VM (Vl) and Variation-Selector (FE00-FE0F / E0100-E01EF) stego codec, but WASM bridge runs only static main()=42 binary, Merkle tree uses non-cryptographic 64-bit FNV-1a fixed 32->8->1 arity (not RFC 6962 SHA-256), and TESTS tab shows failing JZ loop test + single-line parser bug",
+        "nextAction": "Salvage clean stack VM + Variation-Selector codec; keep FNV-1a tree & phi^75 labels out of SVA repos"
       },
       {
         "name": "real__Real-Moe-Router-Trained.html",
@@ -89,9 +89,9 @@
       {
         "name": "anti__Anti_Tamper_Fraymus_V1.html",
         "category": "Security / Integrity",
-        "grade": "PENDING",
-        "reason": "Integrity-checking prototype worth comparing to SVA-ER/1 & replay verify",
-        "nextAction": "Inspect tamper checks and upgrade weak hashes to Ed25519"
+        "grade": "YELLOW",
+        "reason": "Real WebCrypto SHA-256 / 18-byte truncated HMAC-SHA256 dual-carrier watermarker, WASM custom-section injector, and local Chat Guard scoring, wrapped inside mocked 8-file monitor with duplicate alert logging, mismatched HoloFS canaryIds, and sci-fi copy",
+        "nextAction": "Salvage WebCrypto HMAC watermarker & Chat Guard scoring; Ed25519 receipts handled by @eyeoverthink/sva-gate"
       },
       {
         "name": "canary__Canary-Dead-Man-Switch (1) (1).html",
@@ -103,16 +103,16 @@
       {
         "name": "fraymus__Fraymus-V6-Pheromone-Trails.html",
         "category": "Physarum / Spatial",
-        "grade": "PENDING",
-        "reason": "Candidate independent workload (scent diffusion) flagged in Trust-Gated Ternary Spec Section 7",
-        "nextAction": "Inspect and benchmark selective updates against optimized full diffusion"
+        "grade": "YELLOW",
+        "reason": "Real 100x100 3x3 spatial pheromone diffusion & evaporation grid (Three.js CanvasTexture), but genome rule-priority stalls on AGE>=3->REPRO until manual Stimulus, births counter stays 0, and static log recap contradicts live telemetry",
+        "nextAction": "Fix rule-priority order and births counter; reuse clean 100x100 diffusion kernel in trust-gated-ternary spatial benchmark"
       },
       {
         "name": "fraymus__Fraymus-V8-Busy-Beaver.html",
         "category": "CS / Computability",
-        "grade": "PENDING",
-        "reason": "Deterministic Turing machine step benchmark candidate (fuel-metered halting test)",
-        "nextAction": "Verify exact step counts against known Busy Beaver bounds"
+        "grade": "RED",
+        "reason": "Misleading titular claim: no deterministic Turing machine runner/tape executes and BB(5) table conflates S(5)=47,176,870 steps with Sigma(5)=4,098 ones (plus 10^8 vs 100,000 arithmetic slip). Embedded 100x100 canvas ALife grid and anti-phi-numerology explainer are real",
+        "nextAction": "Fix Sigma(5)=4,098 and extract ALife/proof explainer separately, or build real deterministic BB(1..4) TM runner"
       },
       {
         "name": "QUANTUM_PHI_HARMONIC_REPLICATION_EQUATIONS (RSA-65536 in 6.06s)",

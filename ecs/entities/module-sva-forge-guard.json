@@ -4,13 +4,13 @@
   "components": {
     "identity": {
       "name": "SVA-Forge Guard (Codegeist 2026)",
-      "repoOrPackage": "`eyeoverthink/sva-forge-guard` (`v1.0.0`) + Live Demo `https://eyeoverthink.github.io/sva-forge-guard/`",
+      "repoOrPackage": "`eyeoverthink/sva-forge-guard` (`v1.0.1`) + Live Demo `https://eyeoverthink.github.io/sva-forge-guard/`",
       "layer": "Codegeist 2026 — Atlassian Forge + Rovo Agent + 5-tool MCP + @eyeoverthink/sva-gate@1.0.0"
     },
     "verification": {
       "grade": "GREEN",
-      "evidence": "CI green (Ubuntu + Windows, 9/9 tests + manifest check); Pages live (6/6 browser QA scenarios PASS, 0 console errors, 0 external calls)",
-      "notes": "Includes split-token PII sealing, Unicode stego carrier scanner, WebCrypto Ed25519 simulator, SVA-ER/1 + AER-1 verification, SVA-JEV/1 RFC judge"
+      "evidence": "CI green (`47216411430`, Ubuntu + Windows, 9/9 tests + manifest check); Pages live (6/6 QA PASS + SEALED + QUARANTINED `<untrusted>` Sentinel envelope verified, 0 console errors, 0 external calls)",
+      "notes": "Includes split-token PII sealing with <untrusted> quarantine, Unicode stego carrier scanner, WebCrypto Ed25519 simulator, SVA-ER/1 + AER-1 verification, SVA-JEV/1 RFC judge"
     }
   }
 }
