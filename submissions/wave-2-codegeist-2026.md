@@ -15,6 +15,7 @@ cd sva-forge-guard
 npm install
 npm run verify-manifest
 npm test
+# Ensure local Node satisfies @forge/cli (^22.23.4 || ^24.22.1 || >=26.12.1)
 forge login
 forge register          # generates unique app.id in manifest.yml
 forge deploy

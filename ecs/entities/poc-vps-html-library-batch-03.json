@@ -1,0 +1,42 @@
+{
+  "id": "vps-html-library-batch-03",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "spacetime__Spacetime-Fabric-Engine.html",
+        "category": "Graphics / Physics Simulation",
+        "grade": "GREEN",
+        "reason": "Real responsive Canvas 2D 52x32 grid-warp & particle simulation (0 console errors, 0 API calls): ADD BLACK/WHITE HOLE, WORMHOLE PAIR, FIRE PARTICLE STREAM, FABRIC TENSION slider, geodesics/waves toggles, collision & reset all work live. Minor polish: generic title, Einstein framing over Newtonian potential grid, leftover Gemini prompt card",
+        "nextAction": "Clean up title, Newtonian potential label, and bottom prompt card; good standalone graphics demo"
+      },
+      {
+        "name": "x86__X86-64-Binary-Map (1).html",
+        "category": "Systems / Compiler (Claimed)",
+        "grade": "RED",
+        "reason": "Mock theater with zero x86-64 ISA emulator, binary parser, or compiler: fake 1/5->5/5 compiler timer, hardcoded RPG CVE stats, static code templates, and raw Claude billing error text; only small POW_GATE widget evaluates Math.pow",
+        "nextAction": "Archive privately; exclude from public repos"
+      },
+      {
+        "name": "fraymus__Fraymus-Offline-Sign-Only.html",
+        "category": "Security / Cryptography",
+        "grade": "YELLOW",
+        "reason": "100% offline pure-JS BigInt SHA-256/512 + Ed25519 key derivation works (verified test seed -> fx-bd4e-02f4-3853-c45c), but Sign is hardcoded to reject every key except fx-7a39-e5cd-f101-1f3b silently, embedded inbox vectors fail verification, and agent chat prompt is exposed",
+        "nextAction": "Enable arbitrary valid 64-hex Ed25519 signing keys with explicit UI errors and fix inbox vectors (clean offline signing already covered by sva-standard & sva-gate)"
+      },
+      {
+        "name": "fray__fray-phone-decoder.html",
+        "category": "Graphics / Data Codec",
+        "grade": "GREEN",
+        "reason": "100% offline single-file 2-bit-per-base (A=0, C=1, G=2, T=3) 64x64 grayscale + 256x256 bicubic-upscaled image codec with real binary .bin (4096B), i64 .json (512 big-endian words), and .png exports. Minor polish: generic title & Clear placeholder count/canvas clear",
+        "nextAction": "Clean up title and Clear state; solid self-contained data-to-image utility"
+      }
+    ]
+  }
+}

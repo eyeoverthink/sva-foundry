@@ -1,0 +1,16 @@
+{
+  "id": "mod-adversarial-hmac-suite",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Adversarial HMAC-SHA256 Suite",
+      "repoOrPackage": "`eyeoverthink/adversarial-hmac-suite` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/adversarial-hmac-suite/`",
+      "layer": "WebCrypto HMAC-SHA256 Stego Verifier & 14-Attack Sequential Suite"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests + CI + live Pages lab (11 BLOCKED / 3 honest browser-boundary VULN at 128-bit, exact 3.26d work factor at 48-bit, zero async race)",
+      "notes": "Upgrades Fraymus-V2-Adversarial-Security: fixes Attack 05/07/08/09 state invariants, Attack 14 0.0yr math, and measures real fetched runtime SHA-256"
+    }
+  }
+}

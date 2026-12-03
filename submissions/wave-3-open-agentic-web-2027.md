@@ -40,10 +40,8 @@
 
 ---
 
-## Optional Community PR Row (`cognizant-ai-labs/agentic-web` -> `docs/agentic_websites.md`)
-```markdown
-| SVA Open Agentic Web Node | Cryptographic verification hub (privacy sealing, SVA-ER/1 & AER-1 receipts, SVA-JEV/1 claim judge) | https://eyeoverthink.github.io/sva-agentic-web/ | https://github.com/eyeoverthink/sva-agentic-web |
-```
+## Official Community Directory PR (OPENED)
+- **Upstream PR:** https://github.com/cognizant-ai-labs/agentic-web/pull/146 (adds `SVA Open Agentic Web Node` to `docs/agentic_websites.md`)
 
 ---
 
