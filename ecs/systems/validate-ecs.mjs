@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const ENTITIES_DIR = path.join(ROOT, 'ecs', 'entities');
 const DASHBOARD_PATH = path.join(ROOT, 'DASHBOARD.md');
+const SNAPSHOT_PATH = path.join(ROOT, 'docs', 'ecs-snapshot.json');
 const VALID_KINDS = new Set(['hackathon', 'module', 'poc_batch']);
 const VALID_GRADES = new Set(['GREEN', 'YELLOW', 'RED', 'PENDING']);
 
@@ -164,6 +165,36 @@ function renderDashboard(entities) {
   return lines.join('\n').trimEnd() + '\n';
 }
 
+function renderSnapshot(entities) {
+  const hackathons = entities
+    .filter((e) => e.data.kind === 'hackathon')
+    .map((e) => e.data)
+    .sort((a, b) => (a.components.meta.wave || 99) - (b.components.meta.wave || 99));
+  const modules = entities.filter((e) => e.data.kind === 'module').map((e) => e.data);
+  const pocBatches = entities.filter((e) => e.data.kind === 'poc_batch').map((e) => e.data);
+
+  const openCashUsd = hackathons
+    .filter((h) => h.components.rules.openToIndividuals)
+    .reduce((acc, h) => acc + h.components.meta.prizeUsd, 0);
+  const modulesGreen = modules.filter((m) => m.components.verification.grade === 'GREEN').length;
+
+  return JSON.stringify({
+    generatedBy: 'validate-ecs.mjs',
+    frozenIsolation: 'eyeoverthink/eyeoverthink-agency@7a07474',
+    totals: {
+      entities: entities.length,
+      hackathons: hackathons.length,
+      modules: modules.length,
+      modulesGreen,
+      pocBatches: pocBatches.length,
+      openCashUsd,
+    },
+    hackathons,
+    modules,
+    pocBatches,
+  }, null, 2) + '\n';
+}
+
 const entities = loadEntities();
 const allErrors = entities.flatMap(validateEntity);
 if (allErrors.length) {
@@ -172,8 +203,11 @@ if (allErrors.length) {
 }
 
 const report = renderDashboard(entities);
+const snapshot = renderSnapshot(entities);
 if (process.argv.includes('--report')) {
   fs.writeFileSync(DASHBOARD_PATH, report, 'utf8');
+  fs.mkdirSync(path.dirname(SNAPSHOT_PATH), { recursive: true });
+  fs.writeFileSync(SNAPSHOT_PATH, snapshot, 'utf8');
 }
 
 if (process.argv.includes('--check')) {
@@ -184,6 +218,15 @@ if (process.argv.includes('--check')) {
   const current = fs.readFileSync(DASHBOARD_PATH, 'utf8').replace(/\r\n/g, '\n');
   if (current !== report) {
     console.error('DASHBOARD.md is stale; run npm run status to regenerate.');
+    process.exit(1);
+  }
+  if (!fs.existsSync(SNAPSHOT_PATH)) {
+    console.error('docs/ecs-snapshot.json missing; run npm run status to generate it.');
+    process.exit(1);
+  }
+  const currentSnap = fs.readFileSync(SNAPSHOT_PATH, 'utf8').replace(/\r\n/g, '\n');
+  if (currentSnap !== snapshot) {
+    console.error('docs/ecs-snapshot.json is stale; run npm run status to regenerate.');
     process.exit(1);
   }
 }

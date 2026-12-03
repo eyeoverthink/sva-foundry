@@ -4,12 +4,12 @@ All 4 eligible hackathon codebases, tests, CI workflows, and live interactive Gi
 
 ## Submission Queue & Deadlines
 
-| Wave | Hackathon | Deadline | Eligible Cash Pool | Repository | Live Interactive URL | Status |
-| :---: | --- | --- | ---: | --- | --- | --- |
-| **1** | **QNX Global Hackathon** | **Dec 15, 2026** | **\$50,000** (+ \$3.5k Codelab) | [eyeoverthink/qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) (`v1.0.0`) | [https://eyeoverthink.github.io/qnx-sva-gate/](https://eyeoverthink.github.io/qnx-sva-gate/) | Code + CI + Pages + Codelab Ready |
-| **2** | **Codegeist 2026 (Atlassian)** | **Dec 22, 2026** | **\$120,000** | [eyeoverthink/sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) (`v1.0.1`) | [https://eyeoverthink.github.io/sva-forge-guard/](https://eyeoverthink.github.io/sva-forge-guard/) | Code + CI + Pages Ready (`forge deploy` next) |
-| **3** | **Open Agentic Web Challenge** | **Jan 11, 2027** | **\$10,000** (+ Mozilla Otari) | [eyeoverthink/sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-agentic-web/](https://eyeoverthink.github.io/sva-agentic-web/) | Code + CI + Live Agentic URL Verified |
-| **4** | **Twilio Voice AI Hackathon** | **Jan 25, 2027** | **\$30,000** | [eyeoverthink/sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-voice-shield/](https://eyeoverthink.github.io/sva-voice-shield/) | Code + CI + Pages Ready (Host + Twilio Number next) |
+| Wave | Hackathon | Deadline | Eligible Cash Pool | Repository | Live Interactive URL | Screenshot Ready | Status |
+| :---: | --- | --- | ---: | --- | --- | --- | --- |
+| **1** | **QNX Global Hackathon** | **Dec 15, 2026** | **\$50,000** (+ \$3.5k Codelab) | [eyeoverthink/qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) (`v1.0.0`) | [https://eyeoverthink.github.io/qnx-sva-gate/](https://eyeoverthink.github.io/qnx-sva-gate/) | [`wave-1-qnx-sva-gate.png`](./screenshots/wave-1-qnx-sva-gate.png) | Code + CI + Pages + Codelab Ready |
+| **2** | **Codegeist 2026 (Atlassian)** | **Dec 22, 2026** | **\$120,000** | [eyeoverthink/sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) (`v1.0.1`) | [https://eyeoverthink.github.io/sva-forge-guard/](https://eyeoverthink.github.io/sva-forge-guard/) | [`wave-2-sva-forge-guard.png`](./screenshots/wave-2-sva-forge-guard.png) | Code + CI + Pages Ready (`forge deploy` next) |
+| **3** | **Open Agentic Web Challenge** | **Jan 11, 2027** | **\$10,000** (+ Mozilla Otari) | [eyeoverthink/sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-agentic-web/](https://eyeoverthink.github.io/sva-agentic-web/) | [`wave-3-sva-agentic-web.png`](./screenshots/wave-3-sva-agentic-web.png) | Code + CI + Live Agentic URL Verified |
+| **4** | **Twilio Voice AI Hackathon** | **Jan 25, 2027** | **\$30,000** | [eyeoverthink/sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-voice-shield/](https://eyeoverthink.github.io/sva-voice-shield/) | [`wave-4-sva-voice-shield.png`](./screenshots/wave-4-sva-voice-shield.png) | Code + CI + Pages Ready (Host + Twilio Number next) |
 
 ## Open-Source Dependency Disclosure
 

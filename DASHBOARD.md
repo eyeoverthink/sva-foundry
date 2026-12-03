@@ -30,6 +30,18 @@
 
 ## 3. VPS & Local POC Audit Triage
 
+### Batch: `vps-html-library-batch-02`
+- **Source:** https://fraymus-html-library.srv1944678.hstgr.cloud/
+- **Catalog Size:** 1,130 HTML files (424 unique normalized apps across 150 prefixes)
+- **Triaged Shortlist (4 items):** GREEN: 0 · YELLOW: 3 · RED: 1 · PENDING: 0
+
+| Artifact / Claim | Category | Grade | Audit Finding | Next Action |
+| --- | --- | :---: | --- | --- |
+| `frayvm__Frayvm-Isa-V2-Banks.html` | Compiler / Virtual Machine / ISA | **YELLOW** | Real 8-bank (256-slot) ISA explorer, search/bank/tier filters, and working 27-vector JS VM gate runner; however ~130 of 160 LIVE ops emit stack_op_* stubs (including invalid JS identifier stack_op_feven?()) with no editable bytecode REPL and external Google Fonts contradicting offline footer | Replace stack_op_* stubs with real backend codegen or mark RESERVED, fix FEVEN? identifier, and add editable bytecode REPL |
+| `rigidbody__Rigidbody-Collision-Dna-Crossover.html` | Physics / Evolutionary Simulation | **YELLOW** | Real 60Hz 2D circle rigidbody physics on 1280x720 canvas with 256-bp ATGC genomes, Shannon entropy (1.99), 6-frame translation, midpoint crossover, and WebCrypto SHA-256 block logs; marred by >100% inheritance readout (63% A / 63% B) and phi-quantum / consciousness / unbacked WASM labels | Fix inheritance percentages to sum to 100%, strip Quantum/WASM/Go->Java theater copy, and retain physics+genetics core |
+| `fraymus__Fraymus-V2-Adversarial-Security.html` | Security / Cryptography | **YELLOW** | Real WebCrypto HMAC-SHA256, constant-time diff verify, selectable 48/128/256-bit tags, nonce/counter/TTL replay controls, dual ZW/Emoji carrier decoding, and honest VULN markers for pre-load/patching browser limits; marred by Attack 05/07/09 verdict/state logic bugs and simulated string integrity checks | Fix Attack 05/07/09 state & async race in RUN ALL 14 ATTACKS, fix Attack 14 0.0yr math, and hash real runtime payloads |
+| `search__Search-Sort-Agent-Programmer-Real.html` | Algorithms / Agent Orchestrator UI | **RED** | No search or sorting algorithm present; clicking SEARCH on 'quicksort' or CATEGORIZE/TAG with 0 files fabricates Truth Ledger confidence scores (VERIFIED BY SOURCE 81% / OBSERVED 72%), and mid-pane collapses to 1-char strip at 769px width causing ELEMENT_OCCLUDED | Archive privately; remove fabricated Truth Ledger injections on empty inputs and fix responsive layout if ever rewritten |
+
 ### Batch: `vps-html-library-batch-01`
 - **Source:** https://fraymus-html-library.srv1944678.hstgr.cloud/
 - **Catalog Size:** 1,130 HTML files (424 unique normalized apps across 150 prefixes)

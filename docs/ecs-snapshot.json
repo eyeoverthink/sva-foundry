@@ -1,0 +1,550 @@
+{
+  "generatedBy": "validate-ecs.mjs",
+  "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
+  "totals": {
+    "entities": 18,
+    "hackathons": 5,
+    "modules": 11,
+    "modulesGreen": 11,
+    "pocBatches": 2,
+    "openCashUsd": 210000
+  },
+  "hackathons": [
+    {
+      "id": "qnx-global-2026",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 1,
+          "name": "QNX Global Hackathon",
+          "prizeUsd": 50000,
+          "deadline": "2026-12-15",
+          "url": "https://devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (Open worldwide; QEMU or Host Tools accepted, no hardware required)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "QNX SDP 8.0 (QNX Everywhere free license)",
+            "QEMU / Raspberry Pi 5 / Host Tooling"
+          ],
+          "deliverables": [
+            "Public OSS repo",
+            "QNX build/run docs & codelab",
+            "<3m YouTube demo video running on QEMU or host"
+          ]
+        },
+        "build_plan": {
+          "concept": "QNX-SVA-Gate (Category 4 Developer Tooling $4k + Grand $10k + Best Codelab $3.5k)",
+          "coreStack": "QNX 8.0 QEMU target + C99/Node host telemetry gate (OPEG/1 + offline clock=unattested SVA-ER/1 receipts) + step-by-step codelab",
+          "disclosedDeps": [
+            "@eyeoverthink/sva-gate@1.0.0"
+          ]
+        },
+        "submission": {
+          "status": "built_ci_green_ready_for_video",
+          "repoUrl": "https://github.com/eyeoverthink/qnx-sva-gate"
+        }
+      }
+    },
+    {
+      "id": "codegeist-2026",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 2,
+          "name": "Codegeist 2026 (Atlassian)",
+          "prizeUsd": 120000,
+          "deadline": "2026-12-22",
+          "url": "https://devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (Open worldwide to individuals, teams & orgs)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "Atlassian Forge",
+            "Jira / Confluence / Rovo / Atlassian MCP / Teamwork Graph"
+          ],
+          "deliverables": [
+            "Working Forge app install/test link",
+            "<5m YouTube demo video",
+            "Atlassian integration writeup"
+          ]
+        },
+        "build_plan": {
+          "concept": "SVA-Forge Guard (Software Teams $15k + Best Atlassian MCP $1.5k + Best Rovo Agent $1.5k)",
+          "coreStack": "Atlassian Forge + Rovo Agent + @eyeoverthink/sva-gate@1.0.0 MCP (PII/secret sealing pre-AI, SVA-ER/1 action receipts, SVA-JEV/1 Jira RFC quote audit)",
+          "disclosedDeps": [
+            "@eyeoverthink/sva-gate@1.0.0"
+          ]
+        },
+        "submission": {
+          "status": "built_ci_green_ready_for_forge_deploy",
+          "repoUrl": "https://github.com/eyeoverthink/sva-forge-guard",
+          "liveDemoUrl": "https://eyeoverthink.github.io/sva-forge-guard/"
+        }
+      }
+    },
+    {
+      "id": "open-agentic-web-2027",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 3,
+          "name": "Open Agentic Web Challenge (Cognizant + MIT NANDA)",
+          "prizeUsd": 10000,
+          "deadline": "2027-01-11",
+          "url": "https://devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (Open worldwide to individuals, students & researchers)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "Open Agentic Web spec",
+            "Open-source web stack + hosted live URL"
+          ],
+          "deliverables": [
+            "Publicly hosted agentic web URL",
+            "Open-source repo",
+            "<2m YouTube demo video"
+          ]
+        },
+        "build_plan": {
+          "concept": "SVA Open Agentic Web Node",
+          "coreStack": "Hosted open agentic web node + @eyeoverthink/sva-gate MCP + cross-format SVA-ER/1 <-> IETF AER-1 receipt verification + SVA-JEV/1 judge",
+          "disclosedDeps": [
+            "@eyeoverthink/sva-gate@1.0.0"
+          ]
+        },
+        "submission": {
+          "status": "built_ci_green_live_pages_verified",
+          "repoUrl": "https://github.com/eyeoverthink/sva-agentic-web",
+          "liveDemoUrl": "https://eyeoverthink.github.io/sva-agentic-web/"
+        }
+      }
+    },
+    {
+      "id": "twilio-voice-ai-2027",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 4,
+          "name": "Twilio Voice AI Hackathon",
+          "prizeUsd": 30000,
+          "deadline": "2027-01-25",
+          "url": "https://devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (Open worldwide; low ~637 entrant count)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "Twilio ConversationRelay / Media Streams / Agent Connect",
+            "BYO LLM"
+          ],
+          "deliverables": [
+            "Live callable phone number or test link",
+            "Public OSS repo",
+            "<3m demo video"
+          ]
+        },
+        "build_plan": {
+          "concept": "SVA Voice Shield (Track 1 Voice AI Agent $7.5k 1st)",
+          "coreStack": "Twilio ConversationRelay + StreamSealGuard redacting spoken SSNs/cards/API keys before LLM + signed SVA-ER/1 call compliance receipt on hang-up",
+          "disclosedDeps": [
+            "@eyeoverthink/sva-gate@1.0.0",
+            "@eyeoverthink/privacy-membrane@1.3.0"
+          ]
+        },
+        "submission": {
+          "status": "built_ci_green_ready_for_twilio_number",
+          "repoUrl": "https://github.com/eyeoverthink/sva-voice-shield",
+          "liveDemoUrl": "https://eyeoverthink.github.io/sva-voice-shield/"
+        }
+      }
+    },
+    {
+      "id": "aws-msp-ai-2026",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 99,
+          "name": "AWS MSP AI Hackathon",
+          "prizeUsd": 64000,
+          "deadline": "2026-12-11",
+          "url": "https://devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "INELIGIBLE (APN Partner employment required)",
+          "openToIndividuals": false,
+          "requiredTech": [
+            "Amazon Bedrock",
+            "Amazon Bedrock AgentCore",
+            "Strands Agents"
+          ],
+          "deliverables": [
+            "Working project",
+            "3-minute YouTube video",
+            "Architecture diagram"
+          ]
+        },
+        "build_plan": {
+          "concept": "Skipped — requires employment/authorization at a registered AWS Partner Network (APN) organization",
+          "coreStack": "N/A",
+          "disclosedDeps": []
+        },
+        "submission": {
+          "status": "skipped_ineligible",
+          "repoUrl": ""
+        }
+      }
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod-bayesian-lattice-core",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Bayesian Lattice Core",
+          "repoOrPackage": "`eyeoverthink/bayesian-lattice-core` (`v1.0.0`)",
+          "layer": "Layer 2/3 Java 21+ — Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Concept Lattice, SvaEr1Exporter"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "CI green (`47219317932`, Ubuntu + Windows, 6/6 Java regression suites + Java->Node SVA-ER/1 verification via `@eyeoverthink/sva-gate`)",
+          "notes": "Upgraded SentientCore prototype: fixed float32 131s timestamp quantization, Welford variance, monotonic Beta variance oracle, atomic immutable records, and removed echo double-counting"
+        }
+      }
+    },
+    {
+      "id": "mod-compiler-repair",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "babel-ir-compiler (Arith Compiler + Binary Graph IR + Oracle Repair)",
+          "repoOrPackage": "`eyeoverthink/babel-ir-compiler` (`v1.0.0`)",
+          "layer": "Layer 1 Tooling & Polyglot Codegen"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "CI green (`47223743533`, Ubuntu + Windows); fixed -2^2=-4 precedence, IEEE-754 double AST==StackVM parity, length-prefixed binary IR framing, and differential oracle repair loop",
+          "notes": "Zero dependencies; fixes Babel-Transmuter precedence/type bugs, replaces unframed 0x20 delimiters and Weyl PhiResonance guard"
+        }
+      }
+    },
+    {
+      "id": "mod-logic-chain-judge",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "eyeoverthink/logic-chain-judge",
+          "repoOrPackage": "`v1.0.0` (Python 3.10+ stdlib)",
+          "layer": "Layer 3 Epistemic Judge"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "321 automated tests passing on Ubuntu & Windows; 32/32 planted fakes caught; Python->Node SVA-ER/1 CI green",
+          "notes": "Community corpus Issue #1 open"
+        }
+      }
+    },
+    {
+      "id": "mod-moe-router-micro",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "MoE Router Micro (Sparse Top-2 MoE)",
+          "repoOrPackage": "`eyeoverthink/moe-router-micro` (`v1.0.0`) + Live Trainer `https://eyeoverthink.github.io/moe-router-micro/`",
+          "layer": "Trainable Sparse Routing Extraction (8 x [8->16->8] Experts + Wired AuxLoss)"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "3/3 tests + <1e-6 central finite-diff gradient checks + CI + live Pages trainer (500 steps -> 100.0% accuracy, expert weights + AuxLoss updated)",
+          "notes": "Cleanly extracted from real__Real-Moe-Router-Trained.html: unfreezes experts, wires Switch-style AuxLoss gradients, uses He/Xavier init, fixes 499/500 UI counter"
+        }
+      }
+    },
+    {
+      "id": "mod-sva-agentic-web",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "SVA Open Agentic Web Node",
+          "repoOrPackage": "`eyeoverthink/sva-agentic-web` (`v1.0.0`) + Live Node `https://eyeoverthink.github.io/sva-agentic-web/`",
+          "layer": "Open Agentic Web Challenge — MVP Profile 0.3 + NANDA AgentFacts + Mozilla BYOK + 5-tool MCP + @eyeoverthink/sva-gate@1.0.0"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "CI green (`47217024242`, Ubuntu + Windows, 8/8 tests + validate-oaw); Pages live (`47217091995`, .well-known/agent-card.json + MVP Profile 0.3 verified)",
+          "notes": "Hosted HTTPS agentic web node with SVA-ER/1 + IETF AER-1 interop, origin-only BYOK, sly_data deny-by-default isolation, and human-owned irreversible write confirmation"
+        }
+      }
+    },
+    {
+      "id": "mod-sva-forge-guard",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "SVA-Forge Guard (Codegeist 2026)",
+          "repoOrPackage": "`eyeoverthink/sva-forge-guard` (`v1.0.1`) + Live Demo `https://eyeoverthink.github.io/sva-forge-guard/`",
+          "layer": "Codegeist 2026 — Atlassian Forge + Rovo Agent + 5-tool MCP + @eyeoverthink/sva-gate@1.0.0"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "CI green (`47216411430`, Ubuntu + Windows, 9/9 tests + manifest check); Pages live (6/6 QA PASS + SEALED + QUARANTINED `<untrusted>` Sentinel envelope verified, 0 console errors, 0 external calls)",
+          "notes": "Includes split-token PII sealing with <untrusted> quarantine, Unicode stego carrier scanner, WebCrypto Ed25519 simulator, SVA-ER/1 + AER-1 verification, SVA-JEV/1 RFC judge"
+        }
+      }
+    },
+    {
+      "id": "mod-sva-gate",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "@eyeoverthink/sva-gate",
+          "repoOrPackage": "https://www.npmjs.com/package/@eyeoverthink/sva-gate (`1.0.0`) + `eyeoverthink/sva-gate`",
+          "layer": "All 3 Layers (SDK + CLI + 6-tool stdio MCP + Python)"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "Live on npmjs.org (`npx @eyeoverthink/sva-gate@1.0.0 self-test` PASS); CI green on Ubuntu/Windows/Python",
+          "notes": "Zero external runtime deps, 31.5 kB tarball"
+        }
+      }
+    },
+    {
+      "id": "mod-sva-standard",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "eyeoverthink/sva-standard",
+          "repoOrPackage": "`v1.7.0` + 5 offline browser labs",
+          "layer": "Layers 1-3 Open Wire Specs"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "106/106 golden vectors across Node V8, Browser WebCrypto, Pure Java 25; 2 merged IETF AER-1 PRs",
+          "notes": "Pinned aer1-svaer1 LF blob SHA-256 unchanged"
+        }
+      }
+    },
+    {
+      "id": "mod-sva-voice-shield",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "SVA Voice Shield (Twilio Voice AI Hackathon)",
+          "repoOrPackage": "`eyeoverthink/sva-voice-shield` (`v1.0.0`) + Live Simulator `https://eyeoverthink.github.io/sva-voice-shield/`",
+          "layer": "Twilio Voice AI Hackathon — ConversationRelay WS/TwiML + Spoken PII Normalizer + @eyeoverthink/sva-gate@1.0.0"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 local HTTP/WS tests + CI + live Pages simulator QA (WebCrypto Ed25519 receipt, spoken SSN/card redaction, TTS leak blocking, 0 console errors)",
+          "notes": "Seals E.164 caller numbers, spoken digit SSNs/cards, and dictated emails before LLM; halts on barge-in; mints zero-PII SVA-ER/1 compliance receipt on hang-up"
+        }
+      }
+    },
+    {
+      "id": "mod-trust-gated-ternary",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "eyeoverthink/trust-gated-ternary",
+          "repoOrPackage": "`v1.0.0` + GitHub Pages offline demo",
+          "layer": "Deterministic Selective Compute"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "15 multi-seed runs / 1,680 verified ticks with 0 cell mismatches; 4.13x steady-state speedup",
+          "notes": "Fixed-point upstream propagation bug repaired in v1.1"
+        }
+      }
+    },
+    {
+      "id": "mod-vsa-hdc-16k",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "vsa-hdc-16k (SplitMix64 MAP-VSA)",
+          "repoOrPackage": "`eyeoverthink/vsa-hdc-16k` (`v1.0.0`)",
+          "layer": "High-Dimensional Symbolic Memory (Node.js + Python bit-parity)"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "5/5 Node tests + 2/2 Python unittests + exact Node<->Python SplitMix64 hex parity; benchmark measured 100.0% recall through k=100 superposed items & 100.0% at 50% dims (8,192 bits)",
+          "notes": "Replaces math.sin() low-entropy seeds with SplitMix64 + FNV-1a-64, prevents XOR A^A=0 self-cancellation via Int32Array IntegerAccumulator"
+        }
+      }
+    }
+  ],
+  "pocBatches": [
+    {
+      "id": "vps-html-library-batch-02",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "frayvm__Frayvm-Isa-V2-Banks.html",
+            "category": "Compiler / Virtual Machine / ISA",
+            "grade": "YELLOW",
+            "reason": "Real 8-bank (256-slot) ISA explorer, search/bank/tier filters, and working 27-vector JS VM gate runner; however ~130 of 160 LIVE ops emit stack_op_* stubs (including invalid JS identifier stack_op_feven?()) with no editable bytecode REPL and external Google Fonts contradicting offline footer",
+            "nextAction": "Replace stack_op_* stubs with real backend codegen or mark RESERVED, fix FEVEN? identifier, and add editable bytecode REPL"
+          },
+          {
+            "name": "rigidbody__Rigidbody-Collision-Dna-Crossover.html",
+            "category": "Physics / Evolutionary Simulation",
+            "grade": "YELLOW",
+            "reason": "Real 60Hz 2D circle rigidbody physics on 1280x720 canvas with 256-bp ATGC genomes, Shannon entropy (1.99), 6-frame translation, midpoint crossover, and WebCrypto SHA-256 block logs; marred by >100% inheritance readout (63% A / 63% B) and phi-quantum / consciousness / unbacked WASM labels",
+            "nextAction": "Fix inheritance percentages to sum to 100%, strip Quantum/WASM/Go->Java theater copy, and retain physics+genetics core"
+          },
+          {
+            "name": "fraymus__Fraymus-V2-Adversarial-Security.html",
+            "category": "Security / Cryptography",
+            "grade": "YELLOW",
+            "reason": "Real WebCrypto HMAC-SHA256, constant-time diff verify, selectable 48/128/256-bit tags, nonce/counter/TTL replay controls, dual ZW/Emoji carrier decoding, and honest VULN markers for pre-load/patching browser limits; marred by Attack 05/07/09 verdict/state logic bugs and simulated string integrity checks",
+            "nextAction": "Fix Attack 05/07/09 state & async race in RUN ALL 14 ATTACKS, fix Attack 14 0.0yr math, and hash real runtime payloads"
+          },
+          {
+            "name": "search__Search-Sort-Agent-Programmer-Real.html",
+            "category": "Algorithms / Agent Orchestrator UI",
+            "grade": "RED",
+            "reason": "No search or sorting algorithm present; clicking SEARCH on 'quicksort' or CATEGORIZE/TAG with 0 files fabricates Truth Ledger confidence scores (VERIFIED BY SOURCE 81% / OBSERVED 72%), and mid-pane collapses to 1-char strip at 769px width causing ELEMENT_OCCLUDED",
+            "nextAction": "Archive privately; remove fabricated Truth Ledger injections on empty inputs and fix responsive layout if ever rewritten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-01",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "fraynix__FRAYNIX_x5f_EP3_x5f_OFFLINE.html",
+            "category": "Physics / OPEG",
+            "grade": "GREEN",
+            "reason": "EP3 Puiseux characteristic math det(H-lamI) = -lam(lam^2 + gamma^2 - 2g^2) = 0 aligns with validated OPEG/1 numerical lab",
+            "nextAction": "Cross-check exact perturbation sign (lambda^3 = -g^2 * eps) against opeg-lab.html"
+          },
+          {
+            "name": "fraynix__Fraynix-Opeg-Rsan-Payload-Unblock-Ollama-Ep3-Puiseux-Protocol.html",
+            "category": "Physics / OPEG",
+            "grade": "YELLOW",
+            "reason": "Core OPEG S0-S4 state machine and R_san sanitizer flow are sound, but embeds hardcoded phi^75 seal and Orchestrator_Law prompt text",
+            "nextAction": "Replace phi^75 string seal with real SVA-ER/1 Ed25519 signature via @eyeoverthink/sva-gate"
+          },
+          {
+            "name": "directive__Directive-2-Hdc-16384-Particle-Id-In-Order.html",
+            "category": "VSA / HDC",
+            "grade": "RED",
+            "reason": "100% static hardcoded JSON/WebP prompt template (zero 16,384-D VSA math or recall code); self-contradictory claims (calls 2KB/HV 16384-D bipolar +-1, 0.47 Hamming distance at 7.7 sigma, phi^75 seal)",
+            "nextAction": "Archive privately; real SplitMix64 16,384-D implementation built cleanly from scratch in eyeoverthink/vsa-hdc-16k (GREEN)"
+          },
+          {
+            "name": "babel__Babel-Transmuter-Repl-Live (1).html",
+            "category": "Compilers / Bytecode",
+            "grade": "YELLOW",
+            "reason": "Real client-side integer arithmetic Lexer->Parser->AST->EVAL/C/x86-64 REPL (NOT schema->ER-graph->binary opcode); bugs: -2^2 unary precedence mismatch (=4 vs -4), C float vs ASM int64 mismatch on 2^-2, empty submit no-op",
+            "nextAction": "Cleanly salvageable as an educational arithmetic compiler after fixing unary precedence & target types"
+          },
+          {
+            "name": "periodic__Periodic-Table-V2-L0 (1) (1).html",
+            "category": "ECS / Micro-Kernels",
+            "grade": "RED",
+            "reason": "No ECS micro-kernel, WASM, or benchmark; mocked genesis blocks always end in ...a1f0, RUN COPY-TRY FILTER crashes React unconditionally (TypeError .includes), contains Claude CLI billing error & SaaS royalty claims",
+            "nextAction": "Archive privately; real ECS runner already implemented cleanly in sva-foundry/ecs/systems/validate-ecs.mjs"
+          },
+          {
+            "name": "PhiResonance.of(v) >= 0.618 (SAHOO Guard Predicate)",
+            "category": "Pre-Verify Guard",
+            "grade": "YELLOW",
+            "reason": "Fail-closed guard retention is good architecture, but frac(v*phi) is Weyl-equidistributed and rejects ~62% of valid values randomly",
+            "nextAction": "Keep SAHOO fail-closed pattern; swap predicate to structural invariants & Ed25519"
+          },
+          {
+            "name": "wasm__Wasm-My-Pocket-Frayvm-Wired-V3-True-Merkle.html",
+            "category": "WASM / Merkle",
+            "grade": "YELLOW",
+            "reason": "Real line-based stack VM (Vl) and Variation-Selector (FE00-FE0F / E0100-E01EF) stego codec, but WASM bridge runs only static main()=42 binary, Merkle tree uses non-cryptographic 64-bit FNV-1a fixed 32->8->1 arity (not RFC 6962 SHA-256), and TESTS tab shows failing JZ loop test + single-line parser bug",
+            "nextAction": "Salvage clean stack VM + Variation-Selector codec; keep FNV-1a tree & phi^75 labels out of SVA repos"
+          },
+          {
+            "name": "real__Real-Moe-Router-Trained.html",
+            "category": "AI / MoE Routing",
+            "grade": "GREEN",
+            "reason": "Real offline client-side ML math (mulberry32, 8x8 softmax Top-2 MoE gate, 8 two-layer ReLU MLPs 8->16->8, live cross-entropy SGD reducing loss 2.082->0.476 and raising accuracy 0%->100%). Minor cleanups: frozen expert weights, unwired auxLoss display label, 499/500 off-by-one counter, stale 88.9% footer",
+            "nextAction": "Extracted, hardened & shipped cleanly with joint expert/AuxLoss SGD in eyeoverthink/moe-router-micro (GREEN)"
+          },
+          {
+            "name": "directive__Directive-3-Moe-Gating-Topk-8-Experts-In-Order.html",
+            "category": "AI / MoE Routing",
+            "grade": "RED",
+            "reason": "100% static hardcoded JSON/SVG prompt template (zero softmax, Top-K gating math, or routing code); contradictory utilization stats (0.95 utilization while tokens_per_expert shows 124..8 skew) & phi^75 / CERN labels",
+            "nextAction": "Archive privately; use real__Real-Moe-Router-Trained.html (GREEN) as genuine client-side MoE reference"
+          },
+          {
+            "name": "nvd__Nvd-Nist-Live-Api (1) (1).html",
+            "category": "Security / CVE",
+            "grade": "RED",
+            "reason": "Fabricates 200 OK NVD API logs locally with 0 external requests (7 hardcoded CVEs); broken .wasm links download the HTML file itself; static dummy hex bytes; pasted LLM billing text & RSA-65536 sci-fi claims",
+            "nextAction": "Archive privately; do not reuse in public repos"
+          },
+          {
+            "name": "live__Live-Cve-Feed-Wired (1) (1).html",
+            "category": "Security / CVE",
+            "grade": "RED",
+            "reason": "Earlier/sibling mock duplicating 5 hardcoded CVEs with placeholder hashes (0xdead beef...), 0 external calls, contradictory metrics (99.9% vs 70.0%), and pasted LLM residue",
+            "nextAction": "Archive privately; nothing unique to salvage"
+          },
+          {
+            "name": "anti__Anti_Tamper_Fraymus_V1.html",
+            "category": "Security / Integrity",
+            "grade": "YELLOW",
+            "reason": "Real WebCrypto SHA-256 / 18-byte truncated HMAC-SHA256 dual-carrier watermarker, WASM custom-section injector, and local Chat Guard scoring, wrapped inside mocked 8-file monitor with duplicate alert logging, mismatched HoloFS canaryIds, and sci-fi copy",
+            "nextAction": "Salvage WebCrypto HMAC watermarker & Chat Guard scoring; Ed25519 receipts handled by @eyeoverthink/sva-gate"
+          },
+          {
+            "name": "canary__Canary-Dead-Man-Switch (1) (1).html",
+            "category": "Security / Governance",
+            "grade": "YELLOW",
+            "reason": "Hybrid: genuine WebCrypto HMAC-SHA256 token check + dual-carrier Zero-Width & Variation-Selector watermarking (U+FE00..FE0F, U+E0100..E01EF), wrapped in a mocked 8-file monitor with infinite 2s alert spam, stale Chat Guard textarea reactivity, and sci-fi labels",
+            "nextAction": "Extract clean stego/HMAC utility; defensive stego-carrier scanner incorporated into sva-forge-guard"
+          },
+          {
+            "name": "fraymus__Fraymus-V6-Pheromone-Trails.html",
+            "category": "Physarum / Spatial",
+            "grade": "YELLOW",
+            "reason": "Real 100x100 3x3 spatial pheromone diffusion & evaporation grid (Three.js CanvasTexture), but genome rule-priority stalls on AGE>=3->REPRO until manual Stimulus, births counter stays 0, and static log recap contradicts live telemetry",
+            "nextAction": "Fix rule-priority order and births counter; reuse clean 100x100 diffusion kernel in trust-gated-ternary spatial benchmark"
+          },
+          {
+            "name": "fraymus__Fraymus-V8-Busy-Beaver.html",
+            "category": "CS / Computability",
+            "grade": "RED",
+            "reason": "Misleading titular claim: no deterministic Turing machine runner/tape executes and BB(5) table conflates S(5)=47,176,870 steps with Sigma(5)=4,098 ones (plus 10^8 vs 100,000 arithmetic slip). Embedded 100x100 canvas ALife grid and anti-phi-numerology explainer are real",
+            "nextAction": "Fix Sigma(5)=4,098 and extract ALife/proof explainer separately, or build real deterministic BB(1..4) TM runner"
+          },
+          {
+            "name": "QUANTUM_PHI_HARMONIC_REPLICATION_EQUATIONS (RSA-65536 in 6.06s)",
+            "category": "Crypto / Math Claim",
+            "grade": "RED",
+            "reason": "T(p,n) depends smoothly on real ratio p/n with zero modular divisibility sensitivity (10^-9864 scale for 65536-bit semiprimes); cannot factor RSA",
+            "nextAction": "Archive privately only; exclude from all public hackathon/research repos"
+          }
+        ]
+      }
+    }
+  ]
+}

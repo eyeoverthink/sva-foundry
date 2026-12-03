@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SVA Foundry — Live ECS Mission Control</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <style>
+    :root {
+      --bg: #070d19;
+      --surface: #0f172a;
+      --panel: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --blue: #2563eb;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --cyan: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand h1 { margin: 0; font-size: 22px; }
+    .sub { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+    .lock-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #14532d;
+      color: #4ade80;
+      border: 1px solid #22c55e;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .kpi .k { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+    .kpi .v { font-size: 22px; font-weight: 800; margin-top: 4px; }
+    h2 { margin: 22px 0 12px; font-size: 17px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card h3 { margin: 0; font-size: 15px; }
+    .meta { color: var(--muted); font-size: 12px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    a.btn, button {
+      display: inline-block;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      border: 0;
+      border-radius: 6px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    a.btn.sec, button.sec { background: var(--panel); border: 1px solid var(--border); color: var(--text); }
+    button.active { background: var(--blue); border-color: var(--cyan); }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .pill.GREEN { background: #14532d; color: #4ade80; border: 1px solid #22c55e; }
+    .pill.YELLOW { background: #78350f; color: #fde68a; border: 1px solid #f59e0b; }
+    .pill.RED { background: #7f1d1d; color: #fca5a5; border: 1px solid #ef4444; }
+    .pill.PENDING { background: #1e293b; color: #cbd5e1; border: 1px solid #475569; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 12px;
+    }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--panel); color: var(--muted); font-size: 11px; text-transform: uppercase; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--cyan); }
+    footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="./icon.svg" alt="SVA Foundry Icon" width="42" height="42">
+        <div>
+          <h1>SVA Foundry — Live ECS Mission Control</h1>
+          <p class="sub">Data-driven Entity-Component System tracking eligible hackathons, verified green modules, and empirical POC audits</p>
+        </div>
+      </div>
+      <span id="frozenLock" class="lock-pill">Loading ECS snapshot...</span>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><div class="k">Open Eligible Pools</div><div class="v" id="kpiCash">-</div></div>
+      <div class="kpi"><div class="k">Verified Modules</div><div class="v" id="kpiMods">-</div></div>
+      <div class="kpi"><div class="k">Triaged VPS POCs</div><div class="v" id="kpiPocs">-</div></div>
+      <div class="kpi"><div class="k">Total ECS Entities</div><div class="v" id="kpiEntities">-</div></div>
+    </div>
+
+    <h2>1. Hackathon Waves ($210,000 Open Eligible Pools)</h2>
+    <div class="grid" id="hackGrid"></div>
+
+    <h2>2. Verified Reusable Modules</h2>
+    <div class="grid" id="modGrid"></div>
+
+    <h2>3. Empirical VPS POC Audit Explorer</h2>
+    <div class="filters">
+      <button type="button" id="filter-all" class="sec active">All</button>
+      <button type="button" id="filter-green" class="sec">GREEN</button>
+      <button type="button" id="filter-yellow" class="sec">YELLOW</button>
+      <button type="button" id="filter-red" class="sec">RED</button>
+      <span class="meta" id="filterSummary">Loading...</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Batch</th>
+          <th>Artifact</th>
+          <th>Category</th>
+          <th>Grade</th>
+          <th>Empirical Audit Finding</th>
+          <th>Next Action</th>
+        </tr>
+      </thead>
+      <tbody id="pocTableBody"></tbody>
+    </table>
+
+    <footer>
+      <div>Auto-synced by <code>validate-ecs.mjs --report</code> from <code>ecs/entities/*.json</code></div>
+      <div><a href="https://github.com/eyeoverthink/sva-foundry" target="_blank" rel="noreferrer">GitHub: eyeoverthink/sva-foundry</a></div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      let allPocRows = [];
+      let currentFilter = 'ALL';
+
+      function el(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined && text !== null) node.textContent = String(text);
+        return node;
+      }
+
+      function renderPocs() {
+        const tbody = document.getElementById('pocTableBody');
+        while (tbody.firstChild) tbody.removeChild(tbody.firstChild);
+        const shown = currentFilter === 'ALL' ? allPocRows : allPocRows.filter((r) => r.grade === currentFilter);
+        document.getElementById('filterSummary').textContent = `Showing ${shown.length} of ${allPocRows.length} triaged POCs`;
+        for (const r of shown) {
+          const tr = document.createElement('tr');
+          tr.appendChild(el('td', 'meta', r.batchId));
+          const tdName = document.createElement('td');
+          tdName.appendChild(el('code', null, r.name));
+          tr.appendChild(tdName);
+          tr.appendChild(el('td', null, r.category));
+          const tdGrade = document.createElement('td');
+          tdGrade.appendChild(el('span', `pill ${r.grade}`, r.grade));
+          tr.appendChild(tdGrade);
+          tr.appendChild(el('td', null, r.reason));
+          tr.appendChild(el('td', 'meta', r.nextAction));
+          tbody.appendChild(tr);
+        }
+      }
+
+      function setActiveFilter(btnId, grade) {
+        currentFilter = grade;
+        for (const id of ['filter-all', 'filter-green', 'filter-yellow', 'filter-red']) {
+          document.getElementById(id).classList.toggle('active', id === btnId);
+        }
+        renderPocs();
+      }
+
+      document.getElementById('filter-all').addEventListener('click', () => setActiveFilter('filter-all', 'ALL'));
+      document.getElementById('filter-green').addEventListener('click', () => setActiveFilter('filter-green', 'GREEN'));
+      document.getElementById('filter-yellow').addEventListener('click', () => setActiveFilter('filter-yellow', 'YELLOW'));
+      document.getElementById('filter-red').addEventListener('click', () => setActiveFilter('filter-red', 'RED'));
+
+      fetch('./ecs-snapshot.json')
+        .then((r) => r.json())
+        .then((snap) => {
+          document.getElementById('frozenLock').textContent = `Frozen Lock: ${snap.frozenIsolation}`;
+          document.getElementById('kpiCash').textContent = '$' + Number(snap.totals.openCashUsd).toLocaleString();
+          document.getElementById('kpiMods').textContent = `${snap.totals.modulesGreen} / ${snap.totals.modules} GREEN`;
+          document.getElementById('kpiEntities').textContent = String(snap.totals.entities);
+
+          const hackGrid = document.getElementById('hackGrid');
+          for (const h of snap.hackathons) {
+            const m = h.components.meta;
+            const r = h.components.rules;
+            const s = h.components.submission;
+            const bp = h.components.build_plan;
+            const card = el('div', 'card');
+            const top = document.createElement('div');
+            top.appendChild(el('div', 'meta', `Wave ${m.wave} · Deadline ${m.deadline} · $${Number(m.prizeUsd).toLocaleString()}`));
+            top.appendChild(el('h3', null, m.name));
+            top.appendChild(el('p', 'meta', bp.concept));
+            top.appendChild(el('span', `pill ${r.openToIndividuals ? 'GREEN' : 'RED'}`, s.status));
+            card.appendChild(top);
+
+            const acts = el('div', 'actions');
+            if (s.liveDemoUrl) {
+              const live = el('a', 'btn', 'Live Demo');
+              live.href = s.liveDemoUrl;
+              live.target = '_blank';
+              live.rel = 'noreferrer';
+              acts.appendChild(live);
+            }
+            if (s.repoUrl) {
+              const repo = el('a', 'btn sec', 'GitHub Repo');
+              repo.href = s.repoUrl;
+              repo.target = '_blank';
+              repo.rel = 'noreferrer';
+              acts.appendChild(repo);
+            }
+            card.appendChild(acts);
+            hackGrid.appendChild(card);
+          }
+
+          const modGrid = document.getElementById('modGrid');
+          for (const mod of snap.modules) {
+            const id = mod.components.identity;
+            const v = mod.components.verification;
+            const card = el('div', 'card');
+            const top = document.createElement('div');
+            top.appendChild(el('span', `pill ${v.grade}`, v.grade));
+            top.appendChild(el('h3', null, id.name));
+            top.appendChild(el('div', 'meta', id.layer));
+            top.appendChild(el('p', 'meta', v.evidence));
+            card.appendChild(top);
+            modGrid.appendChild(card);
+          }
+
+          allPocRows = [];
+          const counts = { GREEN: 0, YELLOW: 0, RED: 0, PENDING: 0 };
+          for (const batch of snap.pocBatches) {
+            for (const item of batch.components.items) {
+              counts[item.grade] = (counts[item.grade] || 0) + 1;
+              allPocRows.push({ batchId: batch.id, ...item });
+            }
+          }
+          document.getElementById('kpiPocs').textContent = `${allPocRows.length} (${counts.GREEN}G / ${counts.YELLOW}Y / ${counts.RED}R)`;
+          renderPocs();
+        })
+        .catch((err) => {
+          document.getElementById('frozenLock').textContent = 'Snapshot load error: ' + err.message;
+        });
+    })();
+  </script>
+</body>
+</html>

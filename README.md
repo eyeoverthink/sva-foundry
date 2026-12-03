@@ -5,6 +5,7 @@
 
 **Data-Driven Entity-Component System (ECS) Mission Hub** for EyeOverThink's post-`v1.0` engineering waves, verified engine modules, and systematic empirical audit of `1,130` local/VPS proof-of-concept HTML apps (`424` unique normalized titles).
 
+- **Live Mission Control Web Hub:** https://eyeoverthink.github.io/sva-foundry/
 - **Live Generated Mission Board:** [DASHBOARD.md](DASHBOARD.md)
 - **Devpost Submission & Demo Kits (`$210,000` Pools):** [submissions/CHECKLIST.md](submissions/CHECKLIST.md)
 - **Frozen Contest Isolation:** `#BuildHybridAI 2026` submission [`eyeoverthink/eyeoverthink-agency`](https://github.com/eyeoverthink/eyeoverthink-agency) (`7a07474`) is kept completely untouched during judging; `validate-ecs.mjs` enforces that no new build targets or mutates that repository.
@@ -45,7 +46,7 @@ Rules and eligibility verified directly against official Devpost listings:
 ## 3. VPS POC Triage & Salvaged Engineering (`GREEN` / `YELLOW` / `RED`)
 
 - **`bayesian-lattice-core` (`GREEN`):** Hardened, zero-dependency Java 21+ evolution of `SentientCore.java` ([`eyeoverthink/bayesian-lattice-core`](https://github.com/eyeoverthink/bayesian-lattice-core)) with Welford variance, exact `long` timestamps, monotonic Beta variance oracle, and Java → Node `SVA-ER/1` verification.
-- **VPS HTML Library (`1,130` files):** Systematic live-browser audit grades tracked in [DASHBOARD.md](DASHBOARD.md) and [poc-vps-html-library.json](ecs/entities/poc-vps-html-library.json).
+- **VPS HTML Library (`1,130` files):** Systematic live-browser audit grades tracked across `Batch 01` + `Batch 02` (`20` triaged items, `0 PENDING`) in [DASHBOARD.md](DASHBOARD.md), [poc-vps-html-library.json](ecs/entities/poc-vps-html-library.json), and [poc-vps-html-library-batch-02.json](ecs/entities/poc-vps-html-library-batch-02.json).
 
 ## License
 
