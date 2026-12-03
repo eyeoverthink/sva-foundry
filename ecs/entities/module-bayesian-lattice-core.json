@@ -1,0 +1,16 @@
+{
+  "id": "mod-bayesian-lattice-core",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Bayesian Lattice Core",
+      "repoOrPackage": "`eyeoverthink/bayesian-lattice-core` (`v1.0.0`)",
+      "layer": "Layer 2/3 Java 21+ — Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Concept Lattice, SvaEr1Exporter"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "CI green (`47219317932`, Ubuntu + Windows, 6/6 Java regression suites + Java->Node SVA-ER/1 verification via `@eyeoverthink/sva-gate`)",
+      "notes": "Upgraded SentientCore prototype: fixed float32 131s timestamp quantization, Welford variance, monotonic Beta variance oracle, atomic immutable records, and removed echo double-counting"
+    }
+  }
+}

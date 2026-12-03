@@ -1,0 +1,16 @@
+{
+  "id": "mod-sva-voice-shield",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "SVA Voice Shield (Twilio Voice AI Hackathon)",
+      "repoOrPackage": "`eyeoverthink/sva-voice-shield` (`v1.0.0`) + Live Simulator `https://eyeoverthink.github.io/sva-voice-shield/`",
+      "layer": "Twilio Voice AI Hackathon — ConversationRelay WS/TwiML + Spoken PII Normalizer + @eyeoverthink/sva-gate@1.0.0"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 local HTTP/WS tests + CI + live Pages simulator QA (WebCrypto Ed25519 receipt, spoken SSN/card redaction, TTS leak blocking, 0 console errors)",
+      "notes": "Seals E.164 caller numbers, spoken digit SSNs/cards, and dictated emails before LLM; halts on barge-in; mints zero-PII SVA-ER/1 compliance receipt on hang-up"
+    }
+  }
+}

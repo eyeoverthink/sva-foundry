@@ -21,8 +21,9 @@
       "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0", "@eyeoverthink/privacy-membrane@1.3.0"]
     },
     "submission": {
-      "status": "planned",
-      "repoUrl": ""
+      "status": "built_ci_green_ready_for_twilio_number",
+      "repoUrl": "https://github.com/eyeoverthink/sva-voice-shield",
+      "liveDemoUrl": "https://eyeoverthink.github.io/sva-voice-shield/"
     }
   }
 }
