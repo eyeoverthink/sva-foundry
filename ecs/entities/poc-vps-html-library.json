@@ -61,9 +61,9 @@
       {
         "name": "real__Real-Moe-Router-Trained.html",
         "category": "AI / MoE Routing",
-        "grade": "PENDING",
-        "reason": "Potentially useful routing weights/demo for local model dispatch",
-        "nextAction": "Inspect weights vs mock fixtures; verify empirical accuracy"
+        "grade": "GREEN",
+        "reason": "Real offline client-side ML math (mulberry32, 8x8 softmax Top-2 MoE gate, 8 two-layer ReLU MLPs 8->16->8, live cross-entropy SGD reducing loss 2.082->0.476 and raising accuracy 0%->100%). Minor cleanups: frozen expert weights, unwired auxLoss display label, 499/500 off-by-one counter, stale 88.9% footer",
+        "nextAction": "Strong candidate for clean open-source standalone extraction or Wave 3/4 demo component"
       },
       {
         "name": "directive__Directive-3-Moe-Gating-Topk-8-Experts-In-Order.html",
@@ -75,16 +75,16 @@
       {
         "name": "nvd__Nvd-Nist-Live-Api (1) (1).html",
         "category": "Security / CVE",
-        "grade": "PENDING",
-        "reason": "High-value Codegeist / DevSecOps tooling candidate (live NVD CVE integration)",
-        "nextAction": "Audit API handling and pair with OPEG/1 receipt verification"
+        "grade": "RED",
+        "reason": "Fabricates 200 OK NVD API logs locally with 0 external requests (7 hardcoded CVEs); broken .wasm links download the HTML file itself; static dummy hex bytes; pasted LLM billing text & RSA-65536 sci-fi claims",
+        "nextAction": "Archive privately; do not reuse in public repos"
       },
       {
         "name": "live__Live-Cve-Feed-Wired (1) (1).html",
         "category": "Security / CVE",
-        "grade": "PENDING",
-        "reason": "Real-time CVE ingestion candidate for Software Teams security workflows",
-        "nextAction": "Inspect feed parsing and SSRF/XSS sanitization"
+        "grade": "RED",
+        "reason": "Earlier/sibling mock duplicating 5 hardcoded CVEs with placeholder hashes (0xdead beef...), 0 external calls, contradictory metrics (99.9% vs 70.0%), and pasted LLM residue",
+        "nextAction": "Archive privately; nothing unique to salvage"
       },
       {
         "name": "anti__Anti_Tamper_Fraymus_V1.html",
@@ -96,9 +96,9 @@
       {
         "name": "canary__Canary-Dead-Man-Switch (1) (1).html",
         "category": "Security / Governance",
-        "grade": "PENDING",
-        "reason": "Strong conceptual match to SVA-GOV/1 operator kill-switch stones",
-        "nextAction": "Inspect implementation for fail-closed edge cases"
+        "grade": "YELLOW",
+        "reason": "Hybrid: genuine WebCrypto HMAC-SHA256 token check + dual-carrier Zero-Width & Variation-Selector watermarking (U+FE00..FE0F, U+E0100..E01EF), wrapped in a mocked 8-file monitor with infinite 2s alert spam, stale Chat Guard textarea reactivity, and sci-fi labels",
+        "nextAction": "Extract clean stego/HMAC utility; defensive stego-carrier scanner incorporated into sva-forge-guard"
       },
       {
         "name": "fraymus__Fraymus-V6-Pheromone-Trails.html",

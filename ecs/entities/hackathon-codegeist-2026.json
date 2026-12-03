@@ -21,8 +21,9 @@
       "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0"]
     },
     "submission": {
-      "status": "planned",
-      "repoUrl": ""
+      "status": "built_ci_green_ready_for_forge_deploy",
+      "repoUrl": "https://github.com/eyeoverthink/sva-forge-guard",
+      "liveDemoUrl": "https://eyeoverthink.github.io/sva-forge-guard/"
     }
   }
 }
