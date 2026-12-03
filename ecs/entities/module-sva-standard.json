@@ -1,0 +1,16 @@
+{
+  "id": "mod-sva-standard",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "eyeoverthink/sva-standard",
+      "repoOrPackage": "`v1.7.0` + 5 offline browser labs",
+      "layer": "Layers 1-3 Open Wire Specs"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "106/106 golden vectors across Node V8, Browser WebCrypto, Pure Java 25; 2 merged IETF AER-1 PRs",
+      "notes": "Pinned aer1-svaer1 LF blob SHA-256 unchanged"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mod-logic-chain-judge",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "eyeoverthink/logic-chain-judge",
+      "repoOrPackage": "`v1.0.0` (Python 3.10+ stdlib)",
+      "layer": "Layer 3 Epistemic Judge"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "321 automated tests passing on Ubuntu & Windows; 32/32 planted fakes caught; Python->Node SVA-ER/1 CI green",
+      "notes": "Community corpus Issue #1 open"
+    }
+  }
+}

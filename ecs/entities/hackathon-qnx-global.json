@@ -1,0 +1,28 @@
+{
+  "id": "qnx-global-2026",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 1,
+      "name": "QNX Global Hackathon",
+      "prizeUsd": 50000,
+      "deadline": "2026-12-15",
+      "url": "https://devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "ELIGIBLE (Open worldwide; QEMU or Host Tools accepted, no hardware required)",
+      "openToIndividuals": true,
+      "requiredTech": ["QNX SDP 8.0 (QNX Everywhere free license)", "QEMU / Raspberry Pi 5 / Host Tooling"],
+      "deliverables": ["Public OSS repo", "QNX build/run docs & codelab", "<3m YouTube demo video running on QEMU or host"]
+    },
+    "build_plan": {
+      "concept": "QNX-SVA-Gate (Category 4 Developer Tooling $4k + Grand $10k + Best Codelab $3.5k)",
+      "coreStack": "QNX 8.0 QEMU target + C99/Node host telemetry gate (OPEG/1 + offline clock=unattested SVA-ER/1 receipts) + step-by-step codelab",
+      "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0"]
+    },
+    "submission": {
+      "status": "ready_to_build",
+      "repoUrl": ""
+    }
+  }
+}

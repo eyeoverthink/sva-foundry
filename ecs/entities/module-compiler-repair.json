@@ -1,0 +1,16 @@
+{
+  "id": "mod-compiler-repair",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "compiler-guided-transpiler (PhilosophersStone + Babel IR)",
+      "repoOrPackage": "Salvaged from PhilosophersStone + BinaryKnowledgeEncoder",
+      "layer": "Layer 1 Tooling & Polyglot Codegen"
+    },
+    "verification": {
+      "grade": "YELLOW",
+      "evidence": "Sound execution-feedback compiler repair loop and stack bytecode VM (`0x58`/`0x5A`)",
+      "notes": "Fix `0x20` relation arity, pair compilation with unit-test equivalence, replace Weyl `PhiResonance` predicate"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "open-agentic-web-2027",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 3,
+      "name": "Open Agentic Web Challenge (Cognizant + MIT NANDA)",
+      "prizeUsd": 10000,
+      "deadline": "2027-01-11",
+      "url": "https://devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "ELIGIBLE (Open worldwide to individuals, students & researchers)",
+      "openToIndividuals": true,
+      "requiredTech": ["Open Agentic Web spec", "Open-source web stack + hosted live URL"],
+      "deliverables": ["Publicly hosted agentic web URL", "Open-source repo", "<2m YouTube demo video"]
+    },
+    "build_plan": {
+      "concept": "SVA Open Agentic Web Node",
+      "coreStack": "Hosted open agentic web node + @eyeoverthink/sva-gate MCP + cross-format SVA-ER/1 <-> IETF AER-1 receipt verification + SVA-JEV/1 judge",
+      "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0"]
+    },
+    "submission": {
+      "status": "planned",
+      "repoUrl": ""
+    }
+  }
+}

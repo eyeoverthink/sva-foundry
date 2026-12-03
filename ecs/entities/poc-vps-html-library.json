@@ -1,0 +1,126 @@
+{
+  "id": "vps-html-library-batch-01",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "fraynix__FRAYNIX_x5f_EP3_x5f_OFFLINE.html",
+        "category": "Physics / OPEG",
+        "grade": "GREEN",
+        "reason": "EP3 Puiseux characteristic math det(H-lamI) = -lam(lam^2 + gamma^2 - 2g^2) = 0 aligns with validated OPEG/1 numerical lab",
+        "nextAction": "Cross-check exact perturbation sign (lambda^3 = -g^2 * eps) against opeg-lab.html"
+      },
+      {
+        "name": "fraynix__Fraynix-Opeg-Rsan-Payload-Unblock-Ollama-Ep3-Puiseux-Protocol.html",
+        "category": "Physics / OPEG",
+        "grade": "YELLOW",
+        "reason": "Core OPEG S0-S4 state machine and R_san sanitizer flow are sound, but embeds hardcoded phi^75 seal and Orchestrator_Law prompt text",
+        "nextAction": "Replace phi^75 string seal with real SVA-ER/1 Ed25519 signature via @eyeoverthink/sva-gate"
+      },
+      {
+        "name": "directive__Directive-2-Hdc-16384-Particle-Id-In-Order.html",
+        "category": "VSA / HDC",
+        "grade": "YELLOW",
+        "reason": "Sound 16,384-D integer MAP-VSA accumulator pattern; check PRNG bit entropy (avoid sin()-truncated seeds)",
+        "nextAction": "Inspect source and benchmark SplitMix64 capacity curve (k items vs recall)"
+      },
+      {
+        "name": "babel__Babel-Transmuter-Repl-Live (1).html",
+        "category": "Compilers / Bytecode",
+        "grade": "YELLOW",
+        "reason": "Clean ER-graph IR and opcode encoder/decoder flow; verify 0x20 RELATION parsing does not collide without explicit length byte",
+        "nextAction": "Inspect source; extract variable-length opcode decoder + explicit length header"
+      },
+      {
+        "name": "periodic__Periodic-Table-V2-L0 (1) (1).html",
+        "category": "ECS / Micro-Kernels",
+        "grade": "YELLOW",
+        "reason": "L0/L1/L2 Break->Swap->Measure ECS benchmark idea is strong; strip unverified fractional IP/royalty claims",
+        "nextAction": "Audit HTML source for reusable ECS micro-kernel harness"
+      },
+      {
+        "name": "PhiResonance.of(v) >= 0.618 (SAHOO Guard Predicate)",
+        "category": "Pre-Verify Guard",
+        "grade": "YELLOW",
+        "reason": "Fail-closed guard retention is good architecture, but frac(v*phi) is Weyl-equidistributed and rejects ~62% of valid values randomly",
+        "nextAction": "Keep SAHOO fail-closed pattern; swap predicate to structural invariants & Ed25519"
+      },
+      {
+        "name": "wasm__Wasm-My-Pocket-Frayvm-Wired-V3-True-Merkle.html",
+        "category": "WASM / Merkle",
+        "grade": "PENDING",
+        "reason": "Candidate WASM VM + Merkle integration for QNX / SVA tooling review",
+        "nextAction": "Inspect HTML source & compare Merkle implementation to RFC 6962"
+      },
+      {
+        "name": "real__Real-Moe-Router-Trained.html",
+        "category": "AI / MoE Routing",
+        "grade": "PENDING",
+        "reason": "Potentially useful routing weights/demo for local model dispatch",
+        "nextAction": "Inspect weights vs mock fixtures; verify empirical accuracy"
+      },
+      {
+        "name": "directive__Directive-3-Moe-Gating-Topk-8-Experts-In-Order.html",
+        "category": "AI / MoE Routing",
+        "grade": "PENDING",
+        "reason": "Top-k MoE routing prototype matching structured 8-slot logic pipeline",
+        "nextAction": "Inspect source for real routing metrics vs fixture data"
+      },
+      {
+        "name": "nvd__Nvd-Nist-Live-Api (1) (1).html",
+        "category": "Security / CVE",
+        "grade": "PENDING",
+        "reason": "High-value Codegeist / DevSecOps tooling candidate (live NVD CVE integration)",
+        "nextAction": "Audit API handling and pair with OPEG/1 receipt verification"
+      },
+      {
+        "name": "live__Live-Cve-Feed-Wired (1) (1).html",
+        "category": "Security / CVE",
+        "grade": "PENDING",
+        "reason": "Real-time CVE ingestion candidate for Software Teams security workflows",
+        "nextAction": "Inspect feed parsing and SSRF/XSS sanitization"
+      },
+      {
+        "name": "anti__Anti_Tamper_Fraymus_V1.html",
+        "category": "Security / Integrity",
+        "grade": "PENDING",
+        "reason": "Integrity-checking prototype worth comparing to SVA-ER/1 & replay verify",
+        "nextAction": "Inspect tamper checks and upgrade weak hashes to Ed25519"
+      },
+      {
+        "name": "canary__Canary-Dead-Man-Switch (1) (1).html",
+        "category": "Security / Governance",
+        "grade": "PENDING",
+        "reason": "Strong conceptual match to SVA-GOV/1 operator kill-switch stones",
+        "nextAction": "Inspect implementation for fail-closed edge cases"
+      },
+      {
+        "name": "fraymus__Fraymus-V6-Pheromone-Trails.html",
+        "category": "Physarum / Spatial",
+        "grade": "PENDING",
+        "reason": "Candidate independent workload (scent diffusion) flagged in Trust-Gated Ternary Spec Section 7",
+        "nextAction": "Inspect and benchmark selective updates against optimized full diffusion"
+      },
+      {
+        "name": "fraymus__Fraymus-V8-Busy-Beaver.html",
+        "category": "CS / Computability",
+        "grade": "PENDING",
+        "reason": "Deterministic Turing machine step benchmark candidate (fuel-metered halting test)",
+        "nextAction": "Verify exact step counts against known Busy Beaver bounds"
+      },
+      {
+        "name": "QUANTUM_PHI_HARMONIC_REPLICATION_EQUATIONS (RSA-65536 in 6.06s)",
+        "category": "Crypto / Math Claim",
+        "grade": "RED",
+        "reason": "T(p,n) depends smoothly on real ratio p/n with zero modular divisibility sensitivity (10^-9864 scale for 65536-bit semiprimes); cannot factor RSA",
+        "nextAction": "Archive privately only; exclude from all public hackathon/research repos"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "sva-foundry",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Data-Driven Entity-Component System (ECS) Mission Hub for EyeOverThink / SVA: tracks verifiable engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "validate": "node ecs/systems/validate-ecs.mjs",
+    "status": "node ecs/systems/validate-ecs.mjs --report",
+    "check": "node ecs/systems/validate-ecs.mjs --check",
+    "test": "node ecs/systems/validate-ecs.mjs --check"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

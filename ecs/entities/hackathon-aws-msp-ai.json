@@ -1,0 +1,28 @@
+{
+  "id": "aws-msp-ai-2026",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 99,
+      "name": "AWS MSP AI Hackathon",
+      "prizeUsd": 64000,
+      "deadline": "2026-12-11",
+      "url": "https://devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "INELIGIBLE (APN Partner employment required)",
+      "openToIndividuals": false,
+      "requiredTech": ["Amazon Bedrock", "Amazon Bedrock AgentCore", "Strands Agents"],
+      "deliverables": ["Working project", "3-minute YouTube video", "Architecture diagram"]
+    },
+    "build_plan": {
+      "concept": "Skipped — requires employment/authorization at a registered AWS Partner Network (APN) organization",
+      "coreStack": "N/A",
+      "disclosedDeps": []
+    },
+    "submission": {
+      "status": "skipped_ineligible",
+      "repoUrl": ""
+    }
+  }
+}

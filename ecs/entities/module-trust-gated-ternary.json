@@ -1,0 +1,16 @@
+{
+  "id": "mod-trust-gated-ternary",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "eyeoverthink/trust-gated-ternary",
+      "repoOrPackage": "`v1.0.0` + GitHub Pages offline demo",
+      "layer": "Deterministic Selective Compute"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "15 multi-seed runs / 1,680 verified ticks with 0 cell mismatches; 4.13x steady-state speedup",
+      "notes": "Fixed-point upstream propagation bug repaired in v1.1"
+    }
+  }
+}

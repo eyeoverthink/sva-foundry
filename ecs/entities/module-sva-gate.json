@@ -1,0 +1,16 @@
+{
+  "id": "mod-sva-gate",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "@eyeoverthink/sva-gate",
+      "repoOrPackage": "https://www.npmjs.com/package/@eyeoverthink/sva-gate (`1.0.0`) + `eyeoverthink/sva-gate`",
+      "layer": "All 3 Layers (SDK + CLI + 6-tool stdio MCP + Python)"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "Live on npmjs.org (`npx @eyeoverthink/sva-gate@1.0.0 self-test` PASS); CI green on Ubuntu/Windows/Python",
+      "notes": "Zero external runtime deps, 31.5 kB tarball"
+    }
+  }
+}
