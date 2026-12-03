@@ -3,14 +3,14 @@
   "kind": "module",
   "components": {
     "identity": {
-      "name": "compiler-guided-transpiler (PhilosophersStone + Babel IR)",
-      "repoOrPackage": "Salvaged from PhilosophersStone + BinaryKnowledgeEncoder",
+      "name": "babel-ir-compiler (Arith Compiler + Binary Graph IR + Oracle Repair)",
+      "repoOrPackage": "`eyeoverthink/babel-ir-compiler` (`v1.0.0`)",
       "layer": "Layer 1 Tooling & Polyglot Codegen"
     },
     "verification": {
-      "grade": "YELLOW",
-      "evidence": "Sound execution-feedback compiler repair loop and stack bytecode VM (`0x58`/`0x5A`)",
-      "notes": "Fix `0x20` relation arity, pair compilation with unit-test equivalence, replace Weyl `PhiResonance` predicate"
+      "grade": "GREEN",
+      "evidence": "CI green (`47223743533`, Ubuntu + Windows); fixed -2^2=-4 precedence, IEEE-754 double AST==StackVM parity, length-prefixed binary IR framing, and differential oracle repair loop",
+      "notes": "Zero dependencies; fixes Babel-Transmuter precedence/type bugs, replaces unframed 0x20 delimiters and Weyl PhiResonance guard"
     }
   }
 }

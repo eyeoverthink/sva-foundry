@@ -18,7 +18,7 @@ Every hackathon target, reusable module, and VPS POC audit batch is modeled as p
 | Entity Kind | File Prefix | Required Components | Purpose |
 | --- | --- | --- | --- |
 | `hackathon` | `ecs/entities/hackathon-*.json` | `meta`, `rules`, `build_plan`, `submission` | Tracks official eligibility, deadlines, cash prizes (`$210,000` combined open eligible pools across Waves 1–4), sponsor SDK requirements, and live repo/demo links |
-| `module` | `ecs/entities/module-*.json` | `identity`, `verification` | Tracks verified SVA building blocks (`@eyeoverthink/sva-gate`, `sva-standard`, `logic-chain-judge`, `trust-gated-ternary`, `bayesian-lattice-core`, `qnx-sva-gate`, `sva-forge-guard`, `sva-agentic-web`, `sva-voice-shield`) |
+| `module` | `ecs/entities/module-*.json` | `identity`, `verification` | Tracks **11/11 GREEN** verified modules (`@eyeoverthink/sva-gate`, `sva-standard`, `logic-chain-judge`, `trust-gated-ternary`, `bayesian-lattice-core`, `vsa-hdc-16k`, `babel-ir-compiler`, `moe-router-micro`, `qnx-sva-gate`, `sva-forge-guard`, `sva-agentic-web`, `sva-voice-shield`) |
 | `poc_batch` | `ecs/entities/poc-*.json` | `source`, `items[]` | Tracks live browser & code audits of existing HTML/JS POCs (`GREEN`, `YELLOW`, `RED`, `PENDING`) |
 
 ### Commands (< 1 second, zero dependencies)

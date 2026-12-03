@@ -1,0 +1,16 @@
+{
+  "id": "mod-moe-router-micro",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "MoE Router Micro (Sparse Top-2 MoE)",
+      "repoOrPackage": "`eyeoverthink/moe-router-micro` (`v1.0.0`) + Live Trainer `https://eyeoverthink.github.io/moe-router-micro/`",
+      "layer": "Trainable Sparse Routing Extraction (8 x [8->16->8] Experts + Wired AuxLoss)"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "3/3 tests + <1e-6 central finite-diff gradient checks + CI + live Pages trainer (500 steps -> 100.0% accuracy, expert weights + AuxLoss updated)",
+      "notes": "Cleanly extracted from real__Real-Moe-Router-Trained.html: unfreezes experts, wires Switch-style AuxLoss gradients, uses He/Xavier init, fixes 499/500 UI counter"
+    }
+  }
+}

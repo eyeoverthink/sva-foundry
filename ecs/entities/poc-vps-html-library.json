@@ -63,7 +63,7 @@
         "category": "AI / MoE Routing",
         "grade": "GREEN",
         "reason": "Real offline client-side ML math (mulberry32, 8x8 softmax Top-2 MoE gate, 8 two-layer ReLU MLPs 8->16->8, live cross-entropy SGD reducing loss 2.082->0.476 and raising accuracy 0%->100%). Minor cleanups: frozen expert weights, unwired auxLoss display label, 499/500 off-by-one counter, stale 88.9% footer",
-        "nextAction": "Strong candidate for clean open-source standalone extraction or Wave 3/4 demo component"
+        "nextAction": "Extracted, hardened & shipped cleanly with joint expert/AuxLoss SGD in eyeoverthink/moe-router-micro (GREEN)"
       },
       {
         "name": "directive__Directive-3-Moe-Gating-Topk-8-Experts-In-Order.html",
