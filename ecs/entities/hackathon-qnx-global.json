@@ -21,8 +21,8 @@
       "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0"]
     },
     "submission": {
-      "status": "ready_to_build",
-      "repoUrl": ""
+      "status": "built_ci_green_ready_for_video",
+      "repoUrl": "https://github.com/eyeoverthink/qnx-sva-gate"
     }
   }
 }
