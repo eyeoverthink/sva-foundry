@@ -2,10 +2,10 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 38,
+    "entities": 39,
     "hackathons": 6,
-    "modules": 22,
-    "modulesGreen": 22,
+    "modules": 23,
+    "modulesGreen": 23,
     "pocBatches": 10,
     "openCashUsd": 235000
   },
@@ -588,6 +588,22 @@
           "grade": "GREEN",
           "evidence": "4/4 Node tests (zlib 78 9c inside WebAssembly.instantiate + WDV1 magic + 1B data tamper reject, per-file RFC 6962 sibling proofs, CRC-32 PKZIP + CD cross-check, Variation-Selector Ed25519 bridge + src/docs parity) + dual-OS CI (47243854374) + Pages (47243854542) + live Pages QA (0 console errors, 0 external calls, 951B .wasm pack/unpack/tamper-reject + LinkedList proof + 586B PKZIP + 563B stego bridge verified)",
           "notes": "Unifies & hardens java__java-rosetta-stone-perfect-v2.html + transmutation__Transmutation-Bridge-Key-Encoded.html into an offline, WebAssembly.instantiate-verified multi-file vault"
+        }
+      }
+    },
+    {
+      "id": "mod-wasm-vhd-silicon",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "WASM-VHD Silicon Core (IEEE VHDL RTL, WebAssembly 1.0, 4-Worker Slab & Dynamic VHD)",
+          "repoOrPackage": "`eyeoverthink/wasm-vhd-silicon` (`@eyeoverthink/wasm-vhd-silicon@1.0.0`, 20.3 kB / 7-file npm pack ready) + Live Studio `https://eyeoverthink.github.io/wasm-vhd-silicon/`",
+          "layer": "IEEE VHDL-2008 RTL + Memory-Mapped WASM Compiler + 4-Worker XOR Slab + Dynamic VHD (vpc.c)"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "6/6 Node tests + 4/4 Python tests (106B transmuter.wasm 0xFFFFE957 + WebAssembly.instantiate transmute(100)=200, SLEB128 multiplier & shared memory 0x03, 4x16384 XOR round-trip, 76288B Dynamic VHD BAT[0]->sector 19 with 0B sector truncation & 1B tamper reject, JS<->Python byte parity, src/docs parity) + dual-OS CI (47253274706) + Pages (47253274901) + live 4-tab Pages QA (0 console/external errors, Transferable ArrayBuffer 4/4 workers DONE, VHD_VALID -> TAMPER_REJECTED)",
+          "notes": "Rebuilds & hardens Gen112 hardware_singularity_core.py + transmuter.wasm + Babel Transmuter into a verified full-stack VHDL/WASM/Worker/Dynamic-VHD package"
         }
       }
     }

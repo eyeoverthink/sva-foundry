@@ -1,0 +1,16 @@
+{
+  "id": "mod-wasm-vhd-silicon",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "WASM-VHD Silicon Core (IEEE VHDL RTL, WebAssembly 1.0, 4-Worker Slab & Dynamic VHD)",
+      "repoOrPackage": "`eyeoverthink/wasm-vhd-silicon` (`@eyeoverthink/wasm-vhd-silicon@1.0.0`, 20.3 kB / 7-file npm pack ready) + Live Studio `https://eyeoverthink.github.io/wasm-vhd-silicon/`",
+      "layer": "IEEE VHDL-2008 RTL + Memory-Mapped WASM Compiler + 4-Worker XOR Slab + Dynamic VHD (vpc.c)"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "6/6 Node tests + 4/4 Python tests (106B transmuter.wasm 0xFFFFE957 + WebAssembly.instantiate transmute(100)=200, SLEB128 multiplier & shared memory 0x03, 4x16384 XOR round-trip, 76288B Dynamic VHD BAT[0]->sector 19 with 0B sector truncation & 1B tamper reject, JS<->Python byte parity, src/docs parity) + dual-OS CI (47253274706) + Pages (47253274901) + live 4-tab Pages QA (0 console/external errors, Transferable ArrayBuffer 4/4 workers DONE, VHD_VALID -> TAMPER_REJECTED)",
+      "notes": "Rebuilds & hardens Gen112 hardware_singularity_core.py + transmuter.wasm + Babel Transmuter into a verified full-stack VHDL/WASM/Worker/Dynamic-VHD package"
+    }
+  }
+}
