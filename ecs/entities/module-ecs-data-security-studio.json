@@ -1,0 +1,16 @@
+{
+  "id": "mod-ecs-data-security-studio",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "ECS-DATA Security System Studio",
+      "repoOrPackage": "`eyeoverthink/ecs-data-security-studio` (`v1.0.0`) + Live Studio `https://eyeoverthink.github.io/ecs-data-security-studio/`",
+      "layer": "Interactive Multi-Modal Security Studio (Code + Safe AST Run(x,y) + Terminal + 60Hz ECS-Rigidbody + 2-Bit DNA + Webcam/Synthetic Camera + 3-Layer RFC 6962 Merkle Tree + AES-256-GCM .bbox + 9-State TruthLedger)"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "5/5 Node tests + dual-OS CI (47235664390) + Pages (47235754096) + live browser QA (0 console errors, 0 external calls, CHARS/DWORDS outOfBounds=0, DNA H=1.9548 <= 2.0, Tamper DNA -> brokenLayer1=[4] brokenLayer2=[2] brokenLayer2Upper=[1] rootBroken=true, Re-Seal VALID, AES-256-GCM gzipped capsule 4596B->1960B roundtrip + wrong passphrase AES_GCM_AUTH_FAILED)",
+      "notes": "Zero-dependency, 100% offline studio faithfully translating the hand-drawn ECS-DATA Security System diagram into live interactive WebCrypto, SVG Merkle tree, Canvas rigidbody & webcam/synthetic pipeline"
+    }
+  }
+}
