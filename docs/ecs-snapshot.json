@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 50,
+    "entities": 51,
     "hackathons": 6,
     "modules": 28,
     "modulesGreen": 28,
-    "pocBatches": 16,
+    "pocBatches": 17,
     "openCashUsd": 235000
   },
   "hackathons": [
@@ -277,7 +277,7 @@
       "components": {
         "identity": {
           "name": "Boundary Box SDK (Theory, WASM, Intervals, CSS, PNG bbOx, ECS Merkle & Encrypted Capsules)",
-          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`@eyeoverthink/boundary-box-sdk@2.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/boundary-box-sdk)) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
+          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`@eyeoverthink/boundary-box-sdk@3.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/boundary-box-sdk)) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
           "layer": "Multi-Layer Intrinsic Containment B = (D, M, C, E, H) + THEORY.md (H1-H7)"
         },
         "verification": {
@@ -357,7 +357,7 @@
       "components": {
         "identity": {
           "name": "Fraymus UltimateBrick (256-VS Codec, x86 Mini-VM, WASM Custom Sections & FNV-1a Merkle)",
-          "repoOrPackage": "`eyeoverthink/fraymus-ultimate-brick` (`@eyeoverthink/fraymus-ultimate-brick@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/fraymus-ultimate-brick)) + Live Studio `https://eyeoverthink.github.io/fraymus-ultimate-brick/`",
+          "repoOrPackage": "`eyeoverthink/fraymus-ultimate-brick` (`@eyeoverthink/fraymus-ultimate-brick@1.0.1`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/fraymus-ultimate-brick)) + Live Studio `https://eyeoverthink.github.io/fraymus-ultimate-brick/`",
           "layer": "Java 17+ (com.fraymus.metal.UltimateBrick) + JS/WASM Lossless 256-VS Codec + x86 Mini-VM + FNV-1a 64 Merkle"
         },
         "verification": {
@@ -389,7 +389,7 @@
       "components": {
         "identity": {
           "name": "JVM HDOps Bytecode Emitter, Disassembler & HotSpot Benchmark",
-          "repoOrPackage": "`eyeoverthink/jvm-hdops-bytecode` (`@eyeoverthink/jvm-hdops-bytecode@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/jvm-hdops-bytecode)) + Live Lab `https://eyeoverthink.github.io/jvm-hdops-bytecode/`",
+          "repoOrPackage": "`eyeoverthink/jvm-hdops-bytecode` (`@eyeoverthink/jvm-hdops-bytecode@1.0.1`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/jvm-hdops-bytecode)) + Live Lab `https://eyeoverthink.github.io/jvm-hdops-bytecode/`",
           "layer": "Direct 0xCAFEBABE JVM .class Emitter (157x lxor / 0x83) + Disassembler + Java 25 HotSpot JIT Benchmark"
         },
         "verification": {
@@ -405,7 +405,7 @@
       "components": {
         "identity": {
           "name": "FRAY L0 CVE Sandbox & BinaryKnowledgeEncoder (0x46524159)",
-          "repoOrPackage": "`eyeoverthink/l0-cve-sandbox` (`@eyeoverthink/l0-cve-sandbox@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/l0-cve-sandbox)) + Live Sandbox `https://eyeoverthink.github.io/l0-cve-sandbox/`",
+          "repoOrPackage": "`eyeoverthink/l0-cve-sandbox` (`@eyeoverthink/l0-cve-sandbox@2.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/l0-cve-sandbox)) + Live Sandbox `https://eyeoverthink.github.io/l0-cve-sandbox/`",
           "layer": "Copy-Try L0 Safety Receipts + FRAY BinaryKnowledgeEncoder + Bipolar Majority Vote + NVD 2.0 Parser"
         },
         "verification": {
@@ -533,7 +533,7 @@
       "components": {
         "identity": {
           "name": "@eyeoverthink/sva-gate",
-          "repoOrPackage": "https://www.npmjs.com/package/@eyeoverthink/sva-gate (`2.0.0` LIVE on npm) + `eyeoverthink/sva-gate`",
+          "repoOrPackage": "https://www.npmjs.com/package/@eyeoverthink/sva-gate (`2.1.0` LIVE on npm) + `eyeoverthink/sva-gate`",
           "layer": "All 3 Layers (SDK + CLI + 6-tool stdio MCP + Python)"
         },
         "verification": {
@@ -565,7 +565,7 @@
       "components": {
         "identity": {
           "name": "SVA Zero-Upload Local Toolbox & Swipe-to-Approve Agent Gate",
-          "repoOrPackage": "`eyeoverthink/sva-toolbox` (`@eyeoverthink/sva-toolbox@1.0.0`, 9.7 kB / 5-file npm pack ready) + Live App `https://eyeoverthink.github.io/sva-toolbox/`",
+          "repoOrPackage": "`eyeoverthink/sva-toolbox` (`@eyeoverthink/sva-toolbox@1.0.1`, LIVE on npm) + Live App `https://eyeoverthink.github.io/sva-toolbox/`",
           "layer": "Zero-Upload Browser File/Privacy Membrane + Hidden-Unicode Stripper + CRC32 PKZIP + Swipe-to-Approve OPEG/1 Gate + WebCrypto Ed25519 SVA-ER/1"
         },
         "verification": {
@@ -597,7 +597,7 @@
       "components": {
         "identity": {
           "name": "Ternary Delta Matmul (Incremental C = A * B + Freivalds Trust Gate)",
-          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`@eyeoverthink/ternary-delta-matmul@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/ternary-delta-matmul)) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
+          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`@eyeoverthink/ternary-delta-matmul@2.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/ternary-delta-matmul)) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
           "layer": "Incremental Cellular Matrix Algebra (-1 FALLBACK / 0 REUSE / +1 DELTA_UPDATE + O(N^2) Trust Gate)"
         },
         "verification": {
@@ -645,7 +645,7 @@
       "components": {
         "identity": {
           "name": "WASM Deflate Vault (Self-Extracting .wasm, PKZIP & Merkle Bridge)",
-          "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-deflate-vault)) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
+          "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@2.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-deflate-vault)) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
           "layer": "Deflate-in-WASM Binary Container + RFC 6962 Per-File Merkle Proofs + CRC-32 PKZIP + Ed25519 Bridge"
         },
         "verification": {
@@ -661,7 +661,7 @@
       "components": {
         "identity": {
           "name": "WASM-VHD Silicon Core (IEEE VHDL RTL, WebAssembly 1.0, 4-Worker Slab & Dynamic VHD)",
-          "repoOrPackage": "`eyeoverthink/wasm-vhd-silicon` (`@eyeoverthink/wasm-vhd-silicon@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-vhd-silicon)) + Live Studio `https://eyeoverthink.github.io/wasm-vhd-silicon/`",
+          "repoOrPackage": "`eyeoverthink/wasm-vhd-silicon` (`@eyeoverthink/wasm-vhd-silicon@1.0.1`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-vhd-silicon)) + Live Studio `https://eyeoverthink.github.io/wasm-vhd-silicon/`",
           "layer": "IEEE VHDL-2008 RTL + Memory-Mapped WASM Compiler + 4-Worker XOR Slab + Dynamic VHD (vpc.c)"
         },
         "verification": {
@@ -677,7 +677,7 @@
       "components": {
         "identity": {
           "name": "WAT-WASM Bridge (Multi-Function Assembler, Real Disassembler, PKZIP & LoRa)",
-          "repoOrPackage": "`eyeoverthink/wat-wasm-bridge` (`@eyeoverthink/wat-wasm-bridge@1.0.0`, 10.4 kB / 5-file npm pack ready) + Live Studio `https://eyeoverthink.github.io/wat-wasm-bridge/`",
+          "repoOrPackage": "`eyeoverthink/wat-wasm-bridge` (`@eyeoverthink/wat-wasm-bridge@1.0.1`, LIVE on npm) + Live Studio `https://eyeoverthink.github.io/wat-wasm-bridge/`",
           "layer": "WAT->WASM Assembler (Per-Function Locals) + Real WASM->WAT Disassembler + CRC32 PKZIP + Merkle-41 + ESP32 LoRa"
         },
         "verification": {
@@ -1539,6 +1539,62 @@
             "grade": "YELLOW",
             "reason": "0 console errors; file tree, 6734 B CRC32 JAR, 1052 B WASM Blob, and emoji stego compute live, but Run is simulated, SFA :3000/:3001/:11434 online badges are hardcoded, LLM Explain fails silently on localhost:11434, and header says 8 FILES alongside badge 9.",
             "nextAction": "Probe local ports dynamically instead of hardcoding online badges, surface localhost:11434 errors, and sync file count."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-17",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "genesis__Genesis-Standalone-Fully-Functional.html",
+            "category": "Genesis / Standalone",
+            "grade": "RED",
+            "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+            "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+          },
+          {
+            "name": "genesis__Genesis-Permanent-Openclaw-Hermes.html",
+            "category": "Genesis / OpenClaw Hermes",
+            "grade": "RED",
+            "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+            "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+          },
+          {
+            "name": "fraynix__Fraynix-Monolith-Real-64kb.html",
+            "category": "Fraynix / 64KB Monolith",
+            "grade": "RED",
+            "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+            "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+          },
+          {
+            "name": "fraynix__Fraynix-Opcode-Engine-Separate.html",
+            "category": "Fraynix / Opcode Engine",
+            "grade": "RED",
+            "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+            "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+          },
+          {
+            "name": "face__face_x5f_dna_x5f_wasm_x5f_roundtrip.html",
+            "category": "Face / DNA WASM Roundtrip",
+            "grade": "RED",
+            "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' on initial load and reload.",
+            "nextAction": "Restore upstream HTML source or static asset mapping on library host."
+          },
+          {
+            "name": "memory__Memory-substrate-update.html",
+            "category": "Memory Substrate",
+            "grade": "RED",
+            "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' via direct navigation and index click.",
+            "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
           }
         ]
       }

@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "WAT-WASM Bridge (Multi-Function Assembler, Real Disassembler, PKZIP & LoRa)",
-      "repoOrPackage": "`eyeoverthink/wat-wasm-bridge` (`@eyeoverthink/wat-wasm-bridge@1.0.0`, 10.4 kB / 5-file npm pack ready) + Live Studio `https://eyeoverthink.github.io/wat-wasm-bridge/`",
+      "repoOrPackage": "`eyeoverthink/wat-wasm-bridge` (`@eyeoverthink/wat-wasm-bridge@1.0.1`, LIVE on npm) + Live Studio `https://eyeoverthink.github.io/wat-wasm-bridge/`",
       "layer": "WAT->WASM Assembler (Per-Function Locals) + Real WASM->WAT Disassembler + CRC32 PKZIP + Merkle-41 + ESP32 LoRa"
     },
     "verification": {

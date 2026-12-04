@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "WASM-VHD Silicon Core (IEEE VHDL RTL, WebAssembly 1.0, 4-Worker Slab & Dynamic VHD)",
-      "repoOrPackage": "`eyeoverthink/wasm-vhd-silicon` (`@eyeoverthink/wasm-vhd-silicon@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-vhd-silicon)) + Live Studio `https://eyeoverthink.github.io/wasm-vhd-silicon/`",
+      "repoOrPackage": "`eyeoverthink/wasm-vhd-silicon` (`@eyeoverthink/wasm-vhd-silicon@1.0.1`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-vhd-silicon)) + Live Studio `https://eyeoverthink.github.io/wasm-vhd-silicon/`",
       "layer": "IEEE VHDL-2008 RTL + Memory-Mapped WASM Compiler + 4-Worker XOR Slab + Dynamic VHD (vpc.c)"
     },
     "verification": {

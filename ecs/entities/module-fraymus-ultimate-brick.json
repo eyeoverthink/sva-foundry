@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "Fraymus UltimateBrick (256-VS Codec, x86 Mini-VM, WASM Custom Sections & FNV-1a Merkle)",
-      "repoOrPackage": "`eyeoverthink/fraymus-ultimate-brick` (`@eyeoverthink/fraymus-ultimate-brick@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/fraymus-ultimate-brick)) + Live Studio `https://eyeoverthink.github.io/fraymus-ultimate-brick/`",
+      "repoOrPackage": "`eyeoverthink/fraymus-ultimate-brick` (`@eyeoverthink/fraymus-ultimate-brick@1.0.1`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/fraymus-ultimate-brick)) + Live Studio `https://eyeoverthink.github.io/fraymus-ultimate-brick/`",
       "layer": "Java 17+ (com.fraymus.metal.UltimateBrick) + JS/WASM Lossless 256-VS Codec + x86 Mini-VM + FNV-1a 64 Merkle"
     },
     "verification": {

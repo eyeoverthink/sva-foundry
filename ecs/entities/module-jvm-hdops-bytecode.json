@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "JVM HDOps Bytecode Emitter, Disassembler & HotSpot Benchmark",
-      "repoOrPackage": "`eyeoverthink/jvm-hdops-bytecode` (`@eyeoverthink/jvm-hdops-bytecode@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/jvm-hdops-bytecode)) + Live Lab `https://eyeoverthink.github.io/jvm-hdops-bytecode/`",
+      "repoOrPackage": "`eyeoverthink/jvm-hdops-bytecode` (`@eyeoverthink/jvm-hdops-bytecode@1.0.1`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/jvm-hdops-bytecode)) + Live Lab `https://eyeoverthink.github.io/jvm-hdops-bytecode/`",
       "layer": "Direct 0xCAFEBABE JVM .class Emitter (157x lxor / 0x83) + Disassembler + Java 25 HotSpot JIT Benchmark"
     },
     "verification": {

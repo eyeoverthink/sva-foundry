@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "SVA Zero-Upload Local Toolbox & Swipe-to-Approve Agent Gate",
-      "repoOrPackage": "`eyeoverthink/sva-toolbox` (`@eyeoverthink/sva-toolbox@1.0.0`, 9.7 kB / 5-file npm pack ready) + Live App `https://eyeoverthink.github.io/sva-toolbox/`",
+      "repoOrPackage": "`eyeoverthink/sva-toolbox` (`@eyeoverthink/sva-toolbox@1.0.1`, LIVE on npm) + Live App `https://eyeoverthink.github.io/sva-toolbox/`",
       "layer": "Zero-Upload Browser File/Privacy Membrane + Hidden-Unicode Stripper + CRC32 PKZIP + Swipe-to-Approve OPEG/1 Gate + WebCrypto Ed25519 SVA-ER/1"
     },
     "verification": {

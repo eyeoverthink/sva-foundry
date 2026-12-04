@@ -1,0 +1,56 @@
+{
+  "id": "vps-html-library-batch-17",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "genesis__Genesis-Standalone-Fully-Functional.html",
+        "category": "Genesis / Standalone",
+        "grade": "RED",
+        "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+        "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+      },
+      {
+        "name": "genesis__Genesis-Permanent-Openclaw-Hermes.html",
+        "category": "Genesis / OpenClaw Hermes",
+        "grade": "RED",
+        "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+        "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+      },
+      {
+        "name": "fraynix__Fraynix-Monolith-Real-64kb.html",
+        "category": "Fraynix / 64KB Monolith",
+        "grade": "RED",
+        "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+        "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+      },
+      {
+        "name": "fraynix__Fraynix-Opcode-Engine-Separate.html",
+        "category": "Fraynix / Opcode Engine",
+        "grade": "RED",
+        "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' with 0 interactive DOM elements.",
+        "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+      },
+      {
+        "name": "face__face_x5f_dna_x5f_wasm_x5f_roundtrip.html",
+        "category": "Face / DNA WASM Roundtrip",
+        "grade": "RED",
+        "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' on initial load and reload.",
+        "nextAction": "Restore upstream HTML source or static asset mapping on library host."
+      },
+      {
+        "name": "memory__Memory-substrate-update.html",
+        "category": "Memory Substrate",
+        "grade": "RED",
+        "reason": "HTTP 502 plain-text 'Source unavailable; no substitute content was served.' via direct navigation and index click.",
+        "nextAction": "Restore upstream HTML source on library host or remove dead link from index."
+      }
+    ]
+  }
+}
