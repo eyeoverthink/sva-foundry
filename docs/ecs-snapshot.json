@@ -532,14 +532,14 @@
       "kind": "module",
       "components": {
         "identity": {
-          "name": "SVA Fumigate (Static Machine/Opcode Gate + Active Canary Tent)",
-          "repoOrPackage": "`eyeoverthink/sva-fumigate` (`@eyeoverthink/sva-fumigate@1.0.0`, tarball-verified) + Live Lab `https://eyeoverthink.github.io/sva-fumigate/`",
-          "layer": "Layer A Static ISA Opcode & WebAssembly 1.0 Section/Memory Gate (Zero Execution) + Layer B 4-Probe Active Canary Tent + WebCrypto Ed25519 SVA-ER/1 Clearance Tag"
+          "name": "SVA Fumigate (Static Machine/Opcode Gate + Active Canary Tent + OP-Lens ROI Analyzer)",
+          "repoOrPackage": "`eyeoverthink/sva-fumigate` (`@eyeoverthink/sva-fumigate@1.1.0`, tarball-verified) + Live Lab `https://eyeoverthink.github.io/sva-fumigate/`",
+          "layer": "Layer A Static ISA Opcode & WebAssembly 1.0 Section/Memory Gate (Zero Execution) + Layer B 4-Probe Active Canary Tent + Layer C OP-Lens Function Adversary-ROI Analyzer + WebCrypto Ed25519 SVA-ER/1 Clearance Tag"
         },
         "verification": {
           "grade": "GREEN",
-          "evidence": "4/4 Node tests (in-repo + unpacked .tgz tarball verified: static 0xCD syscall block, rogue WASM start/unbounded-memory block, 4-probe active canary tent CLEAR vs INFESTED, src/docs parity) + CI (47310488940) + Pages (47310489024) + live 3-tab Pages QA (0 console/external requests, WebCrypto Ed25519 signed)",
-          "notes": "Combines static machine-level ISA/WASM verification with active canary/differential/chaos probing and SVA-ER/1 clearance certificates"
+          "evidence": "5/5 Node tests (in-repo + unpacked .tgz tarball verified: static 0xCD syscall block, rogue WASM start/unbounded-memory block, 4-probe active canary tent CLEAR vs INFESTED, OP-Lens function ROI ranking & defensive gates, src/docs parity) + CI (47312376851) + Pages (47312376939) + live 4-tab Pages QA (0 console/external requests, WebCrypto Ed25519 signed)",
+          "notes": "Combines static machine-level ISA/WASM verification, active canary/differential/chaos probing, and function-by-function adversary-ROI defensive threat modeling"
         }
       }
     },
