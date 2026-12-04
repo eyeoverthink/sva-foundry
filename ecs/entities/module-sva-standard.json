@@ -9,7 +9,7 @@
     },
     "verification": {
       "grade": "GREEN",
-      "evidence": "106/106 golden vectors across Node V8, Browser WebCrypto, Pure Java 25; 2 merged IETF AER-1 PRs",
+      "evidence": "106/106 golden vectors across Node V8, Browser WebCrypto, Pure Java 25; 2 merged IETF AER-1 PRs; @eyeoverthink/ai-receipt@2.0.0 (10.7 kB npm pack ready: trusted-key pinning, small-order key blocklist, RFC 6962 raw-byte Merkle); CI (47270072168) + Pages (47270072208) green",
       "notes": "Pinned aer1-svaer1 LF blob SHA-256 unchanged"
     }
   }

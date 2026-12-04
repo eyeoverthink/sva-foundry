@@ -1,0 +1,56 @@
+{
+  "id": "vps-html-library-batch-15",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "fraymus__fraymus_x5f_v9_x5f_clean_x5f_efficiency.html",
+        "category": "Simulation / Clean Evolutionary Warfare (100x100)",
+        "grade": "GREEN",
+        "reason": "0 console/page errors, 0 external requests; genuine bounded evolutionary simulation (<=640/org), working PAUSE/RUN, MAX/EVAP sliders, PHER toggle, and real CSV export (only minor Pher=Infinity/Dist=NaN overflow after ~800+ ticks)",
+        "nextAction": "Clamp pheromone accumulation and guard Dist against NaN on long simulation runs"
+      },
+      {
+        "name": "fraymus__Fraymus-Comms-Protocol-V5-Pq-Phi75-Dtn.html",
+        "category": "Comms / DTN v7 + Toy LWE + Merkle-41",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with real SHA-256, FNV-1a 41-node Merkle, Emoji+VS encoding, and .md export, but Encrypt PQ embeds raw plaintext hex (|m:...) and FRAYVM hardcodes OUTPUT 15",
+        "nextAction": "Remove plaintext |m:... leakage from PQ ciphertext and execute Compose instructions dynamically"
+      },
+      {
+        "name": "fraymus__Fraymus-Wasm-Zip-16x16x16-Mind.html",
+        "category": "Visualizer / 16x16x16 Archive Cube",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with working Z-layer cube slice, deletion percentage slider (80%->25, 50%->64), and file counter (128->129), but self-healing reconstruction and SHA-256/volume metrics are simulated",
+        "nextAction": "Wire real client-side SHA-256 and WASM/Reed-Solomon decoding or label demo metrics as simulated"
+      },
+      {
+        "name": "fraymus__Fraymus-Comms-Protocol-V3-Wabt-Esp32-Ipfs-Final.html",
+        "category": "Comms & Storage / ZIP Vault, LoRa & WAT",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with real CRC32 ZIP vaults (8777B), ESP32 LoRa firmware (1656B), eBPF JSON dump, and Merkle-41 hashing, but WAT->WASM emits invalid bytecode (invalid local index: 0 @+58) and WASM->WAT outputs empty (module )",
+        "nextAction": "Fix per-function local scoping in WAT->WASM compiler and implement real opcode disassembly"
+      },
+      {
+        "name": "fraymus__fraymus-comms-protocol-v6-fraynix-os-bootable-ipfs-filecoin-mesh100.html",
+        "category": "Mesh & OS / 100-Node Kuramoto Mesh (Crash on IPFS/REPL)",
+        "grade": "RED",
+        "reason": "100-node Kuramoto mesh and FrayVM init (=15) compute live, but Pin to IPFS and FrayLang REPL Run throw Uncaught TypeError (reading 'includes' of undefined) crashing the React UI to a blank white screen",
+        "nextAction": "Guard undefined string .includes() calls in IPFS/REPL handlers and add a React ErrorBoundary"
+      },
+      {
+        "name": "fmp1__fmp1-mesh.html",
+        "category": "Mesh / FMP-1 Mesh Node",
+        "grade": "RED",
+        "reason": "Target URL returns HTTP 404 Not Found from nginx with zero application bundle deployed",
+        "nextAction": "Verify the deployed filename or restore fmp1__fmp1-mesh.html on the server"
+      }
+    ]
+  }
+}

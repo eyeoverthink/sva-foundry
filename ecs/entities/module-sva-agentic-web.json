@@ -5,11 +5,11 @@
     "identity": {
       "name": "SVA Open Agentic Web Node",
       "repoOrPackage": "`eyeoverthink/sva-agentic-web` (`v1.0.0`) + Live Node `https://eyeoverthink.github.io/sva-agentic-web/`",
-      "layer": "Open Agentic Web Challenge — MVP Profile 0.3 + NANDA AgentFacts + Mozilla BYOK + 5-tool MCP + @eyeoverthink/sva-gate@1.0.0"
+      "layer": "Open Agentic Web Challenge — MVP Profile 0.3 + NANDA AgentFacts + Mozilla BYOK + 5-tool MCP + @eyeoverthink/sva-gate@^2.0.0"
     },
     "verification": {
       "grade": "GREEN",
-      "evidence": "CI green (`47217024242`, Ubuntu + Windows, 8/8 tests + validate-oaw); Pages live (`47217091995`, .well-known/agent-card.json + MVP Profile 0.3 verified); Upstream PR #146 MERGED into cognizant-ai-labs/agentic-web main (`c670081`)",
+      "evidence": "CI green (`47269807310`, Ubuntu + Windows, 13/13 tests + validate-oaw + @eyeoverthink/sva-gate@^2.0.0); Pages live (`47268633965`, Card 2c + .well-known/agent-card.json + MVP Profile 0.3 verified); Upstream PR #146 MERGED into cognizant-ai-labs/agentic-web main (`c670081`)",
       "notes": "Hosted HTTPS agentic web node with SVA-ER/1 + IETF AER-1 interop, origin-only BYOK, sly_data deny-by-default isolation, and human-owned irreversible write confirmation"
     }
   }
