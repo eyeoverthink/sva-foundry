@@ -1,0 +1,16 @@
+{
+  "id": "mod-wasm-deflate-vault",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "WASM Deflate Vault (Self-Extracting .wasm, PKZIP & Merkle Bridge)",
+      "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`v1.0.0`) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
+      "layer": "Deflate-in-WASM Binary Container + RFC 6962 Per-File Merkle Proofs + CRC-32 PKZIP + Ed25519 Bridge"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests (zlib 78 9c inside WebAssembly.instantiate + WDV1 magic + 1B data tamper reject, per-file RFC 6962 sibling proofs, CRC-32 PKZIP + CD cross-check, Variation-Selector Ed25519 bridge + src/docs parity) + dual-OS CI (47243854374) + Pages (47243854542) + live Pages QA (0 console errors, 0 external calls, 951B .wasm pack/unpack/tamper-reject + LinkedList proof + 586B PKZIP + 563B stego bridge verified)",
+      "notes": "Unifies & hardens java__java-rosetta-stone-perfect-v2.html + transmutation__Transmutation-Bridge-Key-Encoded.html into an offline, WebAssembly.instantiate-verified multi-file vault"
+    }
+  }
+}
