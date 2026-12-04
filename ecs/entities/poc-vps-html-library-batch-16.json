@@ -1,0 +1,56 @@
+{
+  "id": "vps-html-library-batch-16",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "fraymus__Fraymus-Comms-Protocol-V4-Cern-Nasa-Radiation-Full.html",
+        "category": "Comms Protocol / Radiation",
+        "grade": "RED",
+        "reason": "HTTP 404 Not Found on nginx/1.31.6.",
+        "nextAction": "Archive or restore missing file on library host."
+      },
+      {
+        "name": "fraymus__Fraymus-Living-Engine-Final.html",
+        "category": "Bio / WASM Compute",
+        "grade": "YELLOW",
+        "reason": "0 console errors; 3 tabs, DNA translation, HMAC auth, and 963 B WASM Blob export compute live, but Tab 2 protein comparison cards stay pinned at delta 0 and chi-squared 0.000 contradicting its own TICK log.",
+        "nextAction": "Wire Tab 2 protein comparison cards to live tick delta and chi-squared values."
+      },
+      {
+        "name": "fraymus__Fraymus-Master-System-All-In-One.html",
+        "category": "System Orchestrator",
+        "grade": "YELLOW",
+        "reason": "0 console errors; 12 Systems tabs switch and tick 119 to 137, but Layers 01-11 are inert, Preview only fires toasts, WASM-Squashing/Scraping run mocks, and stacked toasts occlude controls.",
+        "nextAction": "Replace mocked WASM-Squashing/Scraping flows, wire Layers 01-11, and cap/auto-dismiss toasts."
+      },
+      {
+        "name": "fraymus__Fraymus-Walkie-Newest-Inbox.html",
+        "category": "Ed25519 / Messaging",
+        "grade": "YELLOW",
+        "reason": "1 console error from invalid iframe sandbox flags allow-clipboard-write and allow-clipboard-read; plain-JS Ed25519 verifies 3 inbox messages and rejects mismatched keys, locked to Meta AI fx-7a39 snapshot.",
+        "nextAction": "Remove invalid iframe sandbox flags and unpin from hardcoded Meta AI fx-7a39 snapshot."
+      },
+      {
+        "name": "fraymus__Fraymus-World-Full-First.html",
+        "category": "Ed25519 / WASM Badge",
+        "grade": "YELLOW",
+        "reason": "0 console errors; pure-JS Ed25519 RFC 8032, SHA-256, and Reply Box signing compute live, but embedded badge.wasm fails WebAssembly.instantiate() at @+45 leaving Gap2 stuck on checking...",
+        "nextAction": "Fix malformed badge.wasm binary at byte offset 45 so Gap2 resolves."
+      },
+      {
+        "name": "fraymus__Fraymus-Ide-Standalone-True.html",
+        "category": "Standalone IDE / JAR / WASM",
+        "grade": "YELLOW",
+        "reason": "0 console errors; file tree, 6734 B CRC32 JAR, 1052 B WASM Blob, and emoji stego compute live, but Run is simulated, SFA :3000/:3001/:11434 online badges are hardcoded, LLM Explain fails silently on localhost:11434, and header says 8 FILES alongside badge 9.",
+        "nextAction": "Probe local ports dynamically instead of hardcoding online badges, surface localhost:11434 errors, and sync file count."
+      }
+    ]
+  }
+}

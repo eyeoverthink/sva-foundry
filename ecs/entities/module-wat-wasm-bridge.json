@@ -1,0 +1,16 @@
+{
+  "id": "mod-wat-wasm-bridge",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "WAT-WASM Bridge (Multi-Function Assembler, Real Disassembler, PKZIP & LoRa)",
+      "repoOrPackage": "`eyeoverthink/wat-wasm-bridge` (`@eyeoverthink/wat-wasm-bridge@1.0.0`, 10.4 kB / 5-file npm pack ready) + Live Studio `https://eyeoverthink.github.io/wat-wasm-bridge/`",
+      "layer": "WAT->WASM Assembler (Per-Function Locals) + Real WASM->WAT Disassembler + CRC32 PKZIP + Merkle-41 + ESP32 LoRa"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests (multi-function WAT->WASM local isolation add=42 & mul_xor=112, WASM->WAT->WASM round-trip, 1237B CRC32 PKZIP + Merkle-41 0x4498b63d4fed2f7d + ESP32 LoRa sketch, src/docs parity) + dual-OS CI (47271492068) + Pages (47271491980) + live 3-tab Pages QA (0 console/external errors)",
+      "notes": "Fixes V3 Comms Protocol WAT->WASM local-index mixing bug and empty WASM->WAT decompiler"
+    }
+  }
+}

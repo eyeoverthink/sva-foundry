@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 47,
+    "entities": 49,
     "hackathons": 6,
-    "modules": 26,
-    "modulesGreen": 26,
-    "pocBatches": 15,
+    "modules": 27,
+    "modulesGreen": 27,
+    "pocBatches": 16,
     "openCashUsd": 235000
   },
   "hackathons": [
@@ -652,6 +652,22 @@
           "grade": "GREEN",
           "evidence": "6/6 Node tests + 4/4 Python tests (106B transmuter.wasm 0xFFFFE957 + WebAssembly.instantiate transmute(100)=200, SLEB128 multiplier & shared memory 0x03, 4x16384 XOR round-trip, 76288B Dynamic VHD BAT[0]->sector 19 with 0B sector truncation & 1B tamper reject, JS<->Python byte parity, src/docs parity) + dual-OS CI (47253274706) + Pages (47253274901) + live 4-tab Pages QA (0 console/external errors, Transferable ArrayBuffer 4/4 workers DONE, VHD_VALID -> TAMPER_REJECTED)",
           "notes": "Rebuilds & hardens Gen112 hardware_singularity_core.py + transmuter.wasm + Babel Transmuter into a verified full-stack VHDL/WASM/Worker/Dynamic-VHD package"
+        }
+      }
+    },
+    {
+      "id": "mod-wat-wasm-bridge",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "WAT-WASM Bridge (Multi-Function Assembler, Real Disassembler, PKZIP & LoRa)",
+          "repoOrPackage": "`eyeoverthink/wat-wasm-bridge` (`@eyeoverthink/wat-wasm-bridge@1.0.0`, 10.4 kB / 5-file npm pack ready) + Live Studio `https://eyeoverthink.github.io/wat-wasm-bridge/`",
+          "layer": "WAT->WASM Assembler (Per-Function Locals) + Real WASM->WAT Disassembler + CRC32 PKZIP + Merkle-41 + ESP32 LoRa"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (multi-function WAT->WASM local isolation add=42 & mul_xor=112, WASM->WAT->WASM round-trip, 1237B CRC32 PKZIP + Merkle-41 0x4498b63d4fed2f7d + ESP32 LoRa sketch, src/docs parity) + dual-OS CI (47271492068) + Pages (47271491980) + live 3-tab Pages QA (0 console/external errors)",
+          "notes": "Fixes V3 Comms Protocol WAT->WASM local-index mixing bug and empty WASM->WAT decompiler"
         }
       }
     }
@@ -1451,6 +1467,62 @@
             "grade": "RED",
             "reason": "Target URL returns HTTP 404 Not Found from nginx with zero application bundle deployed",
             "nextAction": "Verify the deployed filename or restore fmp1__fmp1-mesh.html on the server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-16",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "fraymus__Fraymus-Comms-Protocol-V4-Cern-Nasa-Radiation-Full.html",
+            "category": "Comms Protocol / Radiation",
+            "grade": "RED",
+            "reason": "HTTP 404 Not Found on nginx/1.31.6.",
+            "nextAction": "Archive or restore missing file on library host."
+          },
+          {
+            "name": "fraymus__Fraymus-Living-Engine-Final.html",
+            "category": "Bio / WASM Compute",
+            "grade": "YELLOW",
+            "reason": "0 console errors; 3 tabs, DNA translation, HMAC auth, and 963 B WASM Blob export compute live, but Tab 2 protein comparison cards stay pinned at delta 0 and chi-squared 0.000 contradicting its own TICK log.",
+            "nextAction": "Wire Tab 2 protein comparison cards to live tick delta and chi-squared values."
+          },
+          {
+            "name": "fraymus__Fraymus-Master-System-All-In-One.html",
+            "category": "System Orchestrator",
+            "grade": "YELLOW",
+            "reason": "0 console errors; 12 Systems tabs switch and tick 119 to 137, but Layers 01-11 are inert, Preview only fires toasts, WASM-Squashing/Scraping run mocks, and stacked toasts occlude controls.",
+            "nextAction": "Replace mocked WASM-Squashing/Scraping flows, wire Layers 01-11, and cap/auto-dismiss toasts."
+          },
+          {
+            "name": "fraymus__Fraymus-Walkie-Newest-Inbox.html",
+            "category": "Ed25519 / Messaging",
+            "grade": "YELLOW",
+            "reason": "1 console error from invalid iframe sandbox flags allow-clipboard-write and allow-clipboard-read; plain-JS Ed25519 verifies 3 inbox messages and rejects mismatched keys, locked to Meta AI fx-7a39 snapshot.",
+            "nextAction": "Remove invalid iframe sandbox flags and unpin from hardcoded Meta AI fx-7a39 snapshot."
+          },
+          {
+            "name": "fraymus__Fraymus-World-Full-First.html",
+            "category": "Ed25519 / WASM Badge",
+            "grade": "YELLOW",
+            "reason": "0 console errors; pure-JS Ed25519 RFC 8032, SHA-256, and Reply Box signing compute live, but embedded badge.wasm fails WebAssembly.instantiate() at @+45 leaving Gap2 stuck on checking...",
+            "nextAction": "Fix malformed badge.wasm binary at byte offset 45 so Gap2 resolves."
+          },
+          {
+            "name": "fraymus__Fraymus-Ide-Standalone-True.html",
+            "category": "Standalone IDE / JAR / WASM",
+            "grade": "YELLOW",
+            "reason": "0 console errors; file tree, 6734 B CRC32 JAR, 1052 B WASM Blob, and emoji stego compute live, but Run is simulated, SFA :3000/:3001/:11434 online badges are hardcoded, LLM Explain fails silently on localhost:11434, and header says 8 FILES alongside badge 9.",
+            "nextAction": "Probe local ports dynamically instead of hardcoding online badges, surface localhost:11434 errors, and sync file count."
           }
         ]
       }
