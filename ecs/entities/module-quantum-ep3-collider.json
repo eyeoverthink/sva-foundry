@@ -1,0 +1,16 @@
+{
+  "id": "mod-quantum-ep3-collider",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Quantum EP3 Collider (PT-Symmetric Trimer & Puiseux Prover)",
+      "repoOrPackage": "`eyeoverthink/quantum-ep3-collider` (`v1.0.0`) + Live Collider `https://eyeoverthink.github.io/quantum-ep3-collider/`",
+      "layer": "3x3 PT-Symmetric Hamiltonian Solver + Determinant Residual Gate + O(epsilon^(1/3)) Puiseux Scaling + Ed25519 R_san Receipts"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "5/5 Node tests (exact EP3 sqrt(2)*g coalescence <1e-12, unbroken/broken/perturbed det residual <1e-11, Puiseux 1/3 slope within 1e-5, CSV & Ed25519 R_san receipt + src/docs parity) + dual-OS CI (47239861444) + Pages (47239861483) + live 3-canvas QA (0 console errors, 0 external calls, Snap to EP3 coalescenceMetric=0)",
+      "notes": "Extracted and hardened from quantum__Quantum-Ep3-Visualizer.html with descriptive title, independent 3x3 det(H-lamI) residual oracle, exact IEEE-754 gamma slider step='any', offline CSS/Canvas, and Ed25519 R_san receipts"
+    }
+  }
+}

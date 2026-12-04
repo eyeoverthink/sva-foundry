@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 29,
+    "entities": 31,
     "hackathons": 5,
-    "modules": 18,
-    "modulesGreen": 18,
-    "pocBatches": 6,
+    "modules": 19,
+    "modulesGreen": 19,
+    "pocBatches": 7,
     "openCashUsd": 210000
   },
   "hackathons": [
@@ -325,6 +325,22 @@
           "grade": "GREEN",
           "evidence": "3/3 tests + <1e-6 central finite-diff gradient checks + CI + live Pages trainer (500 steps -> 100.0% accuracy, expert weights + AuxLoss updated)",
           "notes": "Cleanly extracted from real__Real-Moe-Router-Trained.html: unfreezes experts, wires Switch-style AuxLoss gradients, uses He/Xavier init, fixes 499/500 UI counter"
+        }
+      }
+    },
+    {
+      "id": "mod-quantum-ep3-collider",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Quantum EP3 Collider (PT-Symmetric Trimer & Puiseux Prover)",
+          "repoOrPackage": "`eyeoverthink/quantum-ep3-collider` (`v1.0.0`) + Live Collider `https://eyeoverthink.github.io/quantum-ep3-collider/`",
+          "layer": "3x3 PT-Symmetric Hamiltonian Solver + Determinant Residual Gate + O(epsilon^(1/3)) Puiseux Scaling + Ed25519 R_san Receipts"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "5/5 Node tests (exact EP3 sqrt(2)*g coalescence <1e-12, unbroken/broken/perturbed det residual <1e-11, Puiseux 1/3 slope within 1e-5, CSV & Ed25519 R_san receipt + src/docs parity) + dual-OS CI (47239861444) + Pages (47239861483) + live 3-canvas QA (0 console errors, 0 external calls, Snap to EP3 coalescenceMetric=0)",
+          "notes": "Extracted and hardened from quantum__Quantum-Ep3-Visualizer.html with descriptive title, independent 3x3 det(H-lamI) residual oracle, exact IEEE-754 gamma slider step='any', offline CSS/Canvas, and Ed25519 R_san receipts"
         }
       }
     },
@@ -724,6 +740,76 @@
             "grade": "YELLOW",
             "reason": "Interactive 6-view UI with working snippet.cpp export and basic x86 mov emission; however arithmetic evaluator sums all integer literals regardless of operator (a*b -> 15 instead of 56, x*y -> 13 instead of 42), WAT stays hardcoded to 5+2, and emitted machine hex repeats [rbp-0x4]",
             "nextAction": "Wire a real expression AST evaluator + dynamic WAT codegen and fix ModR/M stack frame offsets"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-07",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "board__board-room-drag-drop-v2.html",
+            "category": "Agent Orchestration / Kanban & Registry UI",
+            "grade": "YELLOW",
+            "reason": "Client-side Kanban state transitions, agent assignment YAML updates, and search filtering work with 0 console errors (Google Fonts only); however header/filter pills claim 90,698 skills across 11 registries (e.g. ClawHub 69150) over a hardcoded ~80-item catalog alongside static narrative badges",
+            "nextAction": "Replace inflated registry counters with actual loaded catalog counts and set a descriptive <title>"
+          },
+          {
+            "name": "defensive__defensive_x5f_biometric_x5f_v2_x5f_demo.html",
+            "category": "Security / Biometric Pipeline Demo",
+            "grade": "YELLOW",
+            "reason": "Pipeline step selection, distance calculation, and Hamming 0.5/1.0 presets update cleanly (0 console errors), but FINGERPRINT SHA-256 PREVIEW repeats one 32-bit hex chunk 8x (e.g. 63f2ff4e...) instead of computing SHA-256, and active white pills have low text contrast",
+            "nextAction": "Replace the 32-bit repeated placeholder with WebCrypto crypto.subtle.digest('SHA-256', ...) and fix active pill contrast"
+          },
+          {
+            "name": "emoji__Emoji-Coder-Final.html",
+            "category": "Compiler / Emoji DSL & Unicode Steganography",
+            "grade": "GREEN",
+            "reason": "Real client-side emoji-to-HTML compiler and lossless UTF-8 variation-selector steganography engine (0 console errors): macro key binding renders live styled HTML inside preview iframe, and Embed/Reveal roundtrips exact 54 UTF-8 bytes; minor parser quirk strips text when style modifiers precede {text}",
+            "nextAction": "Preserve text nodes when modifier glyphs appear between tag glyphs and {text} and replace React Artifact <title>"
+          },
+          {
+            "name": "ep3__ep3-quantum-parallel-universes-visualization.html",
+            "category": "Physics / PT-Symmetric EP3 Multi-Export",
+            "grade": "GREEN",
+            "reason": "Real-time 3x3 PT-symmetric Hamiltonian eigenvalue/eigenvector solver across 5 canvases plus live CSV, R_san JSON, 91,641B ZIP, and WASM exports (gamma transitions UNBROKEN -> EP3 -> BROKEN confirmed); minor IndexSizeError in clipboard Range fallback and generic title",
+            "nextAction": "Guard clipboard Range.setEnd offset against node length and set a descriptive <title>"
+          },
+          {
+            "name": "mega__mega-wasm-hermes.html",
+            "category": "WASM / Documentation Viewer",
+            "grade": "YELLOW",
+            "reason": "100% offline tab switcher and COPY controls work cleanly (0 console errors, 0 external calls), but no WASM runs in browser, Python script contains # wasm_call stubs returning PNG_BYTES/<streamed>, and raw base64/prompt tokens leak in footer",
+            "nextAction": "Remove raw base64/prompt-token footer text, either wire live WASM execution or clearly label as documentation, and set a specific <title>"
+          },
+          {
+            "name": "psych__Psych-Profiler-Data-Live.html",
+            "category": "NLP / Sentiment & Profiler UI",
+            "grade": "YELLOW",
+            "reason": "Live word count, valence, CBT distortion matching, Merkle hashing, and stack visualization react cleanly (0 console errors), but 'es' translation is vowel-shifted English, cross-language invariance shows 100% while non-EN scores stay 0.00, and telemetry mutates SHA-256 K constants",
+            "nextAction": "Fix lexicon/invariance logic, stop mutating SHA-256 K constants, remove/relabel synthetic 'es' transform, and update <title>"
+          },
+          {
+            "name": "python__python-rosetta-stone-perfect.html",
+            "category": "Developer Reference / WASM Data-Section Packer",
+            "grade": "YELLOW",
+            "reason": "Interactive lesson selector, 16x16x16 voxel picker, progress counter (68%->74%), and real .wasm/.json Blob exports work cleanly (0 console errors); however RUN TEST does not execute Python, Speak line lags behind unit switches, and dev notes appear in headings",
+            "nextAction": "Integrate Pyodide or relabel RUN TEST, sync Speak text on navigation, strip dev notes, and update <title>"
+          },
+          {
+            "name": "warfare__warfare-live.html",
+            "category": "Simulation / Digital Life (Broken)",
+            "grade": "RED",
+            "reason": "Fails completely on load: GET /engine/warfare-engine.js returns 404 causing Uncaught ReferenceError: FraymusWarfare is not defined, rendering 0 interactive controls and an empty 13-column telemetry table",
+            "nextAction": "Deploy or inline /engine/warfare-engine.js so the simulation engine initializes cleanly"
           }
         ]
       }
