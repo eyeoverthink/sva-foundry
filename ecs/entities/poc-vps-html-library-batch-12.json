@@ -1,0 +1,56 @@
+{
+  "id": "vps-html-library-batch-12",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "universal__universal_x5f_transmuter_x5f_any_x5f_file.html",
+        "category": "Compiler / Universal File-to-WASM Transmuter",
+        "grade": "GREEN",
+        "reason": "0 console/page errors; real file upload read (19B 'hello fraymus audit'), SHA-256 copyright hashing, HDC Hamming (8153) & similarity (0.502), WASM custom-section binary assembly (1401B fraymus.txt + 19B fraymus.data), and reversible decoded download all work end-to-end",
+        "nextAction": "Set a descriptive <title>, self-host Google Fonts for offline parity, and add aria-labels to icon-only registry buttons"
+      },
+      {
+        "name": "canary__canary_x5f_dead_x5f_man_x5f_switch.html",
+        "category": "Security / Canary Dead-Man Switch & Watermark",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with real Web Crypto secret generation, dual-carrier (ZW + Emoji+VS) watermarking, signed fraymus.canary WASM section, and Chat Guard scoring, but local file monitor, SFA ports, and IP/screenshot intrusion claims are simulated stubs",
+        "nextAction": "Label simulated file/port/IP-capture claims explicitly as demo telemetry, set <title>, and self-host JetBrains Mono"
+      },
+      {
+        "name": "frayvm__frayvm_x5f_isa_x5f_v2_x5f_banks.html",
+        "category": "VM / FrayVM ISA v2 (256 Opcodes)",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with working 27/27 JS VM gate runner, 256-slot hex grid inspector, live search/status filters, and real frayvm_isa_v2.json export, but non-Tier-0 backend emissions are placeholder stubs and external Google Fonts contradict offline footer claim",
+        "nextAction": "Remove external Google Fonts to honor offline claim, replace placeholder stack_op_* emissions, and set <title>"
+      },
+      {
+        "name": "rust__rust_x5f_transmutation_x5f_substrate_x5f_parity.html",
+        "category": "HDC / Rust Transmutation Substrate",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with real JS hypervector XOR binding, Hamming similarity (0.4946), L3Dispatch gate rejection logs, and 4426B .rs export, but initial load exceeded 10s timeout and Rust/AVX-512/vpc.c metrics are JS-simulated",
+        "nextAction": "Optimize initial bundle load below 10s, clearly label JS-simulated hardware telemetry, and update <title>"
+      },
+      {
+        "name": "sovereign__sovereign-eye-verified.html",
+        "category": "WASM / Sovereign Eye Verifier",
+        "grade": "RED",
+        "reason": "Blob downloads work for .wat (423B) and fray_header.bin (64B), but Live WASM Probe fails with HTTP 404s on /mnt/data/src/assets/1e0be46f9376e621-Sovereign_eye.wasm and /assets/Sovereign_eye.wasm, leaving probe stuck on FETCHING",
+        "nextAction": "Bundle Sovereign_eye.wasm at a valid relative path or instantiate from embedded bytes and remove /mnt/data/ paths"
+      },
+      {
+        "name": "spacetime__spacetime-fabric-engine.html",
+        "category": "Simulation / Spacetime Fabric Engine",
+        "grade": "RED",
+        "reason": "Server returns HTTP 404 Not Found from nginx with no application bundle deployed at this slug",
+        "nextAction": "Deploy spacetime__spacetime-fabric-engine.html or verify the correct hosted filename"
+      }
+    ]
+  }
+}

@@ -188,6 +188,20 @@
 | `nvd__nvd_x5f_nist_x5f_live_x5f_api.html` | Security / NVD 2.0 CVE Feed Simulation | **YELLOW** | 0 console/page errors with working block selection and local collision math, but AUTO-FETCH 3s prints fabricated '200 OK' NVD NIST API fetch logs while making 0 requests to services.nvd.nist.gov and uses a dead #fragment WASM link | Connect real fetch() calls to services.nvd.nist.gov or remove fabricated 200 OK logs, and serve a real WASM Blob |
 | `periodic__periodic_x5f_table_x5f_v2_x5f_l0.html` | Security / Periodic Table V2 & L0 Safety | **RED** | Clicking RUN COPY-TRY FILTER throws an uncaught TypeError ('Cannot read properties of undefined (reading includes)' at line 19) crashing the React UI to a blank white screen, and all download links are dead #fragment anchors | Guard undefined string before .includes() at line 19, add a React ErrorBoundary, and wire real Blob downloads |
 
+### Batch: `vps-html-library-batch-12`
+- **Source:** https://fraymus-html-library.srv1944678.hstgr.cloud/
+- **Catalog Size:** 1,130 HTML files (424 unique normalized apps across 150 prefixes)
+- **Triaged Shortlist (6 items):** GREEN: 1 · YELLOW: 3 · RED: 2 · PENDING: 0
+
+| Artifact / Claim | Category | Grade | Audit Finding | Next Action |
+| --- | --- | :---: | --- | --- |
+| `universal__universal_x5f_transmuter_x5f_any_x5f_file.html` | Compiler / Universal File-to-WASM Transmuter | **GREEN** | 0 console/page errors; real file upload read (19B 'hello fraymus audit'), SHA-256 copyright hashing, HDC Hamming (8153) & similarity (0.502), WASM custom-section binary assembly (1401B fraymus.txt + 19B fraymus.data), and reversible decoded download all work end-to-end | Set a descriptive <title>, self-host Google Fonts for offline parity, and add aria-labels to icon-only registry buttons |
+| `canary__canary_x5f_dead_x5f_man_x5f_switch.html` | Security / Canary Dead-Man Switch & Watermark | **YELLOW** | 0 console/page errors with real Web Crypto secret generation, dual-carrier (ZW + Emoji+VS) watermarking, signed fraymus.canary WASM section, and Chat Guard scoring, but local file monitor, SFA ports, and IP/screenshot intrusion claims are simulated stubs | Label simulated file/port/IP-capture claims explicitly as demo telemetry, set <title>, and self-host JetBrains Mono |
+| `frayvm__frayvm_x5f_isa_x5f_v2_x5f_banks.html` | VM / FrayVM ISA v2 (256 Opcodes) | **YELLOW** | 0 console/page errors with working 27/27 JS VM gate runner, 256-slot hex grid inspector, live search/status filters, and real frayvm_isa_v2.json export, but non-Tier-0 backend emissions are placeholder stubs and external Google Fonts contradict offline footer claim | Remove external Google Fonts to honor offline claim, replace placeholder stack_op_* emissions, and set <title> |
+| `rust__rust_x5f_transmutation_x5f_substrate_x5f_parity.html` | HDC / Rust Transmutation Substrate | **YELLOW** | 0 console/page errors with real JS hypervector XOR binding, Hamming similarity (0.4946), L3Dispatch gate rejection logs, and 4426B .rs export, but initial load exceeded 10s timeout and Rust/AVX-512/vpc.c metrics are JS-simulated | Optimize initial bundle load below 10s, clearly label JS-simulated hardware telemetry, and update <title> |
+| `sovereign__sovereign-eye-verified.html` | WASM / Sovereign Eye Verifier | **RED** | Blob downloads work for .wat (423B) and fray_header.bin (64B), but Live WASM Probe fails with HTTP 404s on /mnt/data/src/assets/1e0be46f9376e621-Sovereign_eye.wasm and /assets/Sovereign_eye.wasm, leaving probe stuck on FETCHING | Bundle Sovereign_eye.wasm at a valid relative path or instantiate from embedded bytes and remove /mnt/data/ paths |
+| `spacetime__spacetime-fabric-engine.html` | Simulation / Spacetime Fabric Engine | **RED** | Server returns HTTP 404 Not Found from nginx with no application bundle deployed at this slug | Deploy spacetime__spacetime-fabric-engine.html or verify the correct hosted filename |
+
 ### Batch: `vps-html-library-batch-01`
 - **Source:** https://fraymus-html-library.srv1944678.hstgr.cloud/
 - **Catalog Size:** 1,130 HTML files (424 unique normalized apps across 150 prefixes)
