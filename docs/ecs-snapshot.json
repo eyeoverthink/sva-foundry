@@ -277,7 +277,7 @@
       "components": {
         "identity": {
           "name": "Boundary Box SDK (Theory, WASM, Intervals, CSS, PNG bbOx, ECS Merkle & Encrypted Capsules)",
-          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`@eyeoverthink/boundary-box-sdk@2.0.0`, `src/index.d.ts` npm pack ready / EOTP) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
+          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`@eyeoverthink/boundary-box-sdk@2.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/boundary-box-sdk)) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
           "layer": "Multi-Layer Intrinsic Containment B = (D, M, C, E, H) + THEORY.md (H1-H7)"
         },
         "verification": {
@@ -533,7 +533,7 @@
       "components": {
         "identity": {
           "name": "Ternary Delta Matmul (Incremental C = A * B + Freivalds Trust Gate)",
-          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`@eyeoverthink/ternary-delta-matmul@1.0.0`, `.d.ts` npm pack ready / EOTP) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
+          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`@eyeoverthink/ternary-delta-matmul@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/ternary-delta-matmul)) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
           "layer": "Incremental Cellular Matrix Algebra (-1 FALLBACK / 0 REUSE / +1 DELTA_UPDATE + O(N^2) Trust Gate)"
         },
         "verification": {
@@ -581,7 +581,7 @@
       "components": {
         "identity": {
           "name": "WASM Deflate Vault (Self-Extracting .wasm, PKZIP & Merkle Bridge)",
-          "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@1.0.0`, `.d.ts` npm pack ready / EOTP) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
+          "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-deflate-vault)) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
           "layer": "Deflate-in-WASM Binary Container + RFC 6962 Per-File Merkle Proofs + CRC-32 PKZIP + Ed25519 Bridge"
         },
         "verification": {

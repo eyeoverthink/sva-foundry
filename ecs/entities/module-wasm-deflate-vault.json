@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "WASM Deflate Vault (Self-Extracting .wasm, PKZIP & Merkle Bridge)",
-      "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@1.0.0`, `.d.ts` npm pack ready / EOTP) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
+      "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/wasm-deflate-vault)) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
       "layer": "Deflate-in-WASM Binary Container + RFC 6962 Per-File Merkle Proofs + CRC-32 PKZIP + Ed25519 Bridge"
     },
     "verification": {
