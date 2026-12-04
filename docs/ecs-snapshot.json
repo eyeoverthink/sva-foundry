@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 25,
+    "entities": 27,
     "hackathons": 5,
-    "modules": 16,
-    "modulesGreen": 16,
-    "pocBatches": 4,
+    "modules": 17,
+    "modulesGreen": 17,
+    "pocBatches": 5,
     "openCashUsd": 210000
   },
   "hackathons": [
@@ -425,6 +425,22 @@
       }
     },
     {
+      "id": "mod-ternary-delta-matmul",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Ternary Delta Matmul (Incremental C = A * B + Freivalds Trust Gate)",
+          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
+          "layer": "Incremental Cellular Matrix Algebra (-1 FALLBACK / 0 REUSE / +1 DELTA_UPDATE + O(N^2) Trust Gate)"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "5/5 Node tests (exact BigInt 0n error + Float64 delta/batch/fallback + Freivalds heal + Ed25519 receipt + src/docs parity) + dual-OS CI (47236986277) + Pages (47236986197) + Node 512x512 single-cell 236.22ms->0.81ms (292.6x wall speedup, 262,144x FLOP reduction, 99.9996% FLOPs saved, maxAbsError 3.98e-13) + live browser QA (0 console errors, 0 external calls, 256x256 46ms->0.4ms, Freivalds heal & Ed25519 receipt verified)",
+          "notes": "Connects cellular grids, ternary gating (-1/0/+1), and O(N^2) Freivalds verification to minimize computation while preserving provably exact outputs"
+        }
+      }
+    },
+    {
       "id": "mod-trust-gated-ternary",
       "kind": "module",
       "components": {
@@ -445,14 +461,14 @@
       "kind": "module",
       "components": {
         "identity": {
-          "name": "vsa-hdc-16k (SplitMix64 MAP-VSA)",
-          "repoOrPackage": "`eyeoverthink/vsa-hdc-16k` (`v1.0.0`)",
-          "layer": "High-Dimensional Symbolic Memory (Node.js + Python bit-parity)"
+          "name": "vsa-hdc-16k (SplitMix64 MAP-VSA & ProceduralCodebook)",
+          "repoOrPackage": "`eyeoverthink/vsa-hdc-16k` (`v1.1.0`)",
+          "layer": "High-Dimensional Symbolic Memory (Node.js + Python bit-parity + 512-D Projection)"
         },
         "verification": {
           "grade": "GREEN",
-          "evidence": "5/5 Node tests + 2/2 Python unittests + exact Node<->Python SplitMix64 hex parity; benchmark measured 100.0% recall through k=100 superposed items & 100.0% at 50% dims (8,192 bits)",
-          "notes": "Replaces math.sin() low-entropy seeds with SplitMix64 + FNV-1a-64, prevents XOR A^A=0 self-cancellation via Int32Array IntegerAccumulator"
+          "evidence": "6/6 Node tests + 2/2 Python unittests + CI (47237000456); benchmark measured 100.0% recall through k=100 superposed items & 0.1424ms/vector ProceduralCodebook expansion (256:1 vs bit-packed, 16384:1 vs Float64, mean |sim|=0.0059 at 16K-D)",
+          "notes": "Replaces math.sin() low-entropy seeds with SplitMix64 + FNV-1a-64, prevents XOR A^A=0 self-cancellation via Int32Array IntegerAccumulator, and adds ProceduralCodebook + projectTo512D routing"
         }
       }
     }
@@ -580,6 +596,48 @@
             "grade": "YELLOW",
             "reason": "Real interactive VHDL MOSFET I-V math + live Canvas curve, working 92B LEB128 WASM binary compiler (transmute(100)=200), and real 512B sector checksum (0xFFFFEDD8) + 64KiB BAT extent allocator (75264->140800->206336); marred by dead Google Drive URL extractor input (0 requests made), S06 Consciousness/hyperspatial/missing swarm canvas theater, and generic title",
             "nextAction": "Remove or honestly label the dead remote URL input, strip S06 consciousness/missing-swarm theater copy, and set an accurate title"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-05",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "rosetta__rosetta-math.html",
+            "category": "Math / Symbolic Algebra & Calculus",
+            "grade": "YELLOW",
+            "reason": "Working client-side symbolic algebra & calculus engine: (x+2)(x+3) -> x^2 + 5x + 6, x^x derivative -> x^x(ln(x) + x*1/x), x/(x^2+1) integral -> 0.5 ln(|x^2 + 1|) + C, quadratic factoring & Check solver; marred by missing <meta charset> causing UTF-8 symbol mojibake and disabled AI tutor banner",
+            "nextAction": "Add <meta charset=\"utf-8\"> to <head> and remove/hide disabled standalone AI tutor controls"
+          },
+          {
+            "name": "fraymus__Fraymus-Ide-Standalone-True.html",
+            "category": "Compiler / VM / WASM-JAR IDE",
+            "grade": "YELLOW",
+            "reason": "File tree switching, byte-size/hash readouts, working Emoji steganography encode/decode, real 6307B fraynix.jar builder, and 1773B WASM custom-section payload roundtrip (recovering decoded_AEON_OS.java); marred by simulated Run output, raw-payload WASM packing instead of AST opcode emission, and hardcoded online dots for localhost:3000/:3001/:11434",
+            "nextAction": "Replace simulated Run logs with real execution or explicit SIMULATION labels, probe local endpoints dynamically, and set a specific <title>"
+          },
+          {
+            "name": "fraymus__Fraymus-Cern-Living-Collisions.html",
+            "category": "Physics / Artificial-Life Simulation",
+            "grade": "GREEN",
+            "reason": "100% logic-driven Canvas ring particle evolution simulation (0 console errors, only Google Fonts external): +1/FOOD/PULSE raised population 9->11->19 via reproduction, pause toggle works, and particle inspection displays live genome bits, frequency, fitness, checksum 6502f36b, and condition-action rules; minor button overlap on small viewports & generic title",
+            "nextAction": "Add bottom-bar spacing on smaller viewports and set a descriptive <title>"
+          },
+          {
+            "name": "fraymus__fraymus_vault_app_fixed.html",
+            "category": "Security / Cryptographic Identity Vault",
+            "grade": "YELLOW",
+            "reason": "100% offline 8920B page (0 console errors, 0 external calls) displaying 6 fx-* identity cards with SHA-256 fingerprints and 128-hex Ed25519 signatures; however 0 interactive DOM controls exist (static pre-rendered HTML with static RFC 8032 PASS text and overflowing <pre> cards)",
+            "nextAction": "Wire live WebCrypto Ed25519 verify & signing inputs and add overflow-wrap: anywhere to <pre> signature blocks"
           }
         ]
       }

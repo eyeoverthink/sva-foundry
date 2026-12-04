@@ -3,14 +3,14 @@
   "kind": "module",
   "components": {
     "identity": {
-      "name": "vsa-hdc-16k (SplitMix64 MAP-VSA)",
-      "repoOrPackage": "`eyeoverthink/vsa-hdc-16k` (`v1.0.0`)",
-      "layer": "High-Dimensional Symbolic Memory (Node.js + Python bit-parity)"
+      "name": "vsa-hdc-16k (SplitMix64 MAP-VSA & ProceduralCodebook)",
+      "repoOrPackage": "`eyeoverthink/vsa-hdc-16k` (`v1.1.0`)",
+      "layer": "High-Dimensional Symbolic Memory (Node.js + Python bit-parity + 512-D Projection)"
     },
     "verification": {
       "grade": "GREEN",
-      "evidence": "5/5 Node tests + 2/2 Python unittests + exact Node<->Python SplitMix64 hex parity; benchmark measured 100.0% recall through k=100 superposed items & 100.0% at 50% dims (8,192 bits)",
-      "notes": "Replaces math.sin() low-entropy seeds with SplitMix64 + FNV-1a-64, prevents XOR A^A=0 self-cancellation via Int32Array IntegerAccumulator"
+      "evidence": "6/6 Node tests + 2/2 Python unittests + CI (47237000456); benchmark measured 100.0% recall through k=100 superposed items & 0.1424ms/vector ProceduralCodebook expansion (256:1 vs bit-packed, 16384:1 vs Float64, mean |sim|=0.0059 at 16K-D)",
+      "notes": "Replaces math.sin() low-entropy seeds with SplitMix64 + FNV-1a-64, prevents XOR A^A=0 self-cancellation via Int32Array IntegerAccumulator, and adds ProceduralCodebook + projectTo512D routing"
     }
   }
 }

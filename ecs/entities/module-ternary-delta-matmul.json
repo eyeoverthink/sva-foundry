@@ -1,0 +1,16 @@
+{
+  "id": "mod-ternary-delta-matmul",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Ternary Delta Matmul (Incremental C = A * B + Freivalds Trust Gate)",
+      "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
+      "layer": "Incremental Cellular Matrix Algebra (-1 FALLBACK / 0 REUSE / +1 DELTA_UPDATE + O(N^2) Trust Gate)"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "5/5 Node tests (exact BigInt 0n error + Float64 delta/batch/fallback + Freivalds heal + Ed25519 receipt + src/docs parity) + dual-OS CI (47236986277) + Pages (47236986197) + Node 512x512 single-cell 236.22ms->0.81ms (292.6x wall speedup, 262,144x FLOP reduction, 99.9996% FLOPs saved, maxAbsError 3.98e-13) + live browser QA (0 console errors, 0 external calls, 256x256 46ms->0.4ms, Freivalds heal & Ed25519 receipt verified)",
+      "notes": "Connects cellular grids, ternary gating (-1/0/+1), and O(N^2) Freivalds verification to minimize computation while preserving provably exact outputs"
+    }
+  }
+}

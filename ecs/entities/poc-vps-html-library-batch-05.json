@@ -1,0 +1,42 @@
+{
+  "id": "vps-html-library-batch-05",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "rosetta__rosetta-math.html",
+        "category": "Math / Symbolic Algebra & Calculus",
+        "grade": "YELLOW",
+        "reason": "Working client-side symbolic algebra & calculus engine: (x+2)(x+3) -> x^2 + 5x + 6, x^x derivative -> x^x(ln(x) + x*1/x), x/(x^2+1) integral -> 0.5 ln(|x^2 + 1|) + C, quadratic factoring & Check solver; marred by missing <meta charset> causing UTF-8 symbol mojibake and disabled AI tutor banner",
+        "nextAction": "Add <meta charset=\"utf-8\"> to <head> and remove/hide disabled standalone AI tutor controls"
+      },
+      {
+        "name": "fraymus__Fraymus-Ide-Standalone-True.html",
+        "category": "Compiler / VM / WASM-JAR IDE",
+        "grade": "YELLOW",
+        "reason": "File tree switching, byte-size/hash readouts, working Emoji steganography encode/decode, real 6307B fraynix.jar builder, and 1773B WASM custom-section payload roundtrip (recovering decoded_AEON_OS.java); marred by simulated Run output, raw-payload WASM packing instead of AST opcode emission, and hardcoded online dots for localhost:3000/:3001/:11434",
+        "nextAction": "Replace simulated Run logs with real execution or explicit SIMULATION labels, probe local endpoints dynamically, and set a specific <title>"
+      },
+      {
+        "name": "fraymus__Fraymus-Cern-Living-Collisions.html",
+        "category": "Physics / Artificial-Life Simulation",
+        "grade": "GREEN",
+        "reason": "100% logic-driven Canvas ring particle evolution simulation (0 console errors, only Google Fonts external): +1/FOOD/PULSE raised population 9->11->19 via reproduction, pause toggle works, and particle inspection displays live genome bits, frequency, fitness, checksum 6502f36b, and condition-action rules; minor button overlap on small viewports & generic title",
+        "nextAction": "Add bottom-bar spacing on smaller viewports and set a descriptive <title>"
+      },
+      {
+        "name": "fraymus__fraymus_vault_app_fixed.html",
+        "category": "Security / Cryptographic Identity Vault",
+        "grade": "YELLOW",
+        "reason": "100% offline 8920B page (0 console errors, 0 external calls) displaying 6 fx-* identity cards with SHA-256 fingerprints and 128-hex Ed25519 signatures; however 0 interactive DOM controls exist (static pre-rendered HTML with static RFC 8032 PASS text and overflowing <pre> cards)",
+        "nextAction": "Wire live WebCrypto Ed25519 verify & signing inputs and add overflow-wrap: anywhere to <pre> signature blocks"
+      }
+    ]
+  }
+}
