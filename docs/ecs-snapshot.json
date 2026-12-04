@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 45,
+    "entities": 46,
     "hackathons": 6,
     "modules": 26,
     "modulesGreen": 26,
-    "pocBatches": 13,
+    "pocBatches": 14,
     "openCashUsd": 235000
   },
   "hackathons": [
@@ -405,7 +405,7 @@
       "components": {
         "identity": {
           "name": "FRAY L0 CVE Sandbox & BinaryKnowledgeEncoder (0x46524159)",
-          "repoOrPackage": "`eyeoverthink/l0-cve-sandbox` (`@eyeoverthink/l0-cve-sandbox@1.0.0`, 8.3 kB / 5-file npm pack ready) + Live Sandbox `https://eyeoverthink.github.io/l0-cve-sandbox/`",
+          "repoOrPackage": "`eyeoverthink/l0-cve-sandbox` (`@eyeoverthink/l0-cve-sandbox@1.0.0`, LIVE on npm (https://www.npmjs.com/package/@eyeoverthink/l0-cve-sandbox)) + Live Sandbox `https://eyeoverthink.github.io/l0-cve-sandbox/`",
           "layer": "Copy-Try L0 Safety Receipts + FRAY BinaryKnowledgeEncoder + Bipolar Majority Vote + NVD 2.0 Parser"
         },
         "verification": {
@@ -1339,6 +1339,62 @@
             "grade": "RED",
             "reason": "SHA-256/Merkle/Ed25519 recomputation works, but primary Emoji Carrier output contains literal 'undefined' substrings from unmapped base64/padding and WASM verifier is uncompiled WAT pseudo-code",
             "nextAction": "Fix 64-emoji base64/padding mapping to eliminate 'undefined', fix UI typos ('ENCAED'), and run real WASM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-14",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "wasm__wasm_x5f_pocket_x5f_frayvm_x5f_wired.html",
+            "category": "VM / Pocket FrayVM + Variation-Selector + WASM Bridge",
+            "grade": "GREEN",
+            "reason": "0 console/page errors; FrayVM assembler & operand editor (20+22->42, LOOP->5), 64B FRAY header + FNV-1a checksum, Variation Selector stego round-trip (77B/90B), disassembler, 42-step trace, pocket.fray export, and WebAssembly.instantiate() bridge all compute live",
+            "nextAction": "Optionally emit dynamic WASM bytecode from edited FrayVM instructions so custom edits match in the WASM Bridge"
+          },
+          {
+            "name": "flygm__flygm_x5f_visual_x5f_brain.html",
+            "category": "Simulation / Connectome Graph & Locomotion",
+            "grade": "YELLOW",
+            "reason": "0 console/page errors; 9-node force-directed connectome canvas, 5 message-passing sliders, and locomotion task switching compute live, but Translator AST/bytecode, WASM download links, and MuJoCo deploy are hardcoded/mocked",
+            "nextAction": "Wire Translator lexer/AST to parse live input text and replace '#' anchor stubs and alert dialogs"
+          },
+          {
+            "name": "sfa__sfa_x5f_dashboard_x5f_self_x5f_hosted.html",
+            "category": "Dashboard / Self-Hosted Agent Console",
+            "grade": "YELLOW",
+            "reason": "0 console/page errors with working terminal echo, model switcher, AgentTask.java export, and simulated logs, but all Ollama/OpenClaw/ECS/websearch integrations are mocked and some pills/links are no-ops",
+            "nextAction": "Wire real API health checks and chat endpoints or label simulation mode clearly, and fix 769px toolbar overlap"
+          },
+          {
+            "name": "voice__voice_x5f_face_x5f_plasmid_x5f_powder_x5f_protocol_x5f_wired.html",
+            "category": "Audio & Stego / Voice-Face-Plasmid Demo",
+            "grade": "YELLOW",
+            "reason": "0 console/page errors; System 2 genuinely executes WebCrypto SHA-256, tamper rejection, and 371B ZW WASM recovery/execution (=15), while System 1 synthesizes voice diagnostics without mic audio and zip export downloads a .txt file",
+            "nextAction": "Label synthetic fallback when mic STT is absent, update phonemes dynamically, and output a real .zip or rename .txt"
+          },
+          {
+            "name": "fraymus__fraymus-wasm-zip-emergency-engine-v3.html",
+            "category": "Storage / WASM-ZIP Emergency Engine v3",
+            "grade": "YELLOW",
+            "reason": "0 console/page errors with live SHA-256, FNV-1a Merkle tree, VS encoding, regex PY2JS, and Left-vs-Right diffing, but 'To WASM' only wraps raw data in a custom section and Repair/Emergency Push ZIP did not produce recovery or download events",
+            "nextAction": "Clarify custom-section data wrapper, demonstrate multi-chunk erasure on Repair, and trigger a standard Blob download on Emergency Push"
+          },
+          {
+            "name": "ollama__ollama_x5f_fraynix_x5f_connected_x5f_test_x5f_console.html",
+            "category": "Console / Ollama Connected Test Console (Mock)",
+            "grade": "RED",
+            "reason": "0 console/page errors, but claims 'OLLAMA://localhost:11434 — CONNECTED' while making 0 Ollama requests, has no interactive prompt runner, and its .zip download button emits a .txt file",
+            "nextAction": "Add real localhost:11434 health-check fetch with honest status, an interactive prompt runner, and fix the .zip exporter"
           }
         ]
       }
