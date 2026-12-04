@@ -1,0 +1,56 @@
+{
+  "id": "vps-html-library-batch-13",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "fresh__fresh_x5f_payload_x5f_generator_x5f_now.html",
+        "category": "Cryptography / Ed25519 Payload & 64-Emoji Carrier",
+        "grade": "GREEN",
+        "reason": "0 console/page errors, 0 external requests; zero-network pure-JS Ed25519 key derivation, canonical SHA-256 outer/inner signing, 300s freshness check, and clean 2116-char 64-emoji encoding with zero 'undefined' tokens",
+        "nextAction": "Add inline validation feedback for empty private keys, sync derived 'pub' field, and set <title>"
+      },
+      {
+        "name": "walkie__walkie-iphone-made.html",
+        "category": "Cryptography / Offline Ed25519 Walkie-Talkie",
+        "grade": "GREEN",
+        "reason": "0 console/page errors, 0 external requests; offline Ed25519 keygen, packet signing (to|from|ts|msg), batch inbox verify, and incoming packet tamper rejection work end-to-end",
+        "nextAction": "Replace generic 'React Artifact' <title> with 'FRAYMUS Walkie-Talkie'"
+      },
+      {
+        "name": "fraynix__fraynix_x5f_aeon_x5f_omega_x5f_plasmid.html",
+        "category": "Bioinformatics / 8192bp Plasmid & ORF Profiler",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors; 8192bp GC/skew/entropy/Tm/ORF/k-mer profiling, SHA-256 verification, transcription, 3-frame translation, and mutations compute live, while Build JAR and consciousness evolution logs are simulated",
+        "nextAction": "Set a descriptive <title> and separate simulated JVM/breath telemetry from real bioinformatics tools"
+      },
+      {
+        "name": "rigidbody__rigidbody_x5f_collision_x5f_dna_x5f_crossover.html",
+        "category": "Simulation / 60Hz Rigid-Body & DNA Crossover",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors; 60Hz physics, φ-midpoint DNA crossover, SHA-256 genesis chain, and tick replay compute live, but WASM/Alchemy/Vision panels are static lore and offspring inheritance sums exceed 100%",
+        "nextAction": "Fix offspring inheritance math to sum to 100%, remove/back decorative WASM claims, and set <title>"
+      },
+      {
+        "name": "tls__tls_x5f_live_x5f_cutover_x5f_ollama_x5f_11434_x5f_final_x5f_steps_x5f_auth_x5f_option.html",
+        "category": "Runbook / TLS & Ollama Cutover Console",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors and functional Copy buttons, but step buttons 1/2/3 do not alter view state and all TLS/DNS/Ollama verification badges are static text",
+        "nextAction": "Wire step buttons 1/2/3 to interactive filtering/scrolling, timestamp static snapshots, and set <title>"
+      },
+      {
+        "name": "proof__proof_x5f_reality_x5f_vault_x5f_immutable.html",
+        "category": "Cryptography / Reality Vault (Broken Emoji Carrier)",
+        "grade": "RED",
+        "reason": "SHA-256/Merkle/Ed25519 recomputation works, but primary Emoji Carrier output contains literal 'undefined' substrings from unmapped base64/padding and WASM verifier is uncompiled WAT pseudo-code",
+        "nextAction": "Fix 64-emoji base64/padding mapping to eliminate 'undefined', fix UI typos ('ENCAED'), and run real WASM"
+      }
+    ]
+  }
+}
