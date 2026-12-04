@@ -1,0 +1,16 @@
+{
+  "id": "mod-c9-sky-bound-arena",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Cloud9 Sky-Bound Arena (Event Mini Game & Ed25519 Booth Receipts)",
+      "repoOrPackage": "`@eyeoverthink/c9-sky-bound-arena` (`v1.0.0`, Wave 5 Cloud9 x JetBrains Entry) + Live Arena `https://eyeoverthink.github.io/c9-sky-bound-arena/`",
+      "layer": "60Hz Deterministic Containment Physics + 8x8 Scouting Heatmap + WebCrypto Ed25519 Anti-Cheat"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests (600-tick autopilot determinism, outOfBoundsCount===0 clamping, Ed25519 booth receipt seal & +99999 forged score reject + src/docs parity) + dual-OS CI (47249248278) + Pages (47249247090) + live Pages QA (0 console errors, 0 external calls, score=16850/17 gems/OOB=0 + forged 116849 ANTI_CHEAT_REJECTED)",
+      "notes": "Wave 5 submission for Cloud9 x JetBrains Sky's The Limit Hackathon 2026 ($25,000 + GDC Trip, deadline Jan 12, 2027); includes docs/JETBRAINS_WORKFLOW.md"
+    }
+  }
+}

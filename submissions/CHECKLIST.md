@@ -1,6 +1,6 @@
-# Devpost Master Submission Checklist (`$210,000` Open Cash Pools)
+# Devpost Master Submission Checklist (`$235,000` Open Cash Pools)
 
-All 4 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
+All 5 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
 
 ## Submission Queue & Deadlines
 
@@ -10,6 +10,7 @@ All 4 eligible hackathon codebases, tests, CI workflows, and live interactive Gi
 | **2** | **Codegeist 2026 (Atlassian)** | **Dec 22, 2026** | **\$120,000** | [eyeoverthink/sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) (`v1.0.1`) | [https://eyeoverthink.github.io/sva-forge-guard/](https://eyeoverthink.github.io/sva-forge-guard/) | [`wave-2-sva-forge-guard.png`](./screenshots/wave-2-sva-forge-guard.png) | Code + CI + Pages Ready (`forge deploy` next) |
 | **3** | **Open Agentic Web Challenge** | **Jan 11, 2027** | **\$10,000** (+ Mozilla Otari) | [eyeoverthink/sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-agentic-web/](https://eyeoverthink.github.io/sva-agentic-web/) | [`wave-3-sva-agentic-web.png`](./screenshots/wave-3-sva-agentic-web.png) | Code + CI + Live Agentic URL Verified |
 | **4** | **Twilio Voice AI Hackathon** | **Jan 25, 2027** | **\$30,000** | [eyeoverthink/sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-voice-shield/](https://eyeoverthink.github.io/sva-voice-shield/) | [`wave-4-sva-voice-shield.png`](./screenshots/wave-4-sva-voice-shield.png) | Code + CI + Pages Ready (Host + Twilio Number next) |
+| **5** | **Cloud9 × JetBrains "Sky's The Limit"** | **Jan 12, 2027** | **\$25,000** (+ GDC Trip) | [eyeoverthink/c9-sky-bound-arena](https://github.com/eyeoverthink/c9-sky-bound-arena) (`v1.0.0`) | [https://eyeoverthink.github.io/c9-sky-bound-arena/](https://eyeoverthink.github.io/c9-sky-bound-arena/) | Built & Offline Playable | Code + CI + Pages + `JETBRAINS_WORKFLOW.md` Ready |
 
 ## Open-Source Dependency Disclosure
 
@@ -22,3 +23,4 @@ All 4 eligible hackathon codebases, tests, CI workflows, and live interactive Gi
 - **Wave 2 ([wave-2-codegeist-2026.md](./wave-2-codegeist-2026.md)):** Run `forge login && forge register && forge deploy && forge install` in your Atlassian tenant, record `<4m30s` Rovo/Jira/Simulator walkthrough, submit to *Apps for Software Teams* + *Best Agents (Rovo)* + *Best Atlassian MCP App* before Dec 22.
 - **Wave 3 ([wave-3-open-agentic-web-2027.md](./wave-3-open-agentic-web-2027.md)):** Upstream discovery PR #146 is open at https://github.com/cognizant-ai-labs/agentic-web/pull/146 — track review/merge, record **`<2m` human-narrated live browser video** (strict requirement: no AI voiceover; show live `https://eyeoverthink.github.io/sva-agentic-web/`), and submit before Jan 11.
 - **Wave 4 ([wave-4-twilio-voice-ai-2027.md](./wave-4-twilio-voice-ai-2027.md)):** Claim the `$25` Twilio promo credit, wire `POST /twiml` + `wss://.../ws` on a live HTTPS host + Twilio phone number, record `<3m` live phone call + `SVA-ER/1` receipt check, submit to Track 1 (*Voice AI Agent*) before Jan 25.
+- **Wave 5 ([wave-5-cloud9-jetbrains-2027.md](./wave-5-cloud9-jetbrains-2027.md)):** Open `c9-sky-bound-arena` in JetBrains WebStorm/Rider, record `<3m` walkthrough (manual WASD/Space + Autopilot + `8x8` scouting heatmap + Ed25519 anti-cheat block), submit to *Event Mini Game* + *Best AI-Powered Workflow Story* before Jan 12, 2027.

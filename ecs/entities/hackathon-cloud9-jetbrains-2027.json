@@ -1,0 +1,29 @@
+{
+  "id": "cloud9-jetbrains-2027",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 5,
+      "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "prizeUsd": 25000,
+      "deadline": "2027-01-12",
+      "url": "https://devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "ELIGIBLE (Open to individuals, teams & entities worldwide)",
+      "openToIndividuals": true,
+      "requiredTech": ["JetBrains IDE / Junie workflow", "Playable demo / public OSS repo", "<3m video"],
+      "deliverables": ["Category 3: Event Mini Game", "Bonus: Best AI-Powered Workflow Story (docs/JETBRAINS_WORKFLOW.md)"]
+    },
+    "build_plan": {
+      "concept": "Cloud9 Sky-Bound Arena (60Hz Event Booth Mini-Game + 8x8 Scouting Heatmap + Ed25519 Anti-Cheat)",
+      "coreStack": "Deterministic Mulberry32 60Hz arcade physics + 8x8 spatial scouting heatmap + WebCrypto SHA-256 & Ed25519 signed booth receipts",
+      "disclosedDeps": ["@eyeoverthink/sva-gate@1.0.0", "@eyeoverthink/boundary-box-sdk@2.0.0"]
+    },
+    "submission": {
+      "status": "built_ci_green_ready_for_devpost",
+      "repoUrl": "https://github.com/eyeoverthink/c9-sky-bound-arena",
+      "liveDemoUrl": "https://eyeoverthink.github.io/c9-sky-bound-arena/"
+    }
+  }
+}

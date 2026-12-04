@@ -7,7 +7,7 @@
 
 - **Live Mission Control Web Hub:** https://eyeoverthink.github.io/sva-foundry/
 - **Live Generated Mission Board:** [DASHBOARD.md](DASHBOARD.md)
-- **Devpost Submission & Demo Kits (`$210,000` Pools):** [submissions/CHECKLIST.md](submissions/CHECKLIST.md)
+- **Devpost Submission & Demo Kits (`$235,000` Pools):** [submissions/CHECKLIST.md](submissions/CHECKLIST.md)
 - **Frozen Contest Isolation:** `#BuildHybridAI 2026` submission [`eyeoverthink/eyeoverthink-agency`](https://github.com/eyeoverthink/eyeoverthink-agency) (`7a07474`) is kept completely untouched during judging; `validate-ecs.mjs` enforces that no new build targets or mutates that repository.
 
 ---
@@ -18,8 +18,8 @@ Every hackathon target, reusable module, and VPS POC audit batch is modeled as p
 
 | Entity Kind | File Prefix | Required Components | Purpose |
 | --- | --- | --- | --- |
-| `hackathon` | `ecs/entities/hackathon-*.json` | `meta`, `rules`, `build_plan`, `submission` | Tracks official eligibility, deadlines, cash prizes (`$210,000` combined open eligible pools across Waves 1–4), sponsor SDK requirements, and live repo/demo links |
-| `module` | `ecs/entities/module-*.json` | `identity`, `verification` | Tracks **21/21 GREEN** verified modules (`@eyeoverthink/sva-gate`, `sva-standard`, `logic-chain-judge`, `trust-gated-ternary`, `bayesian-lattice-core`, `vsa-hdc-16k` `v1.1`, `babel-ir-compiler`, `moe-router-micro`, `adversarial-hmac-suite`, `frayvm-isa`, `rigidbody-dna-sim`, `boundary-box-sdk` `v2.0`, `ecs-data-security-studio`, `ternary-delta-matmul`, `rosetta-cas-math`, `quantum-ep3-collider`, `emoji-wasm-coder`, `wasm-deflate-vault`, `sva-forge-guard`, `sva-agentic-web`, `sva-voice-shield`) |
+| `hackathon` | `ecs/entities/hackathon-*.json` | `meta`, `rules`, `build_plan`, `submission` | Tracks official eligibility, deadlines, cash prizes (`$235,000` combined open eligible pools across Waves 1–5), sponsor SDK requirements, and live repo/demo links |
+| `module` | `ecs/entities/module-*.json` | `identity`, `verification` | Tracks **22/22 GREEN** verified modules (`@eyeoverthink/sva-gate`, `sva-standard`, `logic-chain-judge`, `trust-gated-ternary`, `bayesian-lattice-core`, `vsa-hdc-16k` `v1.1`, `babel-ir-compiler`, `moe-router-micro`, `adversarial-hmac-suite`, `frayvm-isa`, `rigidbody-dna-sim`, `boundary-box-sdk` `v2.0`, `ecs-data-security-studio`, `ternary-delta-matmul`, `rosetta-cas-math`, `quantum-ep3-collider`, `emoji-wasm-coder`, `wasm-deflate-vault`, `c9-sky-bound-arena`, `sva-forge-guard`, `sva-agentic-web`, `sva-voice-shield`) |
 | `poc_batch` | `ecs/entities/poc-*.json` | `source`, `items[]` | Tracks live browser & code audits of existing HTML/JS POCs (`GREEN`, `YELLOW`, `RED`, `PENDING`) |
 
 ### Commands (< 1 second, zero dependencies)
@@ -31,7 +31,7 @@ npm run check    # Fail-closed verification that entities are valid and DASHBOAR
 
 ---
 
-## 2. All 4 Hackathon Waves Built & Verified (`$210,000` Open Eligible Cash Pools)
+## 2. All 5 Hackathon Waves Built & Verified (`$235,000` Open Eligible Cash Pools)
 
 Rules and eligibility verified directly against official Devpost listings:
 
@@ -40,13 +40,14 @@ Rules and eligibility verified directly against official Devpost listings:
 - **Wave 2 (`BUILT & LIVE` — Dec 22, 2026 · `$120,000`):** **Codegeist 2026 (Atlassian)** — [`eyeoverthink/sva-forge-guard`](https://github.com/eyeoverthink/sva-forge-guard) (`v1.0.1`, Atlassian Forge `nodejs22.x` + Rovo Agent + 5-tool MCP + simulator at https://eyeoverthink.github.io/sva-forge-guard/).
 - **Wave 3 (`BUILT & LIVE` — Jan 11, 2027 · `$10,000` + Mozilla Otari credits):** **Open Agentic Web Challenge (Cognizant + MIT NANDA)** — [`eyeoverthink/sva-agentic-web`](https://github.com/eyeoverthink/sva-agentic-web) (`v1.0.0`, Cognizant MVP Profile 0.3 + MIT NANDA `AgentFacts` + Mozilla BYOK at https://eyeoverthink.github.io/sva-agentic-web/).
 - **Wave 4 (`BUILT & LIVE` — Jan 25, 2027 · `$30,000`):** **Twilio Voice AI Hackathon** — [`eyeoverthink/sva-voice-shield`](https://github.com/eyeoverthink/sva-voice-shield) (`v1.0.0`, ConversationRelay WS/TwiML + spoken PII redactor + `SVA-ER/1` call compliance receipt at https://eyeoverthink.github.io/sva-voice-shield/).
+- **Wave 5 (`BUILT & LIVE` — Jan 12, 2027 · `$25,000` + GDC Trip):** **Cloud9 × JetBrains "Sky's The Limit" Hackathon 2026** — [`eyeoverthink/c9-sky-bound-arena`](https://github.com/eyeoverthink/c9-sky-bound-arena) (`v1.0.0`, deterministic 60Hz booth mini-game + `8×8` scouting heatmap + Ed25519 anti-cheat receipts at https://eyeoverthink.github.io/c9-sky-bound-arena/).
 
 ---
 
 ## 3. VPS POC Triage & Salvaged Engineering (`GREEN` / `YELLOW` / `RED`)
 
 - **`bayesian-lattice-core` (`GREEN`):** Hardened, zero-dependency Java 21+ evolution of `SentientCore.java` ([`eyeoverthink/bayesian-lattice-core`](https://github.com/eyeoverthink/bayesian-lattice-core)) with Welford variance, exact `long` timestamps, monotonic Beta variance oracle, and Java → Node `SVA-ER/1` verification.
-- **VPS HTML Library (`1,130` files):** Systematic live-browser audit grades tracked across `Batch 01`–`Batch 09` (`64` triaged items, `0 PENDING`) in [DASHBOARD.md](DASHBOARD.md), [poc-vps-html-library.json](ecs/entities/poc-vps-html-library.json), [poc-vps-html-library-batch-02.json](ecs/entities/poc-vps-html-library-batch-02.json), [poc-vps-html-library-batch-03.json](ecs/entities/poc-vps-html-library-batch-03.json), [poc-vps-html-library-batch-04.json](ecs/entities/poc-vps-html-library-batch-04.json), [poc-vps-html-library-batch-05.json](ecs/entities/poc-vps-html-library-batch-05.json), [poc-vps-html-library-batch-06.json](ecs/entities/poc-vps-html-library-batch-06.json), [poc-vps-html-library-batch-07.json](ecs/entities/poc-vps-html-library-batch-07.json), [poc-vps-html-library-batch-08.json](ecs/entities/poc-vps-html-library-batch-08.json), and [poc-vps-html-library-batch-09.json](ecs/entities/poc-vps-html-library-batch-09.json).
+- **VPS HTML Library (`1,130` files):** Systematic live-browser audit grades tracked across `Batch 01`–`Batch 10` (`72` triaged items, `0 PENDING`) in [DASHBOARD.md](DASHBOARD.md), [poc-vps-html-library.json](ecs/entities/poc-vps-html-library.json), [poc-vps-html-library-batch-02.json](ecs/entities/poc-vps-html-library-batch-02.json), [poc-vps-html-library-batch-03.json](ecs/entities/poc-vps-html-library-batch-03.json), [poc-vps-html-library-batch-04.json](ecs/entities/poc-vps-html-library-batch-04.json), [poc-vps-html-library-batch-05.json](ecs/entities/poc-vps-html-library-batch-05.json), [poc-vps-html-library-batch-06.json](ecs/entities/poc-vps-html-library-batch-06.json), [poc-vps-html-library-batch-07.json](ecs/entities/poc-vps-html-library-batch-07.json), [poc-vps-html-library-batch-08.json](ecs/entities/poc-vps-html-library-batch-08.json), [poc-vps-html-library-batch-09.json](ecs/entities/poc-vps-html-library-batch-09.json), and [poc-vps-html-library-batch-10.json](ecs/entities/poc-vps-html-library-batch-10.json).
 
 ## License
 

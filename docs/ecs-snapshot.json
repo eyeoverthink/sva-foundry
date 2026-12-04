@@ -2,12 +2,12 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 35,
-    "hackathons": 5,
-    "modules": 21,
-    "modulesGreen": 21,
-    "pocBatches": 9,
-    "openCashUsd": 210000
+    "entities": 38,
+    "hackathons": 6,
+    "modules": 22,
+    "modulesGreen": 22,
+    "pocBatches": 10,
+    "openCashUsd": 235000
   },
   "hackathons": [
     {
@@ -163,6 +163,45 @@
       }
     },
     {
+      "id": "cloud9-jetbrains-2027",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 5,
+          "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+          "prizeUsd": 25000,
+          "deadline": "2027-01-12",
+          "url": "https://devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (Open to individuals, teams & entities worldwide)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "JetBrains IDE / Junie workflow",
+            "Playable demo / public OSS repo",
+            "<3m video"
+          ],
+          "deliverables": [
+            "Category 3: Event Mini Game",
+            "Bonus: Best AI-Powered Workflow Story (docs/JETBRAINS_WORKFLOW.md)"
+          ]
+        },
+        "build_plan": {
+          "concept": "Cloud9 Sky-Bound Arena (60Hz Event Booth Mini-Game + 8x8 Scouting Heatmap + Ed25519 Anti-Cheat)",
+          "coreStack": "Deterministic Mulberry32 60Hz arcade physics + 8x8 spatial scouting heatmap + WebCrypto SHA-256 & Ed25519 signed booth receipts",
+          "disclosedDeps": [
+            "@eyeoverthink/sva-gate@1.0.0",
+            "@eyeoverthink/boundary-box-sdk@2.0.0"
+          ]
+        },
+        "submission": {
+          "status": "built_ci_green_ready_for_devpost",
+          "repoUrl": "https://github.com/eyeoverthink/c9-sky-bound-arena",
+          "liveDemoUrl": "https://eyeoverthink.github.io/c9-sky-bound-arena/"
+        }
+      }
+    },
+    {
       "id": "aws-msp-ai-2026",
       "kind": "hackathon",
       "components": {
@@ -238,13 +277,29 @@
       "components": {
         "identity": {
           "name": "Boundary Box SDK (Theory, WASM, Intervals, CSS, PNG bbOx, ECS Merkle & Encrypted Capsules)",
-          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`v2.0.0`) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
+          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`@eyeoverthink/boundary-box-sdk@2.0.0`, `src/index.d.ts` npm pack ready / EOTP) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
           "layer": "Multi-Layer Intrinsic Containment B = (D, M, C, E, H) + THEORY.md (H1-H7)"
         },
         "verification": {
           "grade": "GREEN",
           "evidence": "8/8 Node tests (H1-H7 + 9-file src/docs parity) + dual-OS CI (47235259952) + Pages (47235260078) + live 7-tab QA (0 console errors, 0 external calls, Tab 7 3-layer Ed25519 Merkle seal/tamper/re-seal + PBKDF2 210k AES-256-GCM capsule + wrong-passphrase reject + 9-state TruthLedger)",
           "notes": "Formalizes containment across 256-bit ByteMaskBox/UnicodeRangeBox, static ASM verifier, LEB128 WASM compiler + verifier, IntervalBox + FBOX struct, CSS exfil auditor, immutable PNG bbOx+Ed25519, 3-layer RFC 6962 ECS Merkle + EcsRigidbodyArena Char/DWORD + 2-bit DNA codec, and AES-256-GCM state capsules + 9-state TruthLedger"
+        }
+      }
+    },
+    {
+      "id": "mod-c9-sky-bound-arena",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Cloud9 Sky-Bound Arena (Event Mini Game & Ed25519 Booth Receipts)",
+          "repoOrPackage": "`@eyeoverthink/c9-sky-bound-arena` (`v1.0.0`, Wave 5 Cloud9 x JetBrains Entry) + Live Arena `https://eyeoverthink.github.io/c9-sky-bound-arena/`",
+          "layer": "60Hz Deterministic Containment Physics + 8x8 Scouting Heatmap + WebCrypto Ed25519 Anti-Cheat"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (600-tick autopilot determinism, outOfBoundsCount===0 clamping, Ed25519 booth receipt seal & +99999 forged score reject + src/docs parity) + dual-OS CI (47249248278) + Pages (47249247090) + live Pages QA (0 console errors, 0 external calls, score=16850/17 gems/OOB=0 + forged 116849 ANTI_CHEAT_REJECTED)",
+          "notes": "Wave 5 submission for Cloud9 x JetBrains Sky's The Limit Hackathon 2026 ($25,000 + GDC Trip, deadline Jan 12, 2027); includes docs/JETBRAINS_WORKFLOW.md"
         }
       }
     },
@@ -478,7 +533,7 @@
       "components": {
         "identity": {
           "name": "Ternary Delta Matmul (Incremental C = A * B + Freivalds Trust Gate)",
-          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
+          "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`@eyeoverthink/ternary-delta-matmul@1.0.0`, `.d.ts` npm pack ready / EOTP) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
           "layer": "Incremental Cellular Matrix Algebra (-1 FALLBACK / 0 REUSE / +1 DELTA_UPDATE + O(N^2) Trust Gate)"
         },
         "verification": {
@@ -526,7 +581,7 @@
       "components": {
         "identity": {
           "name": "WASM Deflate Vault (Self-Extracting .wasm, PKZIP & Merkle Bridge)",
-          "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`v1.0.0`) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
+          "repoOrPackage": "`eyeoverthink/wasm-deflate-vault` (`@eyeoverthink/wasm-deflate-vault@1.0.0`, `.d.ts` npm pack ready / EOTP) + Live Vault `https://eyeoverthink.github.io/wasm-deflate-vault/`",
           "layer": "Deflate-in-WASM Binary Container + RFC 6962 Per-File Merkle Proofs + CRC-32 PKZIP + Ed25519 Bridge"
         },
         "verification": {
@@ -982,6 +1037,76 @@
             "grade": "YELLOW",
             "reason": "Interactive 4096-sector heatmap, WRITE/READ SECTOR, BOOT DAEMON, VIEW, CLEAR CHAIN, and N=STAGES slider work; however /mnt/data WASM links are dead # anchors, slider interaction triggers IndexSizeError on Range.setEnd, and C/AVX-512 telemetry is simulated",
             "nextAction": "Wire /mnt/data WASM links to real Blob downloads, guard Range.setEnd bounds on slider updates, and set a specific <title>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-10",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "close__Close-Gap-Identity-Truth.html",
+            "category": "Cryptography / Ed25519 Identity & Envelope",
+            "grade": "GREEN",
+            "reason": "100% offline pure BigInt Ed25519 + SHA-256 verifier (0 console errors, 0 external calls, passes RFC 8032 vector 1): live envelope paste verified true, tampering Meta AI->Fake AI failed closed, hello.txt base64 tamper detected, and Merkle-41 warns honestly instead of faking a pass",
+            "nextAction": "Replace React Artifact <title> with a descriptive title"
+          },
+          {
+            "name": "emoji__emoji-steno.html",
+            "category": "Compiler / Multi-Mode Emoji & WASM",
+            "grade": "YELLOW",
+            "reason": "0 console errors across all 7 modes; Machine mode compiles 170B real WASM for factorial(5)=120, embeds all 170B in variation selectors on brain glyph, and verifies revealed WASM parity; however Markup Generated HTML pane suffers syntax-highlighter double-escaping ('p'><'t') and loads Google Fonts",
+            "nextAction": "Fix syntax highlighter HTML-escaping order in Markup mode and drop external Google Fonts"
+          },
+          {
+            "name": "fraymus__Fraymus-Lazarus-Grid-Spatial.html",
+            "category": "Simulation / Spatial Artificial Life",
+            "grade": "GREEN",
+            "reason": "100% offline canvas simulation (0 console errors, 0 external calls): live ticks, population growth (40->150), food drift, +20 BURST, STIMULUS, camera ORBIT/TOP switch, organism click inspection (ID 461 genome/fitness), and RESET all work; static benchmark block sits under live counters",
+            "nextAction": "Update <title> from React Artifact and label the static reference benchmark block clearly"
+          },
+          {
+            "name": "low__Low-Level-Execution-Kinematics (1) (1).html",
+            "category": "VM / Collision Physics & Majority Vote",
+            "grade": "YELLOW",
+            "reason": "0 console errors across interactive XMM stepper, collision kinetic calculator, live disk header timestamp mutator, and majority-vote grid; however bottom terminal shows placeholder 1234.56 J prior to RUN ENGINE and contradicts 84.11% WARNING with 'completely neutralized'",
+            "nextAction": "Sync initial bottom terminal output with live physics state, reconcile noise-cancellation summary text, and fix duplicate filename/title"
+          },
+          {
+            "name": "notebook__Notebook-Parsed-Emoji-Execution.html",
+            "category": "Viewer / Photo Bounding-Box Annotator",
+            "grade": "YELLOW",
+            "reason": "0 console errors with working HIDE/SHOW BOXES toggle and region highlighting over embedded IMG_6157.JPG; however zero image parser/OCR, zero OPEG compiler, and zero emoji execution exist—purely a static photo viewer",
+            "nextAction": "Wire a real OPEG/emoji-to-WAT runner or relabel honestly as a static notebook viewer, and set a specific <title>"
+          },
+          {
+            "name": "observer__Observer-Mutating-Cell-Biological.html",
+            "category": "Physics / Biological Cell Chain",
+            "grade": "YELLOW",
+            "reason": "0 console errors: 10 Read/Observe steps build linked WebCrypto SHA-256 + HMAC-SHA256 blocks (counters 0..9), mutate 256bp DNA, and run 151 AA 6-frame translation; however mutation log emits undefined bases (107:A->undefined) and claimed WASM/SQLite/ledger features are prose-only",
+            "nextAction": "Fix the undefined base mutation lookup bug, update <title>, and align UI copy with client-side execution"
+          },
+          {
+            "name": "wat__Wat-Probe-Java-Baremetal-Integration.html",
+            "category": "Compiler / WAT Probe UI",
+            "grade": "YELLOW",
+            "reason": "0 console errors inspecting 179B WASM presets (00 61 73 6d), but custom WAT input uses a broken JS simulator ('no wabt'): mul(6,7) falsely returned 6 (not 42), answer()->15 was hardcoded (not 42), and both binary presets emit identical 179B bytes",
+            "nextAction": "Replace simulated WAT text runner with real assembler + WebAssembly.instantiate and set a specific <title>"
+          },
+          {
+            "name": "sfa__Sfa-Dashboard-Self-Hosted.html",
+            "category": "Dashboard / Agent Console (Mock)",
+            "grade": "RED",
+            "reason": "Mocked dashboard UI: terminal outputs canned llama3 strings, Compile/Save/Send buttons log fake fs/entropy events with 0 HTTP/WebSocket calls to :11434/:8081/:18789, timer injects fake ollama logs, and AGENT CAN SEE overlaps Save at 769px width",
+            "nextAction": "Wire real configurable agent endpoints with honest offline errors, fix 769px button overlap, and set a descriptive <title>"
           }
         ]
       }

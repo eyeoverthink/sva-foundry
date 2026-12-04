@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "Boundary Box SDK (Theory, WASM, Intervals, CSS, PNG bbOx, ECS Merkle & Encrypted Capsules)",
-      "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`v2.0.0`) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
+      "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`@eyeoverthink/boundary-box-sdk@2.0.0`, `src/index.d.ts` npm pack ready / EOTP) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
       "layer": "Multi-Layer Intrinsic Containment B = (D, M, C, E, H) + THEORY.md (H1-H7)"
     },
     "verification": {

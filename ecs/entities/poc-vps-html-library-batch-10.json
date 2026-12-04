@@ -1,0 +1,70 @@
+{
+  "id": "vps-html-library-batch-10",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "close__Close-Gap-Identity-Truth.html",
+        "category": "Cryptography / Ed25519 Identity & Envelope",
+        "grade": "GREEN",
+        "reason": "100% offline pure BigInt Ed25519 + SHA-256 verifier (0 console errors, 0 external calls, passes RFC 8032 vector 1): live envelope paste verified true, tampering Meta AI->Fake AI failed closed, hello.txt base64 tamper detected, and Merkle-41 warns honestly instead of faking a pass",
+        "nextAction": "Replace React Artifact <title> with a descriptive title"
+      },
+      {
+        "name": "emoji__emoji-steno.html",
+        "category": "Compiler / Multi-Mode Emoji & WASM",
+        "grade": "YELLOW",
+        "reason": "0 console errors across all 7 modes; Machine mode compiles 170B real WASM for factorial(5)=120, embeds all 170B in variation selectors on brain glyph, and verifies revealed WASM parity; however Markup Generated HTML pane suffers syntax-highlighter double-escaping ('p'><'t') and loads Google Fonts",
+        "nextAction": "Fix syntax highlighter HTML-escaping order in Markup mode and drop external Google Fonts"
+      },
+      {
+        "name": "fraymus__Fraymus-Lazarus-Grid-Spatial.html",
+        "category": "Simulation / Spatial Artificial Life",
+        "grade": "GREEN",
+        "reason": "100% offline canvas simulation (0 console errors, 0 external calls): live ticks, population growth (40->150), food drift, +20 BURST, STIMULUS, camera ORBIT/TOP switch, organism click inspection (ID 461 genome/fitness), and RESET all work; static benchmark block sits under live counters",
+        "nextAction": "Update <title> from React Artifact and label the static reference benchmark block clearly"
+      },
+      {
+        "name": "low__Low-Level-Execution-Kinematics (1) (1).html",
+        "category": "VM / Collision Physics & Majority Vote",
+        "grade": "YELLOW",
+        "reason": "0 console errors across interactive XMM stepper, collision kinetic calculator, live disk header timestamp mutator, and majority-vote grid; however bottom terminal shows placeholder 1234.56 J prior to RUN ENGINE and contradicts 84.11% WARNING with 'completely neutralized'",
+        "nextAction": "Sync initial bottom terminal output with live physics state, reconcile noise-cancellation summary text, and fix duplicate filename/title"
+      },
+      {
+        "name": "notebook__Notebook-Parsed-Emoji-Execution.html",
+        "category": "Viewer / Photo Bounding-Box Annotator",
+        "grade": "YELLOW",
+        "reason": "0 console errors with working HIDE/SHOW BOXES toggle and region highlighting over embedded IMG_6157.JPG; however zero image parser/OCR, zero OPEG compiler, and zero emoji execution exist—purely a static photo viewer",
+        "nextAction": "Wire a real OPEG/emoji-to-WAT runner or relabel honestly as a static notebook viewer, and set a specific <title>"
+      },
+      {
+        "name": "observer__Observer-Mutating-Cell-Biological.html",
+        "category": "Physics / Biological Cell Chain",
+        "grade": "YELLOW",
+        "reason": "0 console errors: 10 Read/Observe steps build linked WebCrypto SHA-256 + HMAC-SHA256 blocks (counters 0..9), mutate 256bp DNA, and run 151 AA 6-frame translation; however mutation log emits undefined bases (107:A->undefined) and claimed WASM/SQLite/ledger features are prose-only",
+        "nextAction": "Fix the undefined base mutation lookup bug, update <title>, and align UI copy with client-side execution"
+      },
+      {
+        "name": "wat__Wat-Probe-Java-Baremetal-Integration.html",
+        "category": "Compiler / WAT Probe UI",
+        "grade": "YELLOW",
+        "reason": "0 console errors inspecting 179B WASM presets (00 61 73 6d), but custom WAT input uses a broken JS simulator ('no wabt'): mul(6,7) falsely returned 6 (not 42), answer()->15 was hardcoded (not 42), and both binary presets emit identical 179B bytes",
+        "nextAction": "Replace simulated WAT text runner with real assembler + WebAssembly.instantiate and set a specific <title>"
+      },
+      {
+        "name": "sfa__Sfa-Dashboard-Self-Hosted.html",
+        "category": "Dashboard / Agent Console (Mock)",
+        "grade": "RED",
+        "reason": "Mocked dashboard UI: terminal outputs canned llama3 strings, Compile/Save/Send buttons log fake fs/entropy events with 0 HTTP/WebSocket calls to :11434/:8081/:18789, timer injects fake ollama logs, and AGENT CAN SEE overlaps Save at 769px width",
+        "nextAction": "Wire real configurable agent endpoints with honest offline errors, fix 769px button overlap, and set a descriptive <title>"
+      }
+    ]
+  }
+}

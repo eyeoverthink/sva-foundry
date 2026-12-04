@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "Ternary Delta Matmul (Incremental C = A * B + Freivalds Trust Gate)",
-      "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
+      "repoOrPackage": "`eyeoverthink/ternary-delta-matmul` (`@eyeoverthink/ternary-delta-matmul@1.0.0`, `.d.ts` npm pack ready / EOTP) + Live Lab `https://eyeoverthink.github.io/ternary-delta-matmul/`",
       "layer": "Incremental Cellular Matrix Algebra (-1 FALLBACK / 0 REUSE / +1 DELTA_UPDATE + O(N^2) Trust Gate)"
     },
     "verification": {
