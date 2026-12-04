@@ -2,10 +2,10 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 39,
+    "entities": 40,
     "hackathons": 6,
-    "modules": 23,
-    "modulesGreen": 23,
+    "modules": 24,
+    "modulesGreen": 24,
     "pocBatches": 10,
     "openCashUsd": 235000
   },
@@ -364,6 +364,22 @@
           "grade": "GREEN",
           "evidence": "4/4 Node tests (30/30 conformance vectors) + CI + live Pages workbench (118 LIVE / 138 RESERVED slots, VM==CompiledJS parity PASS, 0 stack_op_ stubs, op_feven_q valid ID)",
           "notes": "Upgrades frayvm__Frayvm-Isa-V2-Banks: replaces ~130 stack_op_* stubs with real JS/C99 semantics, maps FEVEN? -> op_feven_q, enforces RESERVED_OPCODE fail-closed traps, adds editable assembly REPL, 100% offline"
+        }
+      }
+    },
+    {
+      "id": "mod-jvm-hdops-bytecode",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "JVM HDOps Bytecode Emitter, Disassembler & HotSpot Benchmark",
+          "repoOrPackage": "`eyeoverthink/jvm-hdops-bytecode` (`@eyeoverthink/jvm-hdops-bytecode@1.0.0`, 11.2 kB / 8-file npm pack ready) + Live Lab `https://eyeoverthink.github.io/jvm-hdops-bytecode/`",
+          "layer": "Direct 0xCAFEBABE JVM .class Emitter (157x lxor / 0x83) + Disassembler + Java 25 HotSpot JIT Benchmark"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (JS-emitted 4781B 0xCAFEBABE HDOps.class verified by JDK 25 javap -c with 314 lxor & 0 branches, compiled & executed via javac/java returning OK:4894, 157-word BigUint64Array parity, src/docs parity) + Java BytecodeDisassembler (314 lxor, 0 branches) + HDOpsBenchmark (unrolledBind 365.71ns vs loopBind 651.46ns; loopHamming 90.17ns vs unrolledHam 945.26ns) + dual-OS CI (47256562872) + Pages (47256562977) + live 3-tab Pages QA (0 console/external errors)",
+          "notes": "Implements & empirically benchmarks GenerateBytecode + BytecodeDisassembler (157 unrolled lxor 0x83 in bind and hamming)"
         }
       }
     },
