@@ -1,0 +1,16 @@
+{
+  "id": "mod-rosetta-cas-math",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Rosetta CAS Math (Symbolic Algebra, Calculus, Equation Solver & Numerical Oracle)",
+      "repoOrPackage": "`eyeoverthink/rosetta-cas-math` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/rosetta-cas-math/`",
+      "layer": "Symbolic Algebra/Calculus + Central-Difference Verification Oracle + Ed25519 Proof Receipts"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "5/5 Node tests (precedence -2^2=-4, polynomial expand, d/dx x^x oracle <1e-5, log-derivative integral x/(x^2+1) oracle <1e-5, quadratic real/complex solver + Ed25519 receipt + src/docs parity) + Pages (47237922840) + live browser QA (0 console errors, 0 external calls, UTF-8 clean)",
+      "notes": "Extracted and hardened from rosetta__rosetta-math.html with proper UTF-8 <meta charset>, removed disabled AI tutor banner, stripped Google Fonts, and added central-difference oracle + Ed25519 proof receipts"
+    }
+  }
+}

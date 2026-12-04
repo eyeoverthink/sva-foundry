@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 27,
+    "entities": 29,
     "hackathons": 5,
-    "modules": 17,
-    "modulesGreen": 17,
-    "pocBatches": 5,
+    "modules": 18,
+    "modulesGreen": 18,
+    "pocBatches": 6,
     "openCashUsd": 210000
   },
   "hackathons": [
@@ -345,6 +345,22 @@
       }
     },
     {
+      "id": "mod-rosetta-cas-math",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Rosetta CAS Math (Symbolic Algebra, Calculus, Equation Solver & Numerical Oracle)",
+          "repoOrPackage": "`eyeoverthink/rosetta-cas-math` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/rosetta-cas-math/`",
+          "layer": "Symbolic Algebra/Calculus + Central-Difference Verification Oracle + Ed25519 Proof Receipts"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "5/5 Node tests (precedence -2^2=-4, polynomial expand, d/dx x^x oracle <1e-5, log-derivative integral x/(x^2+1) oracle <1e-5, quadratic real/complex solver + Ed25519 receipt + src/docs parity) + Pages (47237922840) + live browser QA (0 console errors, 0 external calls, UTF-8 clean)",
+          "notes": "Extracted and hardened from rosetta__rosetta-math.html with proper UTF-8 <meta charset>, removed disabled AI tutor banner, stripped Google Fonts, and added central-difference oracle + Ed25519 proof receipts"
+        }
+      }
+    },
+    {
       "id": "mod-sva-agentic-web",
       "kind": "module",
       "components": {
@@ -638,6 +654,76 @@
             "grade": "YELLOW",
             "reason": "100% offline 8920B page (0 console errors, 0 external calls) displaying 6 fx-* identity cards with SHA-256 fingerprints and 128-hex Ed25519 signatures; however 0 interactive DOM controls exist (static pre-rendered HTML with static RFC 8032 PASS text and overflowing <pre> cards)",
             "nextAction": "Wire live WebCrypto Ed25519 verify & signing inputs and add overflow-wrap: anywhere to <pre> signature blocks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-06",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "aeon__AEON_Babel_Transmuter.html",
+            "category": "Polyglot Transmuter / HDC REPL",
+            "grade": "YELLOW",
+            "reason": "100% offline page (0 console errors, 0 external calls) with working HELP/STATUS/TARGET PYTHON/ARCHETYPES/OMEGA REPL commands; however TRANSMUTE ignores inline [LANG], emits boilerplate HDC/XOR templates instead of true per-algorithm transpilation, and overlay overlaps left-pane PARSER text",
+            "nextAction": "Parse optional [LANG] token in TRANSMUTE, generate real per-concept codegen (or label template behavior honestly), debounce rapid commands, and fix completion overlay layout"
+          },
+          {
+            "name": "dolphin__Dolphin-Plasmid-5-Nodes-Real.html",
+            "category": "Bio-Digital / WASM Emoji Compiler",
+            "grade": "GREEN",
+            "reason": "Genuine in-browser execution across all 5 tabs (0 console errors, Google Fonts only): decodes TGCA->binary with real SHA-256 (6ced7613..., 503 bytes), compiles emoji instructions into valid 48B WASM (00 61 73 6d), executes WebAssembly main()->2 with WebAudio playback, and validates WASM magic in Universal Decoder",
+            "nextAction": "Replace generic React Artifact <title> and expose inline validation feedback for non-magic Universal Decoder inputs"
+          },
+          {
+            "name": "etch__etch_x5f_sketch_x5f_studio.html",
+            "category": "Graphics / Canvas Studio",
+            "grade": "GREEN",
+            "reason": "Smooth HTML5 canvas drawing studio (0 console errors, Google Fonts only): FREE/CLASSIC orthogonal dial modes with rotating knobs, live coordinates, Undo/Redo, Gallery save with rendered thumbnails & stroke counts, and SHAKE canvas clear all work",
+            "nextAction": "Update <title> from React Artifact to a descriptive title"
+          },
+          {
+            "name": "glyphsmith__Glyphsmith-Ultimate-Java-Baremetal-Zero-Protocol.html",
+            "category": "Steganography / x86 VM / WASM-Scraper",
+            "grade": "YELLOW",
+            "reason": "Real Unicode variation-selector steganography (20B lossless roundtrip), x86 mini-VM trace (MOV/ADD/RET -> EAX=15), and HTML-to-92B-WASM parser; marred by uncaught TypeError (d?.setZeroTamper is not a function) on Corrupt Byte 184, 2-char truncated sha256 field, and canned Face-Roundtrip PSNR/SSIM metrics",
+            "nextAction": "Fix setZeroTamper handler, output full 64-hex SHA-256 digests in WASM-Scraper, compute real PSNR/SSIM (or label demo), and set a descriptive <title>"
+          },
+          {
+            "name": "make__make-a-maze-app.html",
+            "category": "Algorithm / Maze Simulation",
+            "grade": "YELLOW",
+            "reason": "100% offline Canvas simulation (0 console errors, 0 external calls) racing BFS Explorer (83 steps) vs Wall Runner (311 steps) with working speed slider (8->20); however New Maze resets repeatedly to the same hardcoded Seed 42 layout",
+            "nextAction": "Randomize or increment the maze PRNG seed on New Maze click and expose a seed input"
+          },
+          {
+            "name": "phi__Phi-Lottery-Resonance-Analyzer.html",
+            "category": "Statistics / Draw Analyzer",
+            "grade": "YELLOW",
+            "reason": "Genuine client-side statistics across 3 canvases (custom draw parsing, Mega Millions 100-sample stats, Chi-square=15.94, Hot/Cold counts, honest Over-Budget guard); however Tolerance slider label moves (+-0.01->+-0.20) while observed/expected metrics stay frozen",
+            "nextAction": "Recompute observed hits and chance expectations dynamically when tolerance slider changes and replace React Artifact <title>"
+          },
+          {
+            "name": "quantum__Quantum-Ep3-Visualizer.html",
+            "category": "Physics / PT-Symmetric EP3 Eigenvalue Solver",
+            "grade": "GREEN",
+            "reason": "Authentic real-time 3x3 PT-symmetric Hamiltonian eigenvalue solver across 3 canvases (0 console errors): Snap to EP3 sets gamma=1.4142, collapses eigenvalues to [0,0,0] with metric 0.000000 and status VERIFIED; gamma=2.0 produces broken-PT conjugate pair +-1.4142i; CSV and R_san JSON exports work cleanly",
+            "nextAction": "Replace generic React Artifact <title> with FRAYNIX // EP3 Visualizer"
+          },
+          {
+            "name": "simplify__Simplify-Cplusplus-Library-Repl.html",
+            "category": "Developer Tools / C++ & x86/WASM Visualizer",
+            "grade": "YELLOW",
+            "reason": "Interactive 6-view UI with working snippet.cpp export and basic x86 mov emission; however arithmetic evaluator sums all integer literals regardless of operator (a*b -> 15 instead of 56, x*y -> 13 instead of 42), WAT stays hardcoded to 5+2, and emitted machine hex repeats [rbp-0x4]",
+            "nextAction": "Wire a real expression AST evaluator + dynamic WAT codegen and fix ModR/M stack frame offsets"
           }
         ]
       }
