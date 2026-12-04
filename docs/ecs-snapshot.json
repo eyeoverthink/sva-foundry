@@ -2,10 +2,10 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 51,
+    "entities": 52,
     "hackathons": 6,
-    "modules": 28,
-    "modulesGreen": 28,
+    "modules": 29,
+    "modulesGreen": 29,
     "pocBatches": 17,
     "openCashUsd": 235000
   },
@@ -524,6 +524,22 @@
           "grade": "GREEN",
           "evidence": "CI green (`47216411430`, Ubuntu + Windows, 9/9 tests + manifest check); Pages live (6/6 QA PASS + SEALED + QUARANTINED `<untrusted>` Sentinel envelope verified, 0 console errors, 0 external calls)",
           "notes": "Includes split-token PII sealing with <untrusted> quarantine, Unicode stego carrier scanner, WebCrypto Ed25519 simulator, SVA-ER/1 + AER-1 verification, SVA-JEV/1 RFC judge"
+        }
+      }
+    },
+    {
+      "id": "mod-sva-fumigate",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "SVA Fumigate (Static Machine/Opcode Gate + Active Canary Tent)",
+          "repoOrPackage": "`eyeoverthink/sva-fumigate` (`@eyeoverthink/sva-fumigate@1.0.0`, tarball-verified) + Live Lab `https://eyeoverthink.github.io/sva-fumigate/`",
+          "layer": "Layer A Static ISA Opcode & WebAssembly 1.0 Section/Memory Gate (Zero Execution) + Layer B 4-Probe Active Canary Tent + WebCrypto Ed25519 SVA-ER/1 Clearance Tag"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (in-repo + unpacked .tgz tarball verified: static 0xCD syscall block, rogue WASM start/unbounded-memory block, 4-probe active canary tent CLEAR vs INFESTED, src/docs parity) + CI (47310488940) + Pages (47310489024) + live 3-tab Pages QA (0 console/external requests, WebCrypto Ed25519 signed)",
+          "notes": "Combines static machine-level ISA/WASM verification with active canary/differential/chaos probing and SVA-ER/1 clearance certificates"
         }
       }
     },
