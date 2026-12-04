@@ -1,0 +1,16 @@
+{
+  "id": "mod-reddit-daily-gate",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Daily Gate: Circuit Defusal (Reddit Devvit Web Daily Game)",
+      "repoOrPackage": "`eyeoverthink/reddit-daily-gate` (`v1.0.0`, Wave 6 Reddit Game of the Day Entry) + Live Game `https://eyeoverthink.github.io/reddit-daily-gate/`",
+      "layer": "UTC-Seeded 5x5 Guaranteed-Par Daily Puzzle + GF(2) Optimal Hint Solver + Devvit Web Interactive Post + SHA-256 Share Grid"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "3/3 Node tests (UTC date determinism & guaranteed par solvability, GF(2) hint solver from off-path states, src/docs/webroot byte parity) + CI (47313359072) + Pages (47313358654) + live gameplay QA (0 console/external requests, 5/5 PAR CLEARED!, SHA-256 cd20c45964ea)",
+      "notes": "Ready for private Devvit upload & playtest (`npx devvit login && npx devvit upload && npx devvit playtest r/<sub_name>`)"
+    }
+  }
+}

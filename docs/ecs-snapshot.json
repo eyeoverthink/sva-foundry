@@ -2,12 +2,12 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 52,
-    "hackathons": 6,
-    "modules": 29,
-    "modulesGreen": 29,
+    "entities": 54,
+    "hackathons": 7,
+    "modules": 30,
+    "modulesGreen": 30,
     "pocBatches": 17,
-    "openCashUsd": 235000
+    "openCashUsd": 270000
   },
   "hackathons": [
     {
@@ -198,6 +198,44 @@
           "status": "built_ci_green_ready_for_devpost",
           "repoUrl": "https://github.com/eyeoverthink/c9-sky-bound-arena",
           "liveDemoUrl": "https://eyeoverthink.github.io/c9-sky-bound-arena/"
+        }
+      }
+    },
+    {
+      "id": "reddit-game-of-day-2026",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 6,
+          "name": "Reddit's Game of the Day Hackathon",
+          "prizeUsd": 35000,
+          "deadline": "2026-12-08",
+          "url": "https://redditgameofday2026.devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (Open to individuals, teams & orgs worldwide, excl. standard prohibited regions)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "Reddit Devvit Web",
+            "Interactive Posts",
+            "Private playtest on test subreddit (do NOT submit for public App Review)"
+          ],
+          "deliverables": [
+            "developers.reddit.com/apps/{app-name} link",
+            "Live Reddit demo post on test subreddit",
+            "Root README.md",
+            "Optional <1m video"
+          ]
+        },
+        "build_plan": {
+          "concept": "Daily Gate: UTC-seeded 5x5 Circuit-Defusal Daily Game with guaranteed par solvability, GF(2) optimal hints, and SHA-256 Reddit share grids",
+          "coreStack": "Zero-dependency ES module daily puzzle engine + Devvit Web (devvit.json + webroot/) + WebCrypto SHA-256 run proof",
+          "disclosedDeps": []
+        },
+        "submission": {
+          "status": "built_ci_green_ready_for_devvit_upload",
+          "repoUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
+          "liveDemoUrl": "https://eyeoverthink.github.io/reddit-daily-gate/"
         }
       }
     },
@@ -460,6 +498,22 @@
           "grade": "GREEN",
           "evidence": "5/5 Node tests (exact EP3 sqrt(2)*g coalescence <1e-12, unbroken/broken/perturbed det residual <1e-11, Puiseux 1/3 slope within 1e-5, CSV & Ed25519 R_san receipt + src/docs parity) + dual-OS CI (47239861444) + Pages (47239861483) + live 3-canvas QA (0 console errors, 0 external calls, Snap to EP3 coalescenceMetric=0)",
           "notes": "Extracted and hardened from quantum__Quantum-Ep3-Visualizer.html with descriptive title, independent 3x3 det(H-lamI) residual oracle, exact IEEE-754 gamma slider step='any', offline CSS/Canvas, and Ed25519 R_san receipts"
+        }
+      }
+    },
+    {
+      "id": "mod-reddit-daily-gate",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Daily Gate: Circuit Defusal (Reddit Devvit Web Daily Game)",
+          "repoOrPackage": "`eyeoverthink/reddit-daily-gate` (`v1.0.0`, Wave 6 Reddit Game of the Day Entry) + Live Game `https://eyeoverthink.github.io/reddit-daily-gate/`",
+          "layer": "UTC-Seeded 5x5 Guaranteed-Par Daily Puzzle + GF(2) Optimal Hint Solver + Devvit Web Interactive Post + SHA-256 Share Grid"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "3/3 Node tests (UTC date determinism & guaranteed par solvability, GF(2) hint solver from off-path states, src/docs/webroot byte parity) + CI (47313359072) + Pages (47313358654) + live gameplay QA (0 console/external requests, 5/5 PAR CLEARED!, SHA-256 cd20c45964ea)",
+          "notes": "Ready for private Devvit upload & playtest (`npx devvit login && npx devvit upload && npx devvit playtest r/<sub_name>`)"
         }
       }
     },

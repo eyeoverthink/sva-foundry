@@ -1,0 +1,29 @@
+{
+  "id": "reddit-game-of-day-2026",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 6,
+      "name": "Reddit's Game of the Day Hackathon",
+      "prizeUsd": 35000,
+      "deadline": "2026-12-08",
+      "url": "https://redditgameofday2026.devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "ELIGIBLE (Open to individuals, teams & orgs worldwide, excl. standard prohibited regions)",
+      "openToIndividuals": true,
+      "requiredTech": ["Reddit Devvit Web", "Interactive Posts", "Private playtest on test subreddit (do NOT submit for public App Review)"],
+      "deliverables": ["developers.reddit.com/apps/{app-name} link", "Live Reddit demo post on test subreddit", "Root README.md", "Optional <1m video"]
+    },
+    "build_plan": {
+      "concept": "Daily Gate: UTC-seeded 5x5 Circuit-Defusal Daily Game with guaranteed par solvability, GF(2) optimal hints, and SHA-256 Reddit share grids",
+      "coreStack": "Zero-dependency ES module daily puzzle engine + Devvit Web (devvit.json + webroot/) + WebCrypto SHA-256 run proof",
+      "disclosedDeps": []
+    },
+    "submission": {
+      "status": "built_ci_green_ready_for_devvit_upload",
+      "repoUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
+      "liveDemoUrl": "https://eyeoverthink.github.io/reddit-daily-gate/"
+    }
+  }
+}
