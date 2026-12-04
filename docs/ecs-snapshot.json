@@ -506,7 +506,7 @@
         },
         "verification": {
           "grade": "GREEN",
-          "evidence": "CI green (`47217024242`, Ubuntu + Windows, 8/8 tests + validate-oaw); Pages live (`47217091995`, .well-known/agent-card.json + MVP Profile 0.3 verified)",
+          "evidence": "CI green (`47217024242`, Ubuntu + Windows, 8/8 tests + validate-oaw); Pages live (`47217091995`, .well-known/agent-card.json + MVP Profile 0.3 verified); Upstream PR #146 MERGED into cognizant-ai-labs/agentic-web main (`c670081`)",
           "notes": "Hosted HTTPS agentic web node with SVA-ER/1 + IETF AER-1 interop, origin-only BYOK, sly_data deny-by-default isolation, and human-owned irreversible write confirmation"
         }
       }
