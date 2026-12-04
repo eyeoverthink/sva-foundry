@@ -1,0 +1,56 @@
+{
+  "id": "vps-html-library-batch-11",
+  "kind": "poc_batch",
+  "components": {
+    "source": {
+      "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+      "totalFiles": 1130,
+      "uniqueApps": 424,
+      "prefixes": 150
+    },
+    "items": [
+      {
+        "name": "anti__Anti_Tamper_Fraymus_V1.html",
+        "category": "Security / Anti-Tamper, Dual-Carrier Watermark & Chat Guard",
+        "grade": "GREEN",
+        "reason": "0 console/page errors; Web Crypto canary secret generation, dual-carrier (ZW + Emoji+VS) embed/extract, WASM custom section fraymus.canary + HMAC-SHA256 verification, live Chat Guard risk scoring (100/100 RISKY -> 0/100 SAFE), and Dead Man's Switch all compute client-side",
+        "nextAction": "Clarify in UI that the 8 monitored file hashes represent in-browser demo baselines"
+      },
+      {
+        "name": "live__live_x5f_cve_x5f_feed_x5f_wired.html",
+        "category": "Security / CVE Feed, Collision & Copy-Try Sandbox",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with working 5-stage collision kinematics and 5-track majority vote (70.0% SUCCESS), but cycles 5 hardcoded CVEs with 0 API calls and RUN COPY-TRY FILTER emits no L0 safety receipts (hardened in @eyeoverthink/l0-cve-sandbox)",
+        "nextAction": "Wire real CVE API or label as offline demo, and fix RUN COPY-TRY FILTER receipt emission"
+      },
+      {
+        "name": "vpc__vpc_x5f_block_x5f_driver_x5f_live.html",
+        "category": "Storage / VHD Block Driver Simulation",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with working in-memory sector write/read/clear (11->12->0->12 SECTORS) and daemon toggle, but WASM links are dead href=\"#\" anchors and header '17616 BYTES WASM' stays hardcoded when cleared",
+        "nextAction": "Compute WASM byte count dynamically from active sectors and serve real Blob downloads"
+      },
+      {
+        "name": "x86__x86_x5f_64_x5f_binary_x5f_map.html",
+        "category": "Compiler / x86_64 Register Map & POW_GATE",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with real client-side POW_GATE math (2^10=1024, (-2,0.5)->NaN) and interactive register/opcode views, but the Java compiler, OllamaBridge, and WASM execution panels are mocked UI animations",
+        "nextAction": "Label simulated compiler/LLM panels clearly or wire real sandboxed execution"
+      },
+      {
+        "name": "nvd__nvd_x5f_nist_x5f_live_x5f_api.html",
+        "category": "Security / NVD 2.0 CVE Feed Simulation",
+        "grade": "YELLOW",
+        "reason": "0 console/page errors with working block selection and local collision math, but AUTO-FETCH 3s prints fabricated '200 OK' NVD NIST API fetch logs while making 0 requests to services.nvd.nist.gov and uses a dead #fragment WASM link",
+        "nextAction": "Connect real fetch() calls to services.nvd.nist.gov or remove fabricated 200 OK logs, and serve a real WASM Blob"
+      },
+      {
+        "name": "periodic__periodic_x5f_table_x5f_v2_x5f_l0.html",
+        "category": "Security / Periodic Table V2 & L0 Safety",
+        "grade": "RED",
+        "reason": "Clicking RUN COPY-TRY FILTER throws an uncaught TypeError ('Cannot read properties of undefined (reading includes)' at line 19) crashing the React UI to a blank white screen, and all download links are dead #fragment anchors",
+        "nextAction": "Guard undefined string before .includes() at line 19, add a React ErrorBoundary, and wire real Blob downloads"
+      }
+    ]
+  }
+}
