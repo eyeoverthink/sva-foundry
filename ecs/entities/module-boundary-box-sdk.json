@@ -1,0 +1,16 @@
+{
+  "id": "mod-boundary-box-sdk",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Boundary Box SDK (Theory, WASM Verifier, Intervals, CSS, PNG bbOx)",
+      "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
+      "layer": "Multi-Layer Intrinsic Containment B = (D, M, C, E, H) + THEORY.md (H1-H5)"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "6/6 Node tests (H1-H5 + src/docs parity) + CI + live 6-tab Pages QA (0 console errors, 0 external calls, native WebAssembly.instantiate eval(3,4)=5, PNG bbOx Ed25519 mint/child/tamper reject)",
+      "notes": "Formalizes containment as intrinsic geometry across 256-bit ByteMaskBox/UnicodeRangeBox, static ASM verifier, LEB128 WASM compiler + pre-instantiation verifier, IntervalBox + FBOX struct, CSS exfil auditor, and immutable PNG bbOx+Ed25519 media boxes"
+    }
+  }
+}

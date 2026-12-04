@@ -2,10 +2,10 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 23,
+    "entities": 24,
     "hackathons": 5,
-    "modules": 14,
-    "modulesGreen": 14,
+    "modules": 15,
+    "modulesGreen": 15,
     "pocBatches": 4,
     "openCashUsd": 210000
   },
@@ -229,6 +229,22 @@
           "grade": "GREEN",
           "evidence": "CI green (`47219317932`, Ubuntu + Windows, 6/6 Java regression suites + Java->Node SVA-ER/1 verification via `@eyeoverthink/sva-gate`)",
           "notes": "Upgraded SentientCore prototype: fixed float32 131s timestamp quantization, Welford variance, monotonic Beta variance oracle, atomic immutable records, and removed echo double-counting"
+        }
+      }
+    },
+    {
+      "id": "mod-boundary-box-sdk",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Boundary Box SDK (Theory, WASM Verifier, Intervals, CSS, PNG bbOx)",
+          "repoOrPackage": "`eyeoverthink/boundary-box-sdk` (`v1.0.0`) + Live Lab `https://eyeoverthink.github.io/boundary-box-sdk/`",
+          "layer": "Multi-Layer Intrinsic Containment B = (D, M, C, E, H) + THEORY.md (H1-H5)"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "6/6 Node tests (H1-H5 + src/docs parity) + CI + live 6-tab Pages QA (0 console errors, 0 external calls, native WebAssembly.instantiate eval(3,4)=5, PNG bbOx Ed25519 mint/child/tamper reject)",
+          "notes": "Formalizes containment as intrinsic geometry across 256-bit ByteMaskBox/UnicodeRangeBox, static ASM verifier, LEB128 WASM compiler + pre-instantiation verifier, IntervalBox + FBOX struct, CSS exfil auditor, and immutable PNG bbOx+Ed25519 media boxes"
         }
       }
     },
