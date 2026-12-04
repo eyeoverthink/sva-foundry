@@ -2,11 +2,11 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 31,
+    "entities": 33,
     "hackathons": 5,
-    "modules": 19,
-    "modulesGreen": 19,
-    "pocBatches": 7,
+    "modules": 20,
+    "modulesGreen": 20,
+    "pocBatches": 8,
     "openCashUsd": 210000
   },
   "hackathons": [
@@ -277,6 +277,22 @@
           "grade": "GREEN",
           "evidence": "5/5 Node tests + dual-OS CI (47235664390) + Pages (47235754096) + live browser QA (0 console errors, 0 external calls, CHARS/DWORDS outOfBounds=0, DNA H=1.9548 <= 2.0, Tamper DNA -> brokenLayer1=[4] brokenLayer2=[2] brokenLayer2Upper=[1] rootBroken=true, Re-Seal VALID, AES-256-GCM gzipped capsule 4596B->1960B roundtrip + wrong passphrase AES_GCM_AUTH_FAILED)",
           "notes": "Zero-dependency, 100% offline studio faithfully translating the hand-drawn ECS-DATA Security System diagram into live interactive WebCrypto, SVG Merkle tree, Canvas rigidbody & webcam/synthetic pipeline"
+        }
+      }
+    },
+    {
+      "id": "mod-emoji-wasm-coder",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "Emoji WASM Coder (Safe Emoji-HTML, LEB128 .wasm Compiler & Stego Codec)",
+          "repoOrPackage": "`eyeoverthink/emoji-wasm-coder` (`v1.0.0`) + Live Studio `https://eyeoverthink.github.io/emoji-wasm-coder/`",
+          "layer": "Safe Emoji DSL Compiler + Stack-Checked LEB128 WASM Emitter + Variation-Selector & 2-Bit TGCA Codecs"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (modifier-text preservation + XSS escape, native WebAssembly.instantiate 6*7+10=52 & (-5+12)*3=21, static stack checks, lossless UTF-8 variation-selector & TGCA roundtrip + Ed25519 receipt + src/docs parity) + dual-OS CI (47241673710) + Pages (47241669471) + live 3-tab browser QA (0 console errors, 0 external calls)",
+          "notes": "Extracts & hardens emoji__Emoji-Coder-Final.html + dolphin__Dolphin-Plasmid-5-Nodes-Real.html with modifier-before-{text} fix, real WebAssembly.instantiate execution, and offline UI"
         }
       }
     },
@@ -810,6 +826,76 @@
             "grade": "RED",
             "reason": "Fails completely on load: GET /engine/warfare-engine.js returns 404 causing Uncaught ReferenceError: FraymusWarfare is not defined, rendering 0 interactive controls and an empty 13-column telemetry table",
             "nextAction": "Deploy or inline /engine/warfare-engine.js so the simulation engine initializes cleanly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vps-html-library-batch-08",
+      "kind": "poc_batch",
+      "components": {
+        "source": {
+          "url": "https://fraymus-html-library.srv1944678.hstgr.cloud/",
+          "totalFiles": 1130,
+          "uniqueApps": 424,
+          "prefixes": 150
+        },
+        "items": [
+          {
+            "name": "ai__ai-paper-puzzle.html",
+            "category": "AI / Local Ollama MLA Builder",
+            "grade": "GREEN",
+            "reason": "Clean HTTP 200 load with proper <title>AI Paper Puzzle</title>, 0 console errors, live GET http://localhost:11434/api/tags discovering 43 local Ollama models + POST /api/generate, working MLA paper assembly log, and real .doc export; minor UX gap lacking cancel/timeout button during long generation",
+            "nextAction": "Add a cancel/timeout button for slow local Ollama generations and verify print/copy flows"
+          },
+          {
+            "name": "cyclic__Cyclic-Compressor-Pages-Compile-On-Turn.html",
+            "category": "Compiler / C++ WASM Book Viewer",
+            "grade": "YELLOW",
+            "reason": "0 console errors with working chapter navigation, TGCA DNA conversion, and REPL help/dna commands; however every chapter compiles an identical 36B i32.const WASM stub paired with pre-baked output strings, Free Memory frees 0B, and Export Bundle (.zip) emits .json instead of .zip",
+            "nextAction": "Make Export Bundle emit a real ZIP archive, set a descriptive <title>, and clearly label or expand chapter WASM logic"
+          },
+          {
+            "name": "evolution__Evolution-Under-Observation-Observer.html",
+            "category": "Physics / Population & Statistical Divergence",
+            "grade": "GREEN",
+            "reason": "0 console errors (Google Fonts only): live 20-vs-20 rigidbody collision/crossover physics advancing across ticks, real browser fingerprinting + HMAC-SHA256 counters, live 2x4 Chi-Square test (chi2=24, df=3, p<0.01), working pause/reset, and real JSON & 5,584B FASTA exports; minor generic title",
+            "nextAction": "Replace React Artifact <title> with Evolution Under Observation and audit chain exports"
+          },
+          {
+            "name": "java__java-rosetta-stone-perfect-v2.html",
+            "category": "Java / Deflate-in-WASM Container Lab",
+            "grade": "GREEN",
+            "reason": "0 console errors (Google Fonts only): real 1,293B zlib deflate stream (78 9c) packed inside a 1,533B WebAssembly.instantiate-verified WASM module (SHA-256 ffc4be11...), live unit/cube/jshell switching, real 322B ZIP (0x04034b50) & WASM container exports; minor quiz footer bug (shows Mastery +1 on wrong answer) and bottom design-spec text",
+            "nextAction": "Fix quiz Mastery +1 guard on wrong answers, remove bottom spec text, and set a specific <title>"
+          },
+          {
+            "name": "micro__micro-llama-agent-kit-full-working.html",
+            "category": "VM / Agent Tool Sandbox",
+            "grade": "GREEN",
+            "reason": "100% offline on load (0 console errors, 0 external calls): working REPL help, live 8-bit CPU emulator executing ADD 10+20 in 5 steps (A:30, PC:7, halted:true) updating a 16x16 RAM hex dump, 19-byte text-to-emoji encoding, and active session timer; Tools->FETCH defaults to CORS-blocked example.com",
+            "nextAction": "Set a same-origin or CORS-friendly default URL for Tools->FETCH and replace React Artifact <title>"
+          },
+          {
+            "name": "omega__Omega-Bot-Base44.html",
+            "category": "Agent Comms (Broken)",
+            "grade": "RED",
+            "reason": "Fatal Uncaught SyntaxError (line 433), missing /omega_bot.js (404), raw JavaScript + hardcoded logOmega simulation source leaked visibly in DOM body, and zero functional buttons (throw ReferenceError on click)",
+            "nextAction": "Fix unclosed script block, restore or inline omega_bot.js, and replace hardcoded simulation strings"
+          },
+          {
+            "name": "source__Source-Tracker-Full-Implementation-Working.html",
+            "category": "Provenance / Reference Viewer",
+            "grade": "YELLOW",
+            "reason": "Clean UI with 0 console errors (Google Fonts only) and working code-viewer tabs + Copy toggle, but 0 inputs/canvases/computations—PASS/RECORDED verification badges and pytest metrics are static HTML text",
+            "nextAction": "Add live SHA-256/Merkle verification or relabel as static documentation, and set a specific <title>"
+          },
+          {
+            "name": "transmutation__Transmutation-Bridge-Key-Encoded.html",
+            "category": "Cryptography / Ed25519 + 7-Leaf Merkle Bridge",
+            "grade": "GREEN",
+            "reason": "0 console errors (Google Fonts only): live 64-hex Ed25519 key derivation (fx-bd4e-02f4-3853-c45c), signing & verification, 7-leaf Merkle sibling proof verification, 4,760-char emoji carrier encoding, bridge simulation validation, and fail-closed reject on 1-emoji tamper",
+            "nextAction": "Clean up raw data:text/plain base64 dump in Section 7 and replace React Artifact <title>"
           }
         ]
       }

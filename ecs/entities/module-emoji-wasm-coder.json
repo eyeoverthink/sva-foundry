@@ -1,0 +1,16 @@
+{
+  "id": "mod-emoji-wasm-coder",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "Emoji WASM Coder (Safe Emoji-HTML, LEB128 .wasm Compiler & Stego Codec)",
+      "repoOrPackage": "`eyeoverthink/emoji-wasm-coder` (`v1.0.0`) + Live Studio `https://eyeoverthink.github.io/emoji-wasm-coder/`",
+      "layer": "Safe Emoji DSL Compiler + Stack-Checked LEB128 WASM Emitter + Variation-Selector & 2-Bit TGCA Codecs"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "4/4 Node tests (modifier-text preservation + XSS escape, native WebAssembly.instantiate 6*7+10=52 & (-5+12)*3=21, static stack checks, lossless UTF-8 variation-selector & TGCA roundtrip + Ed25519 receipt + src/docs parity) + dual-OS CI (47241673710) + Pages (47241669471) + live 3-tab browser QA (0 console errors, 0 external calls)",
+      "notes": "Extracts & hardens emoji__Emoji-Coder-Final.html + dolphin__Dolphin-Plasmid-5-Nodes-Real.html with modifier-before-{text} fix, real WebAssembly.instantiate execution, and offline UI"
+    }
+  }
+}
