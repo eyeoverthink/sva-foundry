@@ -2,6 +2,8 @@
 
 - **Target Pool:** **\$35,000** (`\$15,000` Best Daily Game + `\$6,000` Best Ported Daily Game + `10 × \$1,000` Honorable Mentions)
 - **Hackathon URL:** https://redditgameofday2026.devpost.com/
+- **Devvit App Listing (`v0.0.2`):** https://developers.reddit.com/apps/ioverthk-daily-gate
+- **Live Test Subreddit:** https://www.reddit.com/r/ioverthk_daily_ga_dev
 - **Repository:** https://github.com/eyeoverthink/reddit-daily-gate (`v1.0.0`, Apache-2.0)
 - **Live Playable Mirror:** https://eyeoverthink.github.io/reddit-daily-gate/
 
