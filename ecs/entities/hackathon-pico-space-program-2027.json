@@ -1,0 +1,29 @@
+{
+  "id": "pico-space-program-2027",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 7,
+      "name": "Build with AI - PICO Space Program",
+      "prizeUsd": 51000,
+      "deadline": "2027-02-01",
+      "url": "https://pico-space-program.devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "ELIGIBLE (18+ in US, Canada excl. Quebec, EU/EEA, UK, Switzerland, etc.; PICO dev account + Discord required)",
+      "openToIndividuals": true,
+      "requiredTech": ["Android/Kotlin PICO Spatial Emulator APK", "GitHub repo with license in About section", "<3m YouTube video on PICO emulator", "PICO Space Program Discord membership"],
+      "deliverables": ["Android Track ($10k/$5k/8x$1k)", "Best Use of Agentic Workflow ($1.5k/$1k)", "Best Use of Frontier Models ($1.5k/$1k)", "Installable APK + GitHub repo + <3m YouTube video"]
+    },
+    "build_plan": {
+      "concept": "PICO Spatial Gate: 3D XR safety-geofence & OPEG/1 gaze-action verifier in Kotlin/Android + WebView 3D HUD with WebCrypto Ed25519 SVA-ER/1 receipts",
+      "coreStack": "Kotlin SpatialSafetyGate + Android WebView JavascriptInterface + zero-dependency 3D spatial canvas + WebCrypto Ed25519",
+      "disclosedDeps": []
+    },
+    "submission": {
+      "status": "built_ci_green_ready_for_apk_and_video",
+      "repoUrl": "https://github.com/eyeoverthink/pico-spatial-gate",
+      "liveDemoUrl": "https://eyeoverthink.github.io/pico-spatial-gate/"
+    }
+  }
+}

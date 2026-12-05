@@ -1,0 +1,16 @@
+{
+  "id": "mod-pico-spatial-gate",
+  "kind": "module",
+  "components": {
+    "identity": {
+      "name": "PICO Spatial Gate (Android/Kotlin XR Geofence & OPEG/1 Verifier)",
+      "repoOrPackage": "`eyeoverthink/pico-spatial-gate` (`v1.0.0`, Wave 7 PICO Space Program Entry) + Live 3D Lab `https://eyeoverthink.github.io/pico-spatial-gate/`",
+      "layer": "Kotlin SpatialSafetyGate + Android WebView Bridge + 3D Canvas XR Geofence + WebCrypto Ed25519 SVA-ER/1"
+    },
+    "verification": {
+      "grade": "GREEN",
+      "evidence": "5/5 Node tests (safe geofence PASS, out-of-bounds & NaN fail-closed BLOCKED, privileged override two-hand + 64-hex pinned key enforcement, 3D projection, src/docs/android-assets byte parity) + CI (47570155100) + Pages (47570155002) + live QA (0 console/external requests, WebCrypto Ed25519 signed)",
+      "notes": "Includes AGENTIC_WORKFLOW.md for Best Use of Agentic Workflow & Frontier Models awards; ready for Android Studio APK build + PICO emulator recording"
+    }
+  }
+}

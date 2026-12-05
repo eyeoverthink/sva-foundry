@@ -1,6 +1,6 @@
-# Devpost Master Submission Checklist (`$270,000` Open Cash Pools)
+# Devpost Master Submission Checklist (`$321,000` Open Cash Pools)
 
-All 6 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
+All 7 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
 
 ## Submission Queue & Deadlines
 
@@ -12,6 +12,7 @@ All 6 eligible hackathon codebases, tests, CI workflows, and live interactive Gi
 | **3** | **Open Agentic Web Challenge** | **Jan 11, 2027** | **\$10,000** (+ Mozilla Otari) | [eyeoverthink/sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-agentic-web/](https://eyeoverthink.github.io/sva-agentic-web/) | [`wave-3-sva-agentic-web.png`](./screenshots/wave-3-sva-agentic-web.png) | Code + CI + Live Node + PR #146 MERGED |
 | **4** | **Twilio Voice AI Hackathon** | **Jan 25, 2027** | **\$30,000** | [eyeoverthink/sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) (`v1.0.0`) | [https://eyeoverthink.github.io/sva-voice-shield/](https://eyeoverthink.github.io/sva-voice-shield/) | [`wave-4-sva-voice-shield.png`](./screenshots/wave-4-sva-voice-shield.png) | Code + CI + Pages Ready (Host + Twilio Number next) |
 | **5** | **Cloud9 × JetBrains "Sky's The Limit"** | **Jan 12, 2027** | **\$25,000** (+ GDC Trip) | [eyeoverthink/c9-sky-bound-arena](https://github.com/eyeoverthink/c9-sky-bound-arena) (`v1.0.0`) | [https://eyeoverthink.github.io/c9-sky-bound-arena/](https://eyeoverthink.github.io/c9-sky-bound-arena/) | Built & Offline Playable | Code + CI + Pages + `JETBRAINS_WORKFLOW.md` Ready |
+| **7** | **Build with AI - PICO Space Program** | **Feb 1, 2027** | **\$51,000** | [eyeoverthink/pico-spatial-gate](https://github.com/eyeoverthink/pico-spatial-gate) (`v1.0.0`) | [https://eyeoverthink.github.io/pico-spatial-gate/](https://eyeoverthink.github.io/pico-spatial-gate/) | Built & Live 3D QA Verified | Code + Kotlin Android + CI + Pages + `AGENTIC_WORKFLOW.md` Ready (APK + Emulator video next) |
 
 ## Open-Source Dependency Disclosure
 

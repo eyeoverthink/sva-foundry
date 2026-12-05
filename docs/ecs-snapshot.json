@@ -2,12 +2,12 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 54,
-    "hackathons": 7,
-    "modules": 30,
-    "modulesGreen": 30,
+    "entities": 56,
+    "hackathons": 8,
+    "modules": 31,
+    "modulesGreen": 31,
     "pocBatches": 17,
-    "openCashUsd": 270000
+    "openCashUsd": 321000
   },
   "hackathons": [
     {
@@ -237,6 +237,45 @@
           "devpostUrl": "https://devpost.com/software/daily-gate-5x5-circuit-defusal",
           "repoUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
           "liveDemoUrl": "https://eyeoverthink.github.io/reddit-daily-gate/"
+        }
+      }
+    },
+    {
+      "id": "pico-space-program-2027",
+      "kind": "hackathon",
+      "components": {
+        "meta": {
+          "wave": 7,
+          "name": "Build with AI - PICO Space Program",
+          "prizeUsd": 51000,
+          "deadline": "2027-02-01",
+          "url": "https://pico-space-program.devpost.com/"
+        },
+        "rules": {
+          "eligibilityStatus": "ELIGIBLE (18+ in US, Canada excl. Quebec, EU/EEA, UK, Switzerland, etc.; PICO dev account + Discord required)",
+          "openToIndividuals": true,
+          "requiredTech": [
+            "Android/Kotlin PICO Spatial Emulator APK",
+            "GitHub repo with license in About section",
+            "<3m YouTube video on PICO emulator",
+            "PICO Space Program Discord membership"
+          ],
+          "deliverables": [
+            "Android Track ($10k/$5k/8x$1k)",
+            "Best Use of Agentic Workflow ($1.5k/$1k)",
+            "Best Use of Frontier Models ($1.5k/$1k)",
+            "Installable APK + GitHub repo + <3m YouTube video"
+          ]
+        },
+        "build_plan": {
+          "concept": "PICO Spatial Gate: 3D XR safety-geofence & OPEG/1 gaze-action verifier in Kotlin/Android + WebView 3D HUD with WebCrypto Ed25519 SVA-ER/1 receipts",
+          "coreStack": "Kotlin SpatialSafetyGate + Android WebView JavascriptInterface + zero-dependency 3D spatial canvas + WebCrypto Ed25519",
+          "disclosedDeps": []
+        },
+        "submission": {
+          "status": "built_ci_green_ready_for_apk_and_video",
+          "repoUrl": "https://github.com/eyeoverthink/pico-spatial-gate",
+          "liveDemoUrl": "https://eyeoverthink.github.io/pico-spatial-gate/"
         }
       }
     },
@@ -483,6 +522,22 @@
           "grade": "GREEN",
           "evidence": "3/3 tests + <1e-6 central finite-diff gradient checks + CI + live Pages trainer (500 steps -> 100.0% accuracy, expert weights + AuxLoss updated)",
           "notes": "Cleanly extracted from real__Real-Moe-Router-Trained.html: unfreezes experts, wires Switch-style AuxLoss gradients, uses He/Xavier init, fixes 499/500 UI counter"
+        }
+      }
+    },
+    {
+      "id": "mod-pico-spatial-gate",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "PICO Spatial Gate (Android/Kotlin XR Geofence & OPEG/1 Verifier)",
+          "repoOrPackage": "`eyeoverthink/pico-spatial-gate` (`v1.0.0`, Wave 7 PICO Space Program Entry) + Live 3D Lab `https://eyeoverthink.github.io/pico-spatial-gate/`",
+          "layer": "Kotlin SpatialSafetyGate + Android WebView Bridge + 3D Canvas XR Geofence + WebCrypto Ed25519 SVA-ER/1"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "5/5 Node tests (safe geofence PASS, out-of-bounds & NaN fail-closed BLOCKED, privileged override two-hand + 64-hex pinned key enforcement, 3D projection, src/docs/android-assets byte parity) + CI (47570155100) + Pages (47570155002) + live QA (0 console/external requests, WebCrypto Ed25519 signed)",
+          "notes": "Includes AGENTIC_WORKFLOW.md for Best Use of Agentic Workflow & Frontier Models awards; ready for Android Studio APK build + PICO emulator recording"
         }
       }
     },
