@@ -21,7 +21,8 @@
       "disclosedDeps": []
     },
     "submission": {
-      "status": "built_ci_green_ready_for_devvit_upload",
+      "status": "submitted_on_devpost",
+      "devpostUrl": "https://devpost.com/software/daily-gate-5x5-circuit-defusal",
       "repoUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
       "liveDemoUrl": "https://eyeoverthink.github.io/reddit-daily-gate/"
     }
