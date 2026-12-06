@@ -4,12 +4,12 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-06T20:46:37Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 2 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-06T20:44:57Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 3 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-06T20:42:28Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
-| 4 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-06T20:31:04Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 5 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-06T20:08:31Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 6 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-06T19:09:22Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 1 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-06T22:04:55Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 2 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-06T21:54:22Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 3 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-06T21:53:42Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 4 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-06T21:45:15Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 5 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-06T21:08:01Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 6 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-06T20:31:04Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
 | 7 | [Fraymus-Workspaces](https://github.com/eyeoverthink/Fraymus-Workspaces) | HTML | 1 | — | `2026-12-06T18:36:54Z` | Fraymus Agent and Workspaces |
 | 8 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-06T18:36:15Z` | Fly io Github repository |
 | 9 | [bell-game-kmp](https://github.com/eyeoverthink/bell-game-kmp) | Kotlin | 1 | — | `2026-12-06T18:35:04Z` | Bell Game: Kotlin Multiplatform CHSH game (contest entry, private until Vaughn publishes) |
