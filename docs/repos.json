@@ -3,50 +3,6 @@
   "totalPublicRepos": 172,
   "repos": [
     {
-      "name": "edge-tls-mcp",
-      "htmlUrl": "https://github.com/eyeoverthink/edge-tls-mcp",
-      "description": "Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and Ed25519-signed incident receipt MCP server.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T10:01:07Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-rsi-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
-      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T09:39:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T09:38:14Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
-      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T09:37:39Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-logic-agent",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
       "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
@@ -54,7 +10,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T09:11:54Z",
+      "pushedAt": "2026-12-06T11:04:01Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T11:03:00Z",
       "defaultBranch": "main"
     },
     {
@@ -65,18 +32,51 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T08:42:13Z",
+      "pushedAt": "2026-12-06T10:55:09Z",
       "defaultBranch": "master"
     },
     {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
+      "name": "fraymus-sovereign-rsi-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
+      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
+      "language": "Python",
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T08:17:48Z",
+      "pushedAt": "2026-12-06T10:43:07Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
+      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T10:42:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T10:08:19Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "edge-tls-mcp",
+      "htmlUrl": "https://github.com/eyeoverthink/edge-tls-mcp",
+      "description": "Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and Ed25519-signed incident receipt MCP server.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T10:01:07Z",
       "defaultBranch": "main"
     },
     {
