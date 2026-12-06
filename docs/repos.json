@@ -10,7 +10,62 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T06:12:31Z",
+      "pushedAt": "2026-12-06T07:03:16Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-rsi-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
+      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T07:01:08Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
+      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T07:00:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T06:50:37Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "eyeoverthink",
+      "htmlUrl": "https://github.com/eyeoverthink/eyeoverthink",
+      "description": "Config files for my GitHub profile.",
+      "language": "-",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T06:20:01Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T06:14:08Z",
       "defaultBranch": "main"
     },
     {
@@ -22,28 +77,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-06T06:09:35Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-rsi-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
-      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T05:59:29Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
-      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T05:57:39Z",
       "defaultBranch": "main"
     },
     {
@@ -80,17 +113,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T05:09:00Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "chandra-fraymus",
       "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
       "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
@@ -100,28 +122,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-06T03:40:03Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T03:35:40Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "eyeoverthink",
-      "htmlUrl": "https://github.com/eyeoverthink/eyeoverthink",
-      "description": "Config files for my GitHub profile.",
-      "language": "-",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-05T21:51:19Z",
-      "defaultBranch": "main"
     },
     {
       "name": "pico-spatial-gate",
