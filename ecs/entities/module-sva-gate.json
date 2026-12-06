@@ -4,7 +4,7 @@
   "components": {
     "identity": {
       "name": "@eyeoverthink/sva-gate",
-      "repoOrPackage": "https://www.npmjs.com/package/@eyeoverthink/sva-gate (`2.1.0` LIVE on npm) + `eyeoverthink/sva-gate`",
+      "repoOrPackage": "https://www.npmjs.com/package/@eyeoverthink/sva-gate (`2.1.1` LIVE on npm with SLSA v1 GitHub Actions provenance) + `eyeoverthink/sva-gate`",
       "layer": "All 3 Layers (SDK + CLI + 6-tool stdio MCP + Python)"
     },
     "verification": {
