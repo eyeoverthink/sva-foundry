@@ -1,6 +1,6 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 170,
+  "totalPublicRepos": 171,
   "repos": [
     {
       "name": "sva-gate",
@@ -10,7 +10,7 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T07:03:16Z",
+      "pushedAt": "2026-12-06T08:07:38Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T07:01:08Z",
+      "pushedAt": "2026-12-06T08:05:19Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +32,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T07:00:39Z",
+      "pushedAt": "2026-12-06T08:03:39Z",
       "defaultBranch": "main"
     },
     {
@@ -43,7 +43,51 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T06:50:37Z",
+      "pushedAt": "2026-12-06T08:02:57Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T07:47:09Z",
+      "defaultBranch": "master"
+    },
+    {
+      "name": "fraymus-ai-challenge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ai-challenge",
+      "description": "A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath model.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T07:35:15Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T07:14:02Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T07:09:14Z",
       "defaultBranch": "main"
     },
     {
@@ -55,28 +99,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-06T06:20:01Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T06:14:08Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T06:09:35Z",
       "defaultBranch": "main"
     },
     {
@@ -111,17 +133,6 @@
       "pagesUrl": "https://eyeoverthink.github.io/ecs-app/",
       "pushedAt": "2026-12-06T05:47:13Z",
       "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T03:40:03Z",
-      "defaultBranch": "master"
     },
     {
       "name": "pico-spatial-gate",
