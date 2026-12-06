@@ -1,0 +1,29 @@
+{
+  "id": "zyrelyx-global-ai-2026",
+  "kind": "hackathon",
+  "components": {
+    "meta": {
+      "wave": 8,
+      "name": "Zyrelyx Global AI Hackathon",
+      "prizeUsd": 15000,
+      "deadline": "2026-12-06",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/"
+    },
+    "rules": {
+      "eligibilityStatus": "ELIGIBLE (Full-time university student at San Francisco State University; individual entry)",
+      "openToIndividuals": true,
+      "requiredTech": ["Working live deployment", "Inspectable source code repo", "Technical walkthrough video", "Built Dec 1-7, 2026"],
+      "deliverables": ["GitHub repo (eyeoverthink/ecs-app)", "Live deployment (https://eyeoverthink.github.io/ecs-app/)", "Published npm package with SLSA v1 provenance", "Walkthrough demo video"]
+    },
+    "build_plan": {
+      "concept": "ECS App Studio (@eyeoverthink/ecs-app): Local-first Entity-Component-System full-stack runtime for designers & AI agents with persistent storage, scrypt auth, @eyeoverthink/sva-gate security & Ed25519 receipts, sandboxed workspace, 5-tool MCP server, and in-app help agent",
+      "coreStack": "Node 22+ ESM + TypeScript + @eyeoverthink/sva-gate@^2.1.1 + stdio JSON-RPC 2.0 MCP + GitHub Actions SLSA v1 provenance",
+      "disclosedDeps": ["@eyeoverthink/sva-gate@2.1.1"]
+    },
+    "submission": {
+      "status": "built_ci_green_ready_for_video_and_devpost",
+      "repoUrl": "https://github.com/eyeoverthink/ecs-app",
+      "liveDemoUrl": "https://eyeoverthink.github.io/ecs-app/"
+    }
+  }
+}

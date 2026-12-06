@@ -1,11 +1,12 @@
-# Devpost Master Submission Checklist (`$321,000` Open Cash Pools)
+# Devpost Master Submission Checklist (`$336,000` Open Cash Pools)
 
-All 7 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
+All 8 eligible hackathon codebases, tests, CI workflows, and live interactive GitHub Pages simulators are built, verified, and green.
 
 ## Submission Queue & Deadlines
 
 | Wave | Hackathon | Deadline | Eligible Cash Pool | Repository | Live Interactive URL | Screenshot Ready | Status |
 | :---: | --- | --- | ---: | --- | --- | --- | --- |
+| **8** | **Zyrelyx Global AI Hackathon** | **Dec 6, 2026** | **\$15,000** | [eyeoverthink/ecs-app](https://github.com/eyeoverthink/ecs-app) (`v1.0.1`) | [https://eyeoverthink.github.io/ecs-app/](https://eyeoverthink.github.io/ecs-app/) | Built & Live 4-Tab QA Verified | Code + CI + Pages + SLSA npm Ready (Video + Submit tomorrow) |
 | **6** | **Reddit’s Game of the Day** | **Dec 8, 2026** | **\$35,000** | [eyeoverthink/reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) (`v1.0.0`) | [https://eyeoverthink.github.io/reddit-daily-gate/](https://eyeoverthink.github.io/reddit-daily-gate/) | Built & Live QA Verified | **SUBMITTED** ([Devpost](https://devpost.com/software/daily-gate-5x5-circuit-defusal)) |
 | **1** | **QNX Global Hackathon** | **Dec 15, 2026** | **\$50,000** (+ \$3.5k Codelab) | [eyeoverthink/qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) (`v1.0.0`) | [https://eyeoverthink.github.io/qnx-sva-gate/](https://eyeoverthink.github.io/qnx-sva-gate/) | [`wave-1-qnx-sva-gate.png`](./screenshots/wave-1-qnx-sva-gate.png) | Code + CI + Pages + Codelab Ready |
 | **2** | **Codegeist 2026 (Atlassian)** | **Dec 22, 2026** | **\$120,000** | [eyeoverthink/sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) (`v1.0.1`) | [https://eyeoverthink.github.io/sva-forge-guard/](https://eyeoverthink.github.io/sva-forge-guard/) | [`wave-2-sva-forge-guard.png`](./screenshots/wave-2-sva-forge-guard.png) | Code + CI + Pages Ready (`forge deploy` next) |
