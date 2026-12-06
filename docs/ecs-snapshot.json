@@ -2,10 +2,10 @@
   "generatedBy": "validate-ecs.mjs",
   "frozenIsolation": "eyeoverthink/eyeoverthink-agency@7a07474",
   "totals": {
-    "entities": 56,
+    "entities": 57,
     "hackathons": 8,
-    "modules": 31,
-    "modulesGreen": 31,
+    "modules": 32,
+    "modulesGreen": 32,
     "pocBatches": 17,
     "openCashUsd": 321000
   },
@@ -394,6 +394,22 @@
           "grade": "GREEN",
           "evidence": "CI green (`47223743533`, Ubuntu + Windows); fixed -2^2=-4 precedence, IEEE-754 double AST==StackVM parity, length-prefixed binary IR framing, and differential oracle repair loop",
           "notes": "Zero dependencies; fixes Babel-Transmuter precedence/type bugs, replaces unframed 0x20 delimiters and Weyl PhiResonance guard"
+        }
+      }
+    },
+    {
+      "id": "mod-ecs-app",
+      "kind": "module",
+      "components": {
+        "identity": {
+          "name": "ECS App Studio (Local-First Full-Stack Runtime for Designers & AI Agents)",
+          "repoOrPackage": "`eyeoverthink/ecs-app` (`@eyeoverthink/ecs-app@1.0.0`, 16.0 kB / 12-file npm pack ready, depends on `@eyeoverthink/sva-gate@^2.1.1`) + Live Studio `https://eyeoverthink.github.io/ecs-app/`",
+          "layer": "Persistent Local ECS Storage + Salted Scrypt Auth + @eyeoverthink/sva-gate Security & Ed25519 Receipts + Sandboxed File Browser + 5-Tool Stdio MCP Server + In-App Help Agent"
+        },
+        "verification": {
+          "grade": "GREEN",
+          "evidence": "4/4 Node tests (disk persistence & reload, salted scrypt auth + path-traversal blocking, @eyeoverthink/sva-gate split-token StreamSealGuard + pinned Ed25519 receipt, live HTTP server + 5-tool MCP server) + CI (47601705552) + Pages (47601705350) + live 4-tab Pages QA (0 JS errors, 0 third-party hosts)",
+          "notes": "Single-command local-first runtime (`npx @eyeoverthink/ecs-app`) with GitHub Actions OIDC Trusted Publisher workflow ready"
         }
       }
     },
