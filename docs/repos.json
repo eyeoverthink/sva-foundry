@@ -3,6 +3,28 @@
   "totalPublicRepos": 172,
   "repos": [
     {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T19:03:44Z",
+      "defaultBranch": "master"
+    },
+    {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T18:43:41Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "fraymus-sovereign-rsi-sandbox",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
       "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
@@ -10,7 +32,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T18:08:47Z",
+      "pushedAt": "2026-12-06T18:40:32Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +43,51 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T18:06:59Z",
+      "pushedAt": "2026-12-06T18:38:57Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "Fraymus-Workspaces",
+      "htmlUrl": "https://github.com/eyeoverthink/Fraymus-Workspaces",
+      "description": "Fraymus Agent and Workspaces",
+      "language": "HTML",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T18:36:54Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-fly-io",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-fly-io",
+      "description": "Fly io Github repository",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T18:36:15Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "bell-game-kmp",
+      "htmlUrl": "https://github.com/eyeoverthink/bell-game-kmp",
+      "description": "Bell Game: Kotlin Multiplatform CHSH game (contest entry, private until Vaughn publishes)",
+      "language": "Kotlin",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T18:35:04Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T18:10:05Z",
       "defaultBranch": "main"
     },
     {
@@ -34,39 +100,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-06T17:37:04Z",
       "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T17:07:36Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T17:03:22Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T15:41:42Z",
-      "defaultBranch": "master"
     },
     {
       "name": "sva-forge-guard",
@@ -176,17 +209,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-05T19:19:16Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "bell-game-kmp",
-      "htmlUrl": "https://github.com/eyeoverthink/bell-game-kmp",
-      "description": "Bell Game: Kotlin Multiplatform CHSH game (contest entry, private until Vaughn publishes)",
-      "language": "Kotlin",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-04T20:16:08Z",
       "defaultBranch": "main"
     },
     {
@@ -608,17 +630,6 @@
       "defaultBranch": "master"
     },
     {
-      "name": "fraymus-fly-io",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-fly-io",
-      "description": "Fly io Github repository",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-11-25T23:59:55Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "Shaped-player",
       "htmlUrl": "https://github.com/eyeoverthink/Shaped-player",
       "description": "Shaped video images",
@@ -638,17 +649,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-11-14T09:13:50Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus-Workspaces",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus-Workspaces",
-      "description": "Fraymus Agent and Workspaces",
-      "language": "HTML",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-11-13T18:14:58Z",
       "defaultBranch": "main"
     },
     {
