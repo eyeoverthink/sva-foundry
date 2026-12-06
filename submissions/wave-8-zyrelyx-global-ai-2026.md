@@ -28,7 +28,7 @@ Non-technical designers and builders increasingly rely on AI agents to generate 
 Instead of wiring 15 boilerplate frameworks, **ECS App Studio** composes every core full-stack capability as a live-toggleable **Entity–Component–System (ECS)** component inside one local Node.js runtime:
 1. **Persistent ECS Storage (`storage`):** Atomically persists entities and schemas to `.ecs-app/world.json` (swappable to Postgres) so user apps never expire like chat artifacts.
 2. **Salted Scrypt Auth (`auth`):** Local session token issuance and role guards (`admin`/`editor`/`viewer`) using `crypto.scryptSync` + constant-time `timingSafeEqual`.
-3. **Fail-Closed AI Security & Receipts (`security`):** Powered by `@eyeoverthink/sva-gate@2.1.1` (`StreamSealGuard` catches split-token API keys & PII across streaming chunks, `scanInjection()` flags prompt injections, and every entity/file mutation mints a pinned Ed25519 `SVA-ER/1` receipt).
+3. **Fail-Closed AI Security & Receipts (`security`):** Powered by [`@eyeoverthink/sva-gate`](https://glama.ai/mcp/servers/eyeoverthink/sva-gate) (graded **A · 4.7/5.0 TDQS** on Glama with **5/5** Disambiguation, Naming Consistency, and Tool Count, published to the **Official MCP Registry** as `io.github.eyeoverthink/sva-gate`, and verified with **0** open CodeQL alerts): `StreamSealGuard` catches split-token API keys, PII, DOB/MRN, and bank accounts across streaming chunks, `scanInjection()` quarantines prompt/Unicode/bracket-tag injections fail-closed, and every entity/file mutation mints a pinned Ed25519 `SVA-ER/1` receipt.
 4. **Sandboxed File Browser & Portable Export (`workspace`):** Lists/reads/writes workspace files with strict `path.resolve` traversal containment and exports portable `ECS-APP/1` JSON snapshots.
 5. **Third-Party Agent MCP Server (`mcp`):** `npx -y @eyeoverthink/ecs-app mcp` exposes 5 stdio JSON-RPC 2.0 tools (`ecs_list_entities`, `ecs_upsert_entity`, `ecs_toggle_component`, `ecs_read_file`, `ecs_help`) for Claude Code, Codex, and Cursor.
 6. **Live Schema-Aware Help Agent (`helpAgent`):** Inspects active ECS components, entities, and signed receipts in real time to guide designers inside the app.
@@ -45,6 +45,7 @@ Instead of wiring 15 boilerplate frameworks, **ECS App Studio** composes every c
 
 ## Accomplishments that we're proud of
 - Shipped a working, installable full-stack CLI + HTTP Studio + 5-tool MCP server (`16.0 kB` npm tarball, `0` vulnerabilities) published with **SLSA v1 GitHub Actions provenance** (`@eyeoverthink/ecs-app@1.0.1`).
+- Its underlying zero-dependency security and receipt engine (`@eyeoverthink/sva-gate`) earned an **A (`4.7/5.0`) TDQS rating on Glama** (`5/5` Disambiguation, `5/5` Naming Consistency, `5/5` Tool Count), passed **0 open CodeQL alerts**, and is live on the **Official MCP Registry** (`io.github.eyeoverthink/sva-gate`).
 - Verified end-to-end across automated Node tests (`4/4` pass), GitHub Actions CI, and live 4-tab browser QA (`0` JS exceptions, `0` third-party hosts).
 
 ## What we learned
