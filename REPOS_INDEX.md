@@ -4,14 +4,14 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 0 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-06T04:56:29Z` | — |
-| 2 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 0 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-06T04:56:25Z` | Fail-closed Atlassian Forge, Rovo Agent & MCP DevSecOps verification guard built on @ey... |
-| 3 | [qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) | C | 0 | [Live](https://eyeoverthink.github.io/qnx-sva-gate/) | `2026-12-06T04:56:19Z` | Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Co... |
-| 4 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-06T04:55:04Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 5 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-06T04:54:40Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 6 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 0 | — | `2026-12-06T04:48:41Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
-| 7 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-06T04:22:30Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 8 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 0 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-06T04:20:24Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 0 | — | `2026-12-06T06:12:31Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
+| 2 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-06T06:09:35Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 3 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-06T05:59:29Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 4 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-06T05:57:39Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 5 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 0 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-06T05:47:29Z` | Fail-closed Atlassian Forge, Rovo Agent & MCP DevSecOps verification guard built on @ey... |
+| 6 | [qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) | C | 0 | [Live](https://eyeoverthink.github.io/qnx-sva-gate/) | `2026-12-06T05:47:20Z` | Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Co... |
+| 7 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 0 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-06T05:47:13Z` | — |
+| 8 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 0 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-06T05:09:00Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 9 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-06T03:40:03Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
 | 10 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 0 | — | `2026-12-06T03:35:40Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
 | 11 | [eyeoverthink](https://github.com/eyeoverthink/eyeoverthink) | - | 0 | — | `2026-12-05T21:51:19Z` | Config files for my GitHub profile. |
