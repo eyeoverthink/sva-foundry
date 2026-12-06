@@ -3,6 +3,50 @@
   "totalPublicRepos": 172,
   "repos": [
     {
+      "name": "fraymus-sovereign-rsi-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
+      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T11:46:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
+      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T11:44:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-forge-guard",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
+      "description": "Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII sealing, Unicode stego defense, SVA-ER/1 receipts, and SVA-JEV/1 RFC audits.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
+      "pushedAt": "2026-12-06T11:41:53Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T11:26:51Z",
+      "defaultBranch": "master"
+    },
+    {
       "name": "fraymus-logic-agent",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
       "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
@@ -10,7 +54,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T11:04:01Z",
+      "pushedAt": "2026-12-06T11:14:18Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T11:07:33Z",
       "defaultBranch": "main"
     },
     {
@@ -22,50 +77,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-06T11:03:00Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T10:55:09Z",
-      "defaultBranch": "master"
-    },
-    {
-      "name": "fraymus-sovereign-rsi-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
-      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T10:43:07Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
-      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T10:42:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T10:08:19Z",
       "defaultBranch": "main"
     },
     {
@@ -110,17 +121,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-06T06:20:01Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-forge-guard",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
-      "description": "Fail-closed Atlassian Forge, Rovo Agent & MCP DevSecOps verification guard built on @eyeoverthink/sva-gate (Codegeist 2026)",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
-      "pushedAt": "2026-12-06T05:47:29Z",
       "defaultBranch": "main"
     },
     {
