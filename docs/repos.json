@@ -10,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T19:42:22Z",
+      "pushedAt": "2026-12-06T20:46:37Z",
       "defaultBranch": "main"
     },
     {
@@ -21,40 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T19:41:57Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T19:34:22Z",
-      "defaultBranch": "master"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T19:09:22Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T19:07:20Z",
+      "pushedAt": "2026-12-06T20:44:57Z",
       "defaultBranch": "main"
     },
     {
@@ -65,7 +32,40 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T18:43:41Z",
+      "pushedAt": "2026-12-06T20:42:28Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T20:31:04Z",
+      "defaultBranch": "master"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T20:08:31Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T19:09:22Z",
       "defaultBranch": "main"
     },
     {
