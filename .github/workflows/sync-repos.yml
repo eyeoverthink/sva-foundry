@@ -1,0 +1,33 @@
+name: Sync Live GitHub Repos Index
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-repos-index
+  cancel-in-progress: true
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch public eyeoverthink/* repos and regenerate REPOS_INDEX.md + docs/repos.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-repos-index.mjs
+      - name: Commit only if repos changed
+        run: |
+          if git diff --quiet REPOS_INDEX.md docs/repos.json; then
+            echo "No repository changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add REPOS_INDEX.md docs/repos.json
+          git commit -m "chore(index): sync live eyeoverthink/* public repo index"
+          git push origin main
