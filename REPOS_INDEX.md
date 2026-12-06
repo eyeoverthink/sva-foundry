@@ -4,13 +4,13 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-06T11:46:39Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 2 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-06T11:44:39Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 3 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-06T11:41:53Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
-| 4 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-06T11:26:51Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 5 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-06T11:14:18Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
-| 6 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-06T11:07:33Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 7 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-06T11:03:00Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 1 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-06T12:50:46Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 2 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-06T12:50:13Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 3 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-06T12:49:39Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 4 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-06T12:37:54Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 5 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-06T12:34:01Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 6 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-06T12:12:00Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 7 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-06T11:41:53Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
 | 8 | [edge-tls-mcp](https://github.com/eyeoverthink/edge-tls-mcp) | JavaScript | 0 | — | `2026-12-06T10:01:07Z` | Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and... |
 | 9 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-06T08:14:40Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
 | 10 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-06T07:35:15Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
