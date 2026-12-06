@@ -3,6 +3,39 @@
   "totalPublicRepos": 170,
   "repos": [
     {
+      "name": "ecs-app",
+      "htmlUrl": "https://github.com/eyeoverthink/ecs-app",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/ecs-app/",
+      "pushedAt": "2026-12-06T04:56:29Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-forge-guard",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
+      "description": "Fail-closed Atlassian Forge, Rovo Agent & MCP DevSecOps verification guard built on @eyeoverthink/sva-gate (Codegeist 2026)",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
+      "pushedAt": "2026-12-06T04:56:25Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "qnx-sva-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/qnx-sva-gate",
+      "description": "Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Codelab, interactive simulator & SVA-ER/1 flight-recorder verifier (@eyeoverthink/sva-gate). Apache-2.0.",
+      "language": "C",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/qnx-sva-gate/",
+      "pushedAt": "2026-12-06T04:56:19Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "fraymus-sovereign-rsi-sandbox",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
       "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
@@ -10,7 +43,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T03:53:27Z",
+      "pushedAt": "2026-12-06T04:55:04Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +54,40 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-06T03:51:39Z",
+      "pushedAt": "2026-12-06T04:54:40Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-gate",
+      "description": "Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle receipts, PII sealing, and fail-closed gates) for Node & Python.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T04:48:41Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-06T04:22:30Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-06T04:20:24Z",
       "defaultBranch": "main"
     },
     {
@@ -36,17 +102,6 @@
       "defaultBranch": "master"
     },
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-06T03:38:18Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-logic-agent",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
       "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
@@ -55,50 +110,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-06T03:35:40Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "ecs-app",
-      "htmlUrl": "https://github.com/eyeoverthink/ecs-app",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/ecs-app/",
-      "pushedAt": "2026-12-06T03:23:21Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T02:54:10Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-forge-guard",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
-      "description": "Fail-closed Atlassian Forge, Rovo Agent & MCP DevSecOps verification guard built on @eyeoverthink/sva-gate (Codegeist 2026)",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
-      "pushedAt": "2026-12-06T02:18:46Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-gate",
-      "description": "Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle receipts, PII sealing, and fail-closed gates) for Node & Python.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T01:20:24Z",
       "defaultBranch": "main"
     },
     {
@@ -440,17 +451,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-03T22:37:30Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "qnx-sva-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/qnx-sva-gate",
-      "description": "Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Codelab, interactive simulator & SVA-ER/1 flight-recorder verifier (@eyeoverthink/sva-gate). Apache-2.0.",
-      "language": "C",
-      "stars": 0,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/qnx-sva-gate/",
-      "pushedAt": "2026-12-03T21:20:11Z",
       "defaultBranch": "main"
     },
     {
