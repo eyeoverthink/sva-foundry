@@ -10,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-07T13:08:31Z",
+      "pushedAt": "2026-12-07T13:40:00Z",
       "defaultBranch": "main"
     },
     {
@@ -21,18 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-07T13:06:42Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-07T12:13:39Z",
+      "pushedAt": "2026-12-07T13:38:42Z",
       "defaultBranch": "main"
     },
     {
@@ -43,7 +32,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-07T10:58:16Z",
+      "pushedAt": "2026-12-07T13:34:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-07T13:10:45Z",
       "defaultBranch": "main"
     },
     {
