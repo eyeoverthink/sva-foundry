@@ -10,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-07T22:06:05Z",
+      "pushedAt": "2026-12-07T23:08:02Z",
       "defaultBranch": "main"
     },
     {
@@ -21,8 +21,19 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-07T22:04:42Z",
+      "pushedAt": "2026-12-07T23:07:42Z",
       "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-07T22:59:13Z",
+      "defaultBranch": "master"
     },
     {
       "name": "sva-foundry",
@@ -32,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-07T21:08:08Z",
+      "pushedAt": "2026-12-07T22:08:27Z",
       "defaultBranch": "main"
     },
     {
@@ -45,17 +56,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-07T19:33:43Z",
       "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-07T17:58:34Z",
-      "defaultBranch": "master"
     },
     {
       "name": "fraymus-logic-agent",
