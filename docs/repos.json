@@ -10,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-08T13:53:19Z",
+      "pushedAt": "2026-12-08T14:57:26Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +21,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-08T13:52:42Z",
+      "pushedAt": "2026-12-08T14:55:42Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-08T14:50:56Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-08T13:09:37Z",
+      "pushedAt": "2026-12-08T14:09:43Z",
       "defaultBranch": "main"
     },
     {
@@ -495,17 +506,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-03T22:37:30Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-03T19:17:38Z",
       "defaultBranch": "main"
     },
     {
