@@ -3,17 +3,6 @@
   "totalPublicRepos": 172,
   "repos": [
     {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-08T09:59:52Z",
-      "defaultBranch": "master"
-    },
-    {
       "name": "fraymus-sovereign-rsi-sandbox",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
       "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
@@ -21,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-08T09:41:10Z",
+      "pushedAt": "2026-12-08T10:45:18Z",
       "defaultBranch": "main"
     },
     {
@@ -32,8 +21,19 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-08T09:40:42Z",
+      "pushedAt": "2026-12-08T10:43:42Z",
       "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-08T10:37:12Z",
+      "defaultBranch": "master"
     },
     {
       "name": "sva-foundry",
@@ -43,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-08T09:10:28Z",
+      "pushedAt": "2026-12-08T10:09:31Z",
       "defaultBranch": "main"
     },
     {
