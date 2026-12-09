@@ -4,13 +4,13 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-08T23:59:51Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 2 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-08T23:59:26Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 3 | [reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/reddit-daily-gate/) | `2026-12-08T23:48:39Z` | — |
-| 4 | [UltimusHarmicus](https://github.com/eyeoverthink/UltimusHarmicus) | Python | 0 | — | `2026-12-08T23:40:24Z` | The combination of both macs into one , visual system.. |
-| 5 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-08T23:11:47Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 6 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-08T23:08:20Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 7 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-08T22:57:12Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 1 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-09T01:03:46Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 2 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-09T01:03:13Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 3 | [UltimusHarmicus](https://github.com/eyeoverthink/UltimusHarmicus) | Python | 0 | — | `2026-12-09T01:01:29Z` | The combination of both macs into one , visual system.. |
+| 4 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-09T01:01:26Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 5 | [reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/reddit-daily-gate/) | `2026-12-09T00:54:45Z` | — |
+| 6 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-09T00:52:29Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 7 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-09T00:22:42Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 8 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-08T17:23:20Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
 | 9 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-07T17:20:29Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
 | 10 | [Fraymus-Workspaces](https://github.com/eyeoverthink/Fraymus-Workspaces) | HTML | 1 | — | `2026-12-06T18:36:54Z` | Fraymus Agent and Workspaces |
