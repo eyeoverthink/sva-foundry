@@ -1,7 +1,18 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 171,
+  "totalPublicRepos": 172,
   "repos": [
+    {
+      "name": "de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
+      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-09T14:10:43Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "chandra-fraymus",
       "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-09T12:44:16Z",
+      "pushedAt": "2026-12-09T14:01:19Z",
       "defaultBranch": "master"
     },
     {
@@ -21,7 +32,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-09T12:20:16Z",
+      "pushedAt": "2026-12-09T13:57:54Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-09T12:15:18Z",
+      "pushedAt": "2026-12-09T13:11:41Z",
       "defaultBranch": "main"
     },
     {
