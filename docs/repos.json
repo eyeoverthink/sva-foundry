@@ -3,6 +3,17 @@
   "totalPublicRepos": 171,
   "repos": [
     {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-09T11:10:27Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "chandra-fraymus",
       "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
       "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
@@ -12,17 +23,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-09T10:33:09Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-09T10:11:20Z",
-      "defaultBranch": "main"
     },
     {
       "name": "fraymus-bridge",
