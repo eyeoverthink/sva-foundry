@@ -10,7 +10,62 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-08T22:57:19Z",
+      "pushedAt": "2026-12-08T23:59:51Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
+      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-08T23:59:26Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "reddit-daily-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/reddit-daily-gate/",
+      "pushedAt": "2026-12-08T23:48:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "UltimusHarmicus",
+      "htmlUrl": "https://github.com/eyeoverthink/UltimusHarmicus",
+      "description": "The combination of both macs into one , visual system..",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-08T23:40:24Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-08T23:11:47Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-08T23:08:20Z",
       "defaultBranch": "main"
     },
     {
@@ -23,39 +78,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-08T22:57:12Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "fraymus-sovereign-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
-      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-08T22:55:26Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-08T22:07:54Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-08T21:39:35Z",
-      "defaultBranch": "main"
     },
     {
       "name": "fraymus-ultimate",
@@ -198,17 +220,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/pico-spatial-gate/",
       "pushedAt": "2026-12-05T21:15:40Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "reddit-daily-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/reddit-daily-gate/",
-      "pushedAt": "2026-12-05T20:44:45Z",
       "defaultBranch": "main"
     },
     {
@@ -1375,17 +1386,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2025-09-30T00:23:56Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "UltimusHarmicus",
-      "htmlUrl": "https://github.com/eyeoverthink/UltimusHarmicus",
-      "description": "The combination of both macs into one , visual system..",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2025-08-28T09:49:00Z",
       "defaultBranch": "main"
     },
     {
