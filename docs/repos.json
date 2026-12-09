@@ -1,17 +1,17 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 172,
+  "totalPublicRepos": 171,
   "repos": [
     {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-09T01:03:46Z",
-      "defaultBranch": "main"
+      "pushedAt": "2026-12-09T02:10:21Z",
+      "defaultBranch": "master"
     },
     {
       "name": "fraymus-sovereign-rsi-sandbox",
@@ -21,18 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-09T01:03:13Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "UltimusHarmicus",
-      "htmlUrl": "https://github.com/eyeoverthink/UltimusHarmicus",
-      "description": "The combination of both macs into one , visual system..",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-09T01:01:29Z",
+      "pushedAt": "2026-12-09T02:05:49Z",
       "defaultBranch": "main"
     },
     {
@@ -43,7 +32,216 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-09T01:01:26Z",
+      "pushedAt": "2026-12-09T02:05:26Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-09T01:53:14Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-voice-shield",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-voice-shield",
+      "description": "Real-time spoken PII redaction and SVA-ER/1 compliance receipts for Twilio ConversationRelay (Twilio Voice AI Hackathon)",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-voice-shield/",
+      "pushedAt": "2026-12-09T01:49:44Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-09T01:49:37Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-agentic-web",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-agentic-web",
+      "description": "Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification node built on @eyeoverthink/sva-gate",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-agentic-web/",
+      "pushedAt": "2026-12-09T01:49:31Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "qnx-sva-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/qnx-sva-gate",
+      "description": "Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Codelab, interactive simulator & SVA-ER/1 flight-recorder verifier (@eyeoverthink/sva-gate). Apache-2.0.",
+      "language": "C",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/qnx-sva-gate/",
+      "pushedAt": "2026-12-09T01:49:19Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "c9-sky-bound-arena",
+      "htmlUrl": "https://github.com/eyeoverthink/c9-sky-bound-arena",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/c9-sky-bound-arena/",
+      "pushedAt": "2026-12-09T01:49:03Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "vsa-hdc-16k",
+      "htmlUrl": "https://github.com/eyeoverthink/vsa-hdc-16k",
+      "description": "Zero-dependency 16,384-D MAP-VSA / HDC engine with SplitMix64 bit-exact Node.js & Python parity",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-09T01:48:25Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "trust-gated-ternary",
+      "htmlUrl": "https://github.com/eyeoverthink/trust-gated-ternary",
+      "description": "Zero-dependency Trust-Gated Ternary Engine: exact dependency-gated selective cellular evaluation with flat base-3 LUT, cell-by-cell verification, offline interactive demo & honest multi-seed benchmarks. Apache-2.0.",
+      "language": "HTML",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/trust-gated-ternary/",
+      "pushedAt": "2026-12-09T01:48:21Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "rosetta-cas-math",
+      "htmlUrl": "https://github.com/eyeoverthink/rosetta-cas-math",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/rosetta-cas-math/",
+      "pushedAt": "2026-12-09T01:48:07Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "rigidbody-dna-sim",
+      "htmlUrl": "https://github.com/eyeoverthink/rigidbody-dna-sim",
+      "description": "Deterministic 60Hz 2D rigidbody physics + 256-bp ATGC crossover genetics + WebCrypto SHA-256 lineage ledger (Apache-2.0)",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/rigidbody-dna-sim/",
+      "pushedAt": "2026-12-09T01:48:03Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "quantum-ep3-collider",
+      "htmlUrl": "https://github.com/eyeoverthink/quantum-ep3-collider",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/quantum-ep3-collider/",
+      "pushedAt": "2026-12-09T01:47:59Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "pico-spatial-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/pico-spatial-gate",
+      "description": "",
+      "language": "HTML",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/pico-spatial-gate/",
+      "pushedAt": "2026-12-09T01:47:49Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "moe-router-micro",
+      "htmlUrl": "https://github.com/eyeoverthink/moe-router-micro",
+      "description": "Zero-dependency client-side Sparse Top-2 MoE router with joint gate + expert SGD, wired AuxLoss, and finite-diff gradient checks",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/moe-router-micro/",
+      "pushedAt": "2026-12-09T01:47:42Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "frayvm-isa",
+      "htmlUrl": "https://github.com/eyeoverthink/frayvm-isa",
+      "description": "Zero-dependency 8-bank (256-slot) stack VM, assembler, JS/C99 compiler and offline workbench (Apache-2.0)",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/frayvm-isa/",
+      "pushedAt": "2026-12-09T01:47:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "emoji-wasm-coder",
+      "htmlUrl": "https://github.com/eyeoverthink/emoji-wasm-coder",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/emoji-wasm-coder/",
+      "pushedAt": "2026-12-09T01:47:35Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "ecs-data-security-studio",
+      "htmlUrl": "https://github.com/eyeoverthink/ecs-data-security-studio",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/ecs-data-security-studio/",
+      "pushedAt": "2026-12-09T01:47:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "bayesian-lattice-core",
+      "htmlUrl": "https://github.com/eyeoverthink/bayesian-lattice-core",
+      "description": "Deterministic Java 21+ Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Concept Lattice, and SVA-ER/1 receipt exporter",
+      "language": "Java",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-09T01:47:25Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "babel-ir-compiler",
+      "htmlUrl": "https://github.com/eyeoverthink/babel-ir-compiler",
+      "description": "Zero-dependency IEEE-754 arithmetic compiler, explicit-length binary knowledge-graph IR, and differential oracle repair loop",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-09T01:47:20Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "adversarial-hmac-suite",
+      "htmlUrl": "https://github.com/eyeoverthink/adversarial-hmac-suite",
+      "description": "Zero-dependency WebCrypto HMAC-SHA256 dual-carrier stego verifier & 14-attack security lab",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/adversarial-hmac-suite/",
+      "pushedAt": "2026-12-09T01:47:16Z",
       "defaultBranch": "main"
     },
     {
@@ -55,28 +253,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/reddit-daily-gate/",
       "pushedAt": "2026-12-09T00:54:45Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-09T00:52:29Z",
-      "defaultBranch": "master"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-09T00:22:42Z",
       "defaultBranch": "main"
     },
     {
@@ -126,7 +302,7 @@
     {
       "name": "bell-game-kmp",
       "htmlUrl": "https://github.com/eyeoverthink/bell-game-kmp",
-      "description": "Bell Game: Kotlin Multiplatform CHSH game (contest entry, private until Vaughn publishes)",
+      "description": "Bell Game: a Kotlin Multiplatform CHSH game - classical, quantum, and PR-box strategies",
       "language": "Kotlin",
       "stars": 1,
       "hasPages": false,
@@ -190,17 +366,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "qnx-sva-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/qnx-sva-gate",
-      "description": "Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Codelab, interactive simulator & SVA-ER/1 flight-recorder verifier (@eyeoverthink/sva-gate). Apache-2.0.",
-      "language": "C",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/qnx-sva-gate/",
-      "pushedAt": "2026-12-06T05:47:20Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "ecs-app",
       "htmlUrl": "https://github.com/eyeoverthink/ecs-app",
       "description": "",
@@ -212,17 +377,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "pico-spatial-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/pico-spatial-gate",
-      "description": "",
-      "language": "HTML",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/pico-spatial-gate/",
-      "pushedAt": "2026-12-05T21:15:40Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-gravity",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-gravity",
       "description": "fraymus tests",
@@ -231,39 +385,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-05T19:19:16Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "c9-sky-bound-arena",
-      "htmlUrl": "https://github.com/eyeoverthink/c9-sky-bound-arena",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/c9-sky-bound-arena/",
-      "pushedAt": "2026-12-04T10:16:34Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-voice-shield",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-voice-shield",
-      "description": "Real-time spoken PII redaction and SVA-ER/1 compliance receipts for Twilio ConversationRelay (Twilio Voice AI Hackathon)",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-voice-shield/",
-      "pushedAt": "2026-12-04T10:16:32Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-agentic-web",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-agentic-web",
-      "description": "Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification node built on @eyeoverthink/sva-gate",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-agentic-web/",
-      "pushedAt": "2026-12-04T10:16:31Z",
       "defaultBranch": "main"
     },
     {
@@ -388,39 +509,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "emoji-wasm-coder",
-      "htmlUrl": "https://github.com/eyeoverthink/emoji-wasm-coder",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/emoji-wasm-coder/",
-      "pushedAt": "2026-12-04T01:14:31Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "quantum-ep3-collider",
-      "htmlUrl": "https://github.com/eyeoverthink/quantum-ep3-collider",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/quantum-ep3-collider/",
-      "pushedAt": "2026-12-04T00:58:23Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "ecs-data-security-studio",
-      "htmlUrl": "https://github.com/eyeoverthink/ecs-data-security-studio",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/ecs-data-security-studio/",
-      "pushedAt": "2026-12-04T00:52:13Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "Fraymus-AGI",
       "htmlUrl": "https://github.com/eyeoverthink/Fraymus-AGI",
       "description": "Newer version of my AGI system",
@@ -429,94 +517,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-04T00:52:04Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "rosetta-cas-math",
-      "htmlUrl": "https://github.com/eyeoverthink/rosetta-cas-math",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/rosetta-cas-math/",
-      "pushedAt": "2026-12-04T00:40:15Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "vsa-hdc-16k",
-      "htmlUrl": "https://github.com/eyeoverthink/vsa-hdc-16k",
-      "description": "Zero-dependency 16,384-D MAP-VSA / HDC engine with SplitMix64 bit-exact Node.js & Python parity",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-04T00:32:27Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "moe-router-micro",
-      "htmlUrl": "https://github.com/eyeoverthink/moe-router-micro",
-      "description": "Zero-dependency client-side Sparse Top-2 MoE router with joint gate + expert SGD, wired AuxLoss, and finite-diff gradient checks",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/moe-router-micro/",
-      "pushedAt": "2026-12-04T00:26:22Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "rigidbody-dna-sim",
-      "htmlUrl": "https://github.com/eyeoverthink/rigidbody-dna-sim",
-      "description": "Deterministic 60Hz 2D rigidbody physics + 256-bp ATGC crossover genetics + WebCrypto SHA-256 lineage ledger (Apache-2.0)",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/rigidbody-dna-sim/",
-      "pushedAt": "2026-12-03T23:47:12Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "frayvm-isa",
-      "htmlUrl": "https://github.com/eyeoverthink/frayvm-isa",
-      "description": "Zero-dependency 8-bank (256-slot) stack VM, assembler, JS/C99 compiler and offline workbench (Apache-2.0)",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/frayvm-isa/",
-      "pushedAt": "2026-12-03T23:45:00Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "adversarial-hmac-suite",
-      "htmlUrl": "https://github.com/eyeoverthink/adversarial-hmac-suite",
-      "description": "Zero-dependency WebCrypto HMAC-SHA256 dual-carrier stego verifier & 14-attack security lab",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/adversarial-hmac-suite/",
-      "pushedAt": "2026-12-03T23:33:00Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "babel-ir-compiler",
-      "htmlUrl": "https://github.com/eyeoverthink/babel-ir-compiler",
-      "description": "Zero-dependency IEEE-754 arithmetic compiler, explicit-length binary knowledge-graph IR, and differential oracle repair loop",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-03T23:03:40Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "bayesian-lattice-core",
-      "htmlUrl": "https://github.com/eyeoverthink/bayesian-lattice-core",
-      "description": "Deterministic Java 21+ Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Concept Lattice, and SVA-ER/1 receipt exporter",
-      "language": "Java",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-03T22:37:30Z",
       "defaultBranch": "main"
     },
     {
@@ -539,17 +539,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-11-29T04:01:00Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "trust-gated-ternary",
-      "htmlUrl": "https://github.com/eyeoverthink/trust-gated-ternary",
-      "description": "Zero-dependency Trust-Gated Ternary Engine: exact dependency-gated selective cellular evaluation with flat base-3 LUT, cell-by-cell verification, offline interactive demo & honest multi-seed benchmarks. Apache-2.0.",
-      "language": "HTML",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/trust-gated-ternary/",
-      "pushedAt": "2026-11-28T01:34:02Z",
       "defaultBranch": "main"
     },
     {
