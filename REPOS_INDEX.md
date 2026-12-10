@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-09T22:54:30Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-09T22:09:46Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-09T23:24:51Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-09T23:10:05Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 3 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-09T21:47:16Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
 | 4 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-09T18:53:36Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
 | 5 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-09T06:49:02Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
