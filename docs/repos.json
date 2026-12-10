@@ -3,17 +3,6 @@
   "totalPublicRepos": 172,
   "repos": [
     {
-      "name": "de-fraymed",
-      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
-      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T18:09:56Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "chandra-fraymus",
       "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
       "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
@@ -21,40 +10,40 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T17:48:41Z",
+      "pushedAt": "2026-12-10T19:07:31Z",
       "defaultBranch": "master"
     },
     {
-      "name": "fraymus_ai_physics_engine",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus_ai_physics_engine",
-      "description": "An Object Oriented Approach To Agency",
-      "language": "Java",
+      "name": "de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
+      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
+      "language": "Python",
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T17:14:18Z",
+      "pushedAt": "2026-12-10T18:49:18Z",
       "defaultBranch": "main"
     },
     {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T17:11:13Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "name": "sva-forge-guard",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
+      "description": "Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII sealing, Unicode stego defense, SVA-ER/1 receipts, and SVA-JEV/1 RFC audits.",
       "language": "JavaScript",
       "stars": 1,
       "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T17:10:22Z",
+      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
+      "pushedAt": "2026-12-10T18:33:58Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "edge-tls-mcp",
+      "htmlUrl": "https://github.com/eyeoverthink/edge-tls-mcp",
+      "description": "Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and Ed25519-signed incident receipt MCP server.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T18:32:36Z",
       "defaultBranch": "main"
     },
     {
@@ -65,7 +54,51 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T12:50:19Z",
+      "pushedAt": "2026-12-10T18:32:25Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T18:31:34Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T18:15:56Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-10T18:12:25Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus_ai_physics_engine",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus_ai_physics_engine",
+      "description": "An Object Oriented Approach To Agency",
+      "language": "Java",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T17:14:18Z",
       "defaultBranch": "main"
     },
     {
@@ -300,17 +333,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-07T17:20:29Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "Fraymus-Workspaces",
       "htmlUrl": "https://github.com/eyeoverthink/Fraymus-Workspaces",
       "description": "Fraymus Agent and Workspaces",
@@ -341,28 +363,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-06T18:35:04Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-forge-guard",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
-      "description": "Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII sealing, Unicode stego defense, SVA-ER/1 receipts, and SVA-JEV/1 RFC audits.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
-      "pushedAt": "2026-12-06T11:41:53Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "edge-tls-mcp",
-      "htmlUrl": "https://github.com/eyeoverthink/edge-tls-mcp",
-      "description": "Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and Ed25519-signed incident receipt MCP server.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-06T10:01:07Z",
       "defaultBranch": "main"
     },
     {
