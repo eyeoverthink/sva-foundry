@@ -3,6 +3,17 @@
   "totalPublicRepos": 172,
   "repos": [
     {
+      "name": "de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
+      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T09:09:35Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "fraymus-bridge",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
       "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T07:44:04Z",
+      "pushedAt": "2026-12-10T08:47:30Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +32,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T07:12:32Z",
+      "pushedAt": "2026-12-10T08:14:47Z",
       "defaultBranch": "main"
     },
     {
@@ -45,17 +56,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-10T04:28:25Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "de-fraymed",
-      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
-      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T03:13:10Z",
-      "defaultBranch": "main"
     },
     {
       "name": "fraymus-sovereign-rsi-sandbox",
