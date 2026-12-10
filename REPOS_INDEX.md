@@ -4,9 +4,9 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-10T15:08:17Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-10T14:12:28Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 3 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-10T13:12:39Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 1 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-10T16:08:50Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 2 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-10T15:46:52Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-10T15:10:47Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 4 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-10T12:50:19Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
 | 5 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-10T11:43:08Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
 | 6 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-10T05:13:13Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
