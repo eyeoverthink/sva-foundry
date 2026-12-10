@@ -3,14 +3,14 @@
   "totalPublicRepos": 172,
   "repos": [
     {
-      "name": "de-fraymed",
-      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
-      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
-      "language": "Python",
-      "stars": 0,
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T03:13:10Z",
+      "pushedAt": "2026-12-10T03:43:15Z",
       "defaultBranch": "main"
     },
     {
@@ -21,19 +21,8 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T03:01:58Z",
+      "pushedAt": "2026-12-10T03:41:40Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T02:42:17Z",
-      "defaultBranch": "main"
     },
     {
       "name": "sva-foundry",
@@ -43,7 +32,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T02:16:21Z",
+      "pushedAt": "2026-12-10T03:13:48Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
+      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T03:13:10Z",
       "defaultBranch": "main"
     },
     {
