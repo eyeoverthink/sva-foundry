@@ -10,7 +10,29 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T10:48:52Z",
+      "pushedAt": "2026-12-10T11:52:17Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
+      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T11:43:08Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-10T11:10:55Z",
       "defaultBranch": "main"
     },
     {
@@ -23,28 +45,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-10T10:26:12Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T10:11:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "de-fraymed",
-      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
-      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T09:16:08Z",
-      "defaultBranch": "main"
     },
     {
       "name": "fraymus-ultimate",
