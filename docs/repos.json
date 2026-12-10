@@ -3,17 +3,6 @@
   "totalPublicRepos": 172,
   "repos": [
     {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T20:01:23Z",
-      "defaultBranch": "master"
-    },
-    {
       "name": "fraymus-bridge",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
       "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
@@ -21,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T19:17:07Z",
+      "pushedAt": "2026-12-10T20:17:18Z",
       "defaultBranch": "main"
     },
     {
@@ -32,8 +21,19 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T19:09:22Z",
+      "pushedAt": "2026-12-10T20:10:07Z",
       "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T20:01:23Z",
+      "defaultBranch": "master"
     },
     {
       "name": "de-fraymed",
