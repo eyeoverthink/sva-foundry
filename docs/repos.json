@@ -3,17 +3,6 @@
   "totalPublicRepos": 172,
   "repos": [
     {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T00:43:39Z",
-      "defaultBranch": "master"
-    },
-    {
       "name": "fraymus-bridge",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
       "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
@@ -21,8 +10,30 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T00:39:27Z",
+      "pushedAt": "2026-12-10T01:49:10Z",
       "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T01:40:07Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T01:31:17Z",
+      "defaultBranch": "master"
     },
     {
       "name": "sva-foundry",
@@ -32,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T00:25:12Z",
+      "pushedAt": "2026-12-10T01:16:39Z",
       "defaultBranch": "main"
     },
     {
@@ -264,17 +275,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/reddit-daily-gate/",
       "pushedAt": "2026-12-09T00:54:45Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-08T17:23:20Z",
       "defaultBranch": "main"
     },
     {
