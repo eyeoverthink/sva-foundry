@@ -10,7 +10,29 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-10T16:08:50Z",
+      "pushedAt": "2026-12-10T16:35:34Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
+      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-10T16:12:38Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-10T16:11:21Z",
       "defaultBranch": "main"
     },
     {
@@ -25,17 +47,6 @@
       "defaultBranch": "master"
     },
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-10T15:10:47Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "sva-gate",
       "htmlUrl": "https://github.com/eyeoverthink/sva-gate",
       "description": "Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle receipts, PII sealing, and fail-closed gates) for Node & Python.",
@@ -44,17 +55,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-10T12:50:19Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "de-fraymed",
-      "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
-      "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T11:43:08Z",
       "defaultBranch": "main"
     },
     {
