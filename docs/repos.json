@@ -3,6 +3,17 @@
   "totalPublicRepos": 173,
   "repos": [
     {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-11T05:11:55Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "de-fraymed",
       "htmlUrl": "https://github.com/eyeoverthink/de-fraymed",
       "description": "DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Training, Continuity, Tools, and Media Creation",
@@ -11,17 +22,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-11T04:27:50Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-11T04:13:03Z",
       "defaultBranch": "main"
     },
     {
