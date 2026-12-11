@@ -3,6 +3,17 @@
   "totalPublicRepos": 174,
   "repos": [
     {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-11T20:09:52Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
       "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-11T18:12:59Z",
+      "pushedAt": "2026-12-11T19:09:22Z",
       "defaultBranch": "main"
     },
     {
@@ -110,17 +121,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-11T02:23:57Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T18:31:34Z",
       "defaultBranch": "main"
     },
     {
