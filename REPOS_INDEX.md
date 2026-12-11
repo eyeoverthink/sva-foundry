@@ -4,9 +4,9 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-11T04:06:18Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 2 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-11T04:05:29Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
-| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-11T03:13:47Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-11T04:27:50Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-11T04:13:03Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 3 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-11T04:06:18Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
 | 4 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-11T02:56:23Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
 | 5 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-11T02:26:16Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
 | 6 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-11T02:24:41Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
