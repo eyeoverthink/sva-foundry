@@ -3,6 +3,17 @@
   "totalPublicRepos": 174,
   "repos": [
     {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-11T20:59:02Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "fraymus-logic-agent",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
       "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
@@ -10,18 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-11T20:09:52Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-11T19:09:22Z",
+      "pushedAt": "2026-12-11T20:54:43Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +32,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-11T11:15:21Z",
+      "pushedAt": "2026-12-11T20:42:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-11T20:10:54Z",
       "defaultBranch": "main"
     },
     {
@@ -77,17 +88,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-11T02:56:23Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-11T02:26:16Z",
       "defaultBranch": "main"
     },
     {
