@@ -1,7 +1,40 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 173,
+  "totalPublicRepos": 174,
   "repos": [
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-11T06:52:41Z",
+      "defaultBranch": "master"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-11T06:39:51Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-mcp-skills",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-mcp-skills",
+      "description": "Fraymus-Skills mcp and all",
+      "language": "-",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-11T06:31:42Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
@@ -10,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-11T05:11:55Z",
+      "pushedAt": "2026-12-11T06:18:28Z",
       "defaultBranch": "main"
     },
     {
@@ -23,17 +56,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-11T04:27:50Z",
       "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-11T04:06:18Z",
-      "defaultBranch": "master"
     },
     {
       "name": "fraymus-100-components",
@@ -88,17 +110,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-11T02:23:57Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T22:49:13Z",
       "defaultBranch": "main"
     },
     {
