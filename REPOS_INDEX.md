@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-11T01:04:46Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-11T00:26:02Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-11T01:15:44Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 2 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-11T01:04:46Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
 | 3 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-10T22:49:13Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
 | 4 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-10T18:49:18Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
 | 5 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-10T18:33:58Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
