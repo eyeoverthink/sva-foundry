@@ -3,17 +3,6 @@
   "totalPublicRepos": 174,
   "repos": [
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-11T08:13:55Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-bridge",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
       "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
@@ -21,7 +10,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-11T08:11:49Z",
+      "pushedAt": "2026-12-11T09:12:26Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-11T09:11:48Z",
       "defaultBranch": "main"
     },
     {
