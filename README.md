@@ -52,4 +52,5 @@ Rules and eligibility verified directly against official Devpost listings:
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE).
-[![<Name> MCP server](https://mcprush.com/badge/<id>/card.svg)](https://mcprush.com/to/<id>?ref=badge)
+
+[![Sva Gate MCP server](https://mcprush.com/badge/sva-gate-mcp/card.svg)](https://mcprush.com/to/sva-gate-mcp?ref=badge)
