@@ -1,27 +1,16 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 175,
+  "totalPublicRepos": 176,
   "repos": [
     {
-      "name": "fraymus-sovereign-rsi-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
-      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
-      "language": "Python",
+      "name": "agent-factory",
+      "htmlUrl": "https://github.com/eyeoverthink/agent-factory",
+      "description": "Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from business basics",
+      "language": "TypeScript",
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T18:11:03Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
-      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-12T18:10:37Z",
+      "pushedAt": "2026-12-12T19:07:39Z",
       "defaultBranch": "main"
     },
     {
@@ -32,18 +21,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T18:09:46Z",
+      "pushedAt": "2026-12-12T19:01:29Z",
       "defaultBranch": "master"
     },
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
+      "name": "fraymus-sovereign-rsi-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox",
+      "description": "Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive Self-Improvement (RSI) Workspace",
+      "language": "Python",
       "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-12T17:08:48Z",
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T18:43:42Z",
       "defaultBranch": "main"
     },
     {
@@ -54,7 +43,29 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T16:36:29Z",
+      "pushedAt": "2026-12-12T18:43:33Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
+      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T18:43:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-12T18:11:49Z",
       "defaultBranch": "main"
     },
     {
