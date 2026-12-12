@@ -3,17 +3,6 @@
   "totalPublicRepos": 176,
   "repos": [
     {
-      "name": "agent-factory",
-      "htmlUrl": "https://github.com/eyeoverthink/agent-factory",
-      "description": "Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from business basics",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-12T19:07:39Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "chandra-fraymus",
       "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
       "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
@@ -21,7 +10,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T19:01:29Z",
+      "pushedAt": "2026-12-12T20:06:10Z",
       "defaultBranch": "master"
     },
     {
@@ -32,18 +21,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T18:43:42Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-12T18:43:33Z",
+      "pushedAt": "2026-12-12T19:48:09Z",
       "defaultBranch": "main"
     },
     {
@@ -54,18 +32,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T18:43:32Z",
+      "pushedAt": "2026-12-12T19:47:41Z",
       "defaultBranch": "main"
     },
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
       "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-12T18:11:49Z",
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T19:16:26Z",
       "defaultBranch": "main"
     },
     {
@@ -76,7 +54,29 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T12:03:40Z",
+      "pushedAt": "2026-12-12T19:11:10Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-12T19:08:56Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "agent-factory",
+      "htmlUrl": "https://github.com/eyeoverthink/agent-factory",
+      "description": "Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from business basics",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T19:07:39Z",
       "defaultBranch": "main"
     },
     {
