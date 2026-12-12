@@ -1,16 +1,16 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 174,
+  "totalPublicRepos": 175,
   "repos": [
     {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
+      "name": "unceeded",
+      "htmlUrl": "https://github.com/eyeoverthink/unceeded",
+      "description": "",
+      "language": "JavaScript",
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T05:03:16Z",
+      "pushedAt": "2026-12-12T06:12:55Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +21,18 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T04:57:10Z",
+      "pushedAt": "2026-12-12T06:00:41Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
+      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T06:00:30Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +43,40 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-12T04:56:36Z",
+      "pushedAt": "2026-12-12T06:00:28Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T05:45:53Z",
+      "defaultBranch": "master"
+    },
+    {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-12T05:45:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-12T05:14:51Z",
       "defaultBranch": "main"
     },
     {
@@ -44,39 +88,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-12T04:53:28Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-12T04:38:19Z",
-      "defaultBranch": "master"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-12T04:11:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-bridge",
-      "description": "Communication channel between Base44 agents and OpenClaw agents. No MCP required — just git push/pull.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-12T03:53:22Z",
       "defaultBranch": "main"
     },
     {
