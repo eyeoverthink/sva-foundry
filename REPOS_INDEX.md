@@ -4,24 +4,24 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-13T10:39:16Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 2 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-13T10:38:41Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 3 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-13T10:37:52Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
-| 4 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-13T10:10:01Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 5 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-13T10:08:24Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 6 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-13T09:42:39Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
-| 7 | [wasm-vhd-silicon](https://github.com/eyeoverthink/wasm-vhd-silicon) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-vhd-silicon/) | `2026-12-13T05:06:48Z` | Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR sl... |
-| 8 | [sva-toolbox](https://github.com/eyeoverthink/sva-toolbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-toolbox/) | `2026-12-13T05:05:50Z` | — |
-| 9 | [sva-standard](https://github.com/eyeoverthink/sva-standard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-standard/) | `2026-12-13T05:04:58Z` | Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receip... |
-| 10 | [reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/reddit-daily-gate/) | `2026-12-13T05:03:42Z` | — |
-| 11 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-12T21:12:44Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 12 | [agent-factory](https://github.com/eyeoverthink/agent-factory) | TypeScript | 1 | — | `2026-12-12T19:07:39Z` | Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from bus... |
-| 13 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-12T07:15:52Z` | — |
-| 14 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-12T04:53:28Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
-| 15 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-11T20:54:43Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
-| 16 | [fraymus-mcp-skills](https://github.com/eyeoverthink/fraymus-mcp-skills) | - | 0 | — | `2026-12-11T06:31:42Z` | Fraymus-Skills mcp and all |
-| 17 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-11T02:56:23Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
-| 18 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-11T02:24:41Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
+| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-13T11:42:45Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 2 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-13T11:42:34Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 3 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-13T11:42:33Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 4 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-13T11:22:26Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
+| 5 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-13T11:09:13Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 6 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-13T10:37:52Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
+| 7 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-13T09:42:39Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
+| 8 | [wasm-vhd-silicon](https://github.com/eyeoverthink/wasm-vhd-silicon) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-vhd-silicon/) | `2026-12-13T05:06:48Z` | Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR sl... |
+| 9 | [sva-toolbox](https://github.com/eyeoverthink/sva-toolbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-toolbox/) | `2026-12-13T05:05:50Z` | — |
+| 10 | [sva-standard](https://github.com/eyeoverthink/sva-standard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-standard/) | `2026-12-13T05:04:58Z` | Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receip... |
+| 11 | [reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/reddit-daily-gate/) | `2026-12-13T05:03:42Z` | — |
+| 12 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-12T21:12:44Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 13 | [agent-factory](https://github.com/eyeoverthink/agent-factory) | TypeScript | 1 | — | `2026-12-12T19:07:39Z` | Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from bus... |
+| 14 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-12T07:15:52Z` | — |
+| 15 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-12T04:53:28Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
+| 16 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-11T20:54:43Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 17 | [fraymus-mcp-skills](https://github.com/eyeoverthink/fraymus-mcp-skills) | - | 0 | — | `2026-12-11T06:31:42Z` | Fraymus-Skills mcp and all |
+| 18 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-11T02:56:23Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
 | 19 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-11T02:24:39Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
 | 20 | [edge-tls-mcp](https://github.com/eyeoverthink/edge-tls-mcp) | JavaScript | 0 | — | `2026-12-11T02:23:57Z` | Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and... |
 | 21 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-10T17:14:18Z` | An Object Oriented Approach To Agency |
