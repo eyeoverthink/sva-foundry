@@ -3,6 +3,50 @@
   "totalPublicRepos": 176,
   "repos": [
     {
+      "name": "wasm-vhd-silicon",
+      "htmlUrl": "https://github.com/eyeoverthink/wasm-vhd-silicon",
+      "description": "Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR slab, and spec-valid Dynamic VHD (vpc.c) builder & verifier.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/wasm-vhd-silicon/",
+      "pushedAt": "2026-12-13T05:06:48Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-toolbox",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-toolbox",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-toolbox/",
+      "pushedAt": "2026-12-13T05:05:50Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-standard",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-standard",
+      "description": "Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receipts (SVA-ER/1), streaming PII redaction, and execution gates.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-standard/",
+      "pushedAt": "2026-12-13T05:04:58Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "reddit-daily-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/reddit-daily-gate/",
+      "pushedAt": "2026-12-13T05:03:42Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "fraymus-ultimate",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
       "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
@@ -10,7 +54,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-13T03:55:12Z",
+      "pushedAt": "2026-12-13T05:00:56Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +65,29 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-13T03:46:34Z",
+      "pushedAt": "2026-12-13T04:58:11Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-sovereign-sandbox",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
+      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
+      "language": "Python",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-13T04:47:40Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-13T04:12:12Z",
       "defaultBranch": "main"
     },
     {
@@ -33,28 +99,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-13T03:46:25Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-sovereign-sandbox",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-sovereign-sandbox",
-      "description": "Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrument (Copilot + Local Ollama Ready)",
-      "language": "Python",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-13T03:46:24Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-13T03:13:36Z",
       "defaultBranch": "main"
     },
     {
@@ -366,17 +410,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "reddit-daily-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/reddit-daily-gate",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/reddit-daily-gate/",
-      "pushedAt": "2026-12-09T00:54:45Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "Fraymus-Workspaces",
       "htmlUrl": "https://github.com/eyeoverthink/Fraymus-Workspaces",
       "description": "Fraymus Agent and Workspaces",
@@ -465,17 +498,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "wasm-vhd-silicon",
-      "htmlUrl": "https://github.com/eyeoverthink/wasm-vhd-silicon",
-      "description": "Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR slab, and spec-valid Dynamic VHD (vpc.c) builder & verifier.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/wasm-vhd-silicon/",
-      "pushedAt": "2026-12-04T09:03:34Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-ultimate-brick",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate-brick",
       "description": "Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: lossless 256-VS glyph codec, bounds-checked x86 mini-VM, FNV-1a 64 Merkle prover, and spec-valid WASM custom-section builder.",
@@ -539,28 +561,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/ternary-delta-matmul/",
       "pushedAt": "2026-12-04T08:54:55Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-toolbox",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-toolbox",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-toolbox/",
-      "pushedAt": "2026-12-04T08:47:04Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-standard",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-standard",
-      "description": "Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receipts (SVA-ER/1), streaming PII redaction, and execution gates.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-standard/",
-      "pushedAt": "2026-12-04T08:45:32Z",
       "defaultBranch": "main"
     },
     {
