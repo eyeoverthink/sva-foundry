@@ -4,12 +4,12 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-13T10:08:34Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 2 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-13T10:08:24Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 3 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-13T10:08:23Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 4 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-13T09:42:39Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
-| 5 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-13T09:41:17Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
-| 6 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-13T09:10:56Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-13T10:39:16Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 2 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-13T10:38:41Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 3 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-13T10:37:52Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
+| 4 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-13T10:10:01Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 5 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-13T10:08:24Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 6 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-13T09:42:39Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
 | 7 | [wasm-vhd-silicon](https://github.com/eyeoverthink/wasm-vhd-silicon) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-vhd-silicon/) | `2026-12-13T05:06:48Z` | Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR sl... |
 | 8 | [sva-toolbox](https://github.com/eyeoverthink/sva-toolbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-toolbox/) | `2026-12-13T05:05:50Z` | — |
 | 9 | [sva-standard](https://github.com/eyeoverthink/sva-standard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-standard/) | `2026-12-13T05:04:58Z` | Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receip... |
