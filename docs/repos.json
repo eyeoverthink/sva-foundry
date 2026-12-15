@@ -1,7 +1,18 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 176,
+  "totalPublicRepos": 177,
   "repos": [
+    {
+      "name": "boardroom",
+      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
+      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
+      "language": "TypeScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T03:07:57Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T01:15:14Z",
+      "pushedAt": "2026-12-15T02:15:33Z",
       "defaultBranch": "main"
     },
     {
