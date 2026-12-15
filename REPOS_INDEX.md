@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | TypeScript | 0 | — | `2026-12-15T03:07:57Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T02:15:33Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | TypeScript | 0 | — | `2026-12-15T04:07:24Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T03:13:31Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 3 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-15T00:35:47Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
 | 4 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-15T00:35:41Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
 | 5 | [jvm-hdops-bytecode](https://github.com/eyeoverthink/jvm-hdops-bytecode) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/jvm-hdops-bytecode/) | `2026-12-15T00:35:10Z` | Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x... |
