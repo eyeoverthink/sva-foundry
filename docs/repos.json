@@ -3,6 +3,116 @@
   "totalPublicRepos": 176,
   "repos": [
     {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T00:20:41Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "eyeoverRPG",
+      "htmlUrl": "https://github.com/eyeoverthink/eyeoverRPG",
+      "description": "my test with windows",
+      "language": "-",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T00:19:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "boundary-box-sdk",
+      "htmlUrl": "https://github.com/eyeoverthink/boundary-box-sdk",
+      "description": "Zero-dependency multi-layer Boundary Box SDK, formal theory (THEORY.md), LEB128 WASM verifier, CSS containment, and immutable PNG bbOx+Ed25519 media containers (Apache-2.0)",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/boundary-box-sdk/",
+      "pushedAt": "2026-12-15T00:19:28Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "moe-router-micro",
+      "htmlUrl": "https://github.com/eyeoverthink/moe-router-micro",
+      "description": "Zero-dependency client-side Sparse Top-2 MoE router with joint gate + expert SGD, wired AuxLoss, and finite-diff gradient checks",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/moe-router-micro/",
+      "pushedAt": "2026-12-15T00:19:19Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "ecs-data-security-studio",
+      "htmlUrl": "https://github.com/eyeoverthink/ecs-data-security-studio",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/ecs-data-security-studio/",
+      "pushedAt": "2026-12-15T00:19:09Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "Fraymus-AGI",
+      "htmlUrl": "https://github.com/eyeoverthink/Fraymus-AGI",
+      "description": "Newer version of my AGI system",
+      "language": "HTML",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T00:18:59Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "money-trap",
+      "htmlUrl": "https://github.com/eyeoverthink/money-trap",
+      "description": "Money Trap 2070 — 2D pixel-art co-op tag-team platformer starring Ronin VII & Jarron X in cyberpunk New Sacramento. Plain JS + HTML5 Canvas, 0 dependencies.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T00:18:49Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "wasm-vhd-silicon",
+      "htmlUrl": "https://github.com/eyeoverthink/wasm-vhd-silicon",
+      "description": "Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR slab, and spec-valid Dynamic VHD (vpc.c) builder & verifier.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/wasm-vhd-silicon/",
+      "pushedAt": "2026-12-15T00:18:40Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "wat-wasm-bridge",
+      "htmlUrl": "https://github.com/eyeoverthink/wat-wasm-bridge",
+      "description": "Zero-dependency WAT-to-WASM assembler (per-function local scoping), real WASM-to-WAT disassembler, CRC32 PKZIP builder, Merkle-41 prover, and ESP32 LoRa sketch emitter.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/wat-wasm-bridge/",
+      "pushedAt": "2026-12-15T00:18:31Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-forge-guard",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
+      "description": "Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII sealing, Unicode stego defense, SVA-ER/1 receipts, and SVA-JEV/1 RFC audits.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
+      "pushedAt": "2026-12-15T00:18:14Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
       "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
@@ -10,7 +120,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-14T22:09:34Z",
+      "pushedAt": "2026-12-14T23:10:06Z",
       "defaultBranch": "main"
     },
     {
@@ -47,17 +157,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "sva-forge-guard",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
-      "description": "Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII sealing, Unicode stego defense, SVA-ER/1 receipts, and SVA-JEV/1 RFC audits.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
-      "pushedAt": "2026-12-13T11:22:26Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-ultimate",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
       "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
@@ -77,17 +176,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-13T09:42:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "wasm-vhd-silicon",
-      "htmlUrl": "https://github.com/eyeoverthink/wasm-vhd-silicon",
-      "description": "Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR slab, and spec-valid Dynamic VHD (vpc.c) builder & verifier.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/wasm-vhd-silicon/",
-      "pushedAt": "2026-12-13T05:06:48Z",
       "defaultBranch": "main"
     },
     {
@@ -165,17 +253,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-12T04:53:28Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-11T20:54:43Z",
       "defaultBranch": "main"
     },
     {
@@ -344,17 +421,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "moe-router-micro",
-      "htmlUrl": "https://github.com/eyeoverthink/moe-router-micro",
-      "description": "Zero-dependency client-side Sparse Top-2 MoE router with joint gate + expert SGD, wired AuxLoss, and finite-diff gradient checks",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/moe-router-micro/",
-      "pushedAt": "2026-12-09T01:47:42Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "frayvm-isa",
       "htmlUrl": "https://github.com/eyeoverthink/frayvm-isa",
       "description": "Zero-dependency 8-bank (256-slot) stack VM, assembler, JS/C99 compiler and offline workbench (Apache-2.0)",
@@ -374,17 +440,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/emoji-wasm-coder/",
       "pushedAt": "2026-12-09T01:47:35Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "ecs-data-security-studio",
-      "htmlUrl": "https://github.com/eyeoverthink/ecs-data-security-studio",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/ecs-data-security-studio/",
-      "pushedAt": "2026-12-09T01:47:32Z",
       "defaultBranch": "main"
     },
     {
@@ -542,17 +597,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "boundary-box-sdk",
-      "htmlUrl": "https://github.com/eyeoverthink/boundary-box-sdk",
-      "description": "Zero-dependency multi-layer Boundary Box SDK, formal theory (THEORY.md), LEB128 WASM verifier, CSS containment, and immutable PNG bbOx+Ed25519 media containers (Apache-2.0)",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/boundary-box-sdk/",
-      "pushedAt": "2026-12-04T08:55:00Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "ternary-delta-matmul",
       "htmlUrl": "https://github.com/eyeoverthink/ternary-delta-matmul",
       "description": "",
@@ -561,28 +605,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/ternary-delta-matmul/",
       "pushedAt": "2026-12-04T08:54:55Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "wat-wasm-bridge",
-      "htmlUrl": "https://github.com/eyeoverthink/wat-wasm-bridge",
-      "description": "Zero-dependency WAT-to-WASM assembler (per-function local scoping), real WASM-to-WAT disassembler, CRC32 PKZIP builder, Merkle-41 prover, and ESP32 LoRa sketch emitter.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/wat-wasm-bridge/",
-      "pushedAt": "2026-12-04T08:44:43Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus-AGI",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus-AGI",
-      "description": "Newer version of my AGI system",
-      "language": "HTML",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-04T00:52:04Z",
       "defaultBranch": "main"
     },
     {
@@ -605,17 +627,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-11-29T04:01:00Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "money-trap",
-      "htmlUrl": "https://github.com/eyeoverthink/money-trap",
-      "description": "Money Trap 2070 — 2D pixel-art co-op tag-team platformer starring Ronin VII & Jarron X in cyberpunk New Sacramento. Plain JS + HTML5 Canvas, 0 dependencies.",
-      "language": "-",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-11-27T03:01:58Z",
       "defaultBranch": "main"
     },
     {
@@ -1409,17 +1420,6 @@
       "pagesUrl": "",
       "pushedAt": "2025-11-10T09:18:13Z",
       "defaultBranch": "master"
-    },
-    {
-      "name": "eyeoverRPG",
-      "htmlUrl": "https://github.com/eyeoverthink/eyeoverRPG",
-      "description": "my test with windows",
-      "language": "-",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2025-11-10T07:35:56Z",
-      "defaultBranch": "main"
     },
     {
       "name": "eyeoverthink_patent_revised",
