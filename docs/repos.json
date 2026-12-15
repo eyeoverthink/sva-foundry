@@ -3,14 +3,14 @@
   "totalPublicRepos": 178,
   "repos": [
     {
-      "name": "sva-agentic-web",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-agentic-web",
-      "description": "Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification node built on @eyeoverthink/sva-gate",
+      "name": "boardroom",
+      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
+      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
       "language": "JavaScript",
       "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-agentic-web/",
-      "pushedAt": "2026-12-15T20:58:34Z",
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T21:38:06Z",
       "defaultBranch": "main"
     },
     {
@@ -21,18 +21,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T20:09:56Z",
+      "pushedAt": "2026-12-15T21:09:58Z",
       "defaultBranch": "main"
     },
     {
-      "name": "boardroom",
-      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
-      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
+      "name": "sva-agentic-web",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-agentic-web",
+      "description": "Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification node built on @eyeoverthink/sva-gate",
       "language": "JavaScript",
       "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T15:31:24Z",
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-agentic-web/",
+      "pushedAt": "2026-12-15T20:58:34Z",
       "defaultBranch": "main"
     },
     {
