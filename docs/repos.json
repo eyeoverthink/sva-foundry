@@ -3,6 +3,28 @@
   "totalPublicRepos": 177,
   "repos": [
     {
+      "name": "boardroom",
+      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
+      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T07:49:19Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-15T07:12:59Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "fraymus_ai_physics_engine",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus_ai_physics_engine",
       "description": "An Object Oriented Approach To Agency",
@@ -22,28 +44,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/emoji-wasm-coder/",
       "pushedAt": "2026-12-15T06:36:11Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "boardroom",
-      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
-      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T06:19:53Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T06:18:22Z",
       "defaultBranch": "main"
     },
     {
