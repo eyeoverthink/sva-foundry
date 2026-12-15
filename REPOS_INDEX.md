@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 0 | — | `2026-12-15T11:04:03Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T10:11:14Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 0 | — | `2026-12-15T12:13:44Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T11:10:40Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 3 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-15T06:47:18Z` | An Object Oriented Approach To Agency |
 | 4 | [emoji-wasm-coder](https://github.com/eyeoverthink/emoji-wasm-coder) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/emoji-wasm-coder/) | `2026-12-15T06:36:11Z` | — |
 | 5 | [eyeoverRPG](https://github.com/eyeoverthink/eyeoverRPG) | - | 0 | — | `2026-12-15T05:48:56Z` | my test with windows |
