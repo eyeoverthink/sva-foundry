@@ -3,14 +3,36 @@
   "totalPublicRepos": 177,
   "repos": [
     {
+      "name": "jvm-hdops-bytecode",
+      "htmlUrl": "https://github.com/eyeoverthink/jvm-hdops-bytecode",
+      "description": "Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x lxor (0x83) hyperdimensional binding and Java 25 HotSpot benchmarks.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/jvm-hdops-bytecode/",
+      "pushedAt": "2026-12-15T05:11:03Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate-brick",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate-brick",
+      "description": "Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: lossless 256-VS glyph codec, bounds-checked x86 mini-VM, FNV-1a 64 Merkle prover, and spec-valid WASM custom-section builder.",
+      "language": "Java",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/fraymus-ultimate-brick/",
+      "pushedAt": "2026-12-15T05:10:58Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "boardroom",
       "htmlUrl": "https://github.com/eyeoverthink/boardroom",
       "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
-      "language": "TypeScript",
+      "language": "JavaScript",
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T04:07:24Z",
+      "pushedAt": "2026-12-15T05:05:41Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T03:13:31Z",
+      "pushedAt": "2026-12-15T04:13:06Z",
       "defaultBranch": "main"
     },
     {
@@ -44,28 +66,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-15T00:35:41Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "jvm-hdops-bytecode",
-      "htmlUrl": "https://github.com/eyeoverthink/jvm-hdops-bytecode",
-      "description": "Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x lxor (0x83) hyperdimensional binding and Java 25 HotSpot benchmarks.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/jvm-hdops-bytecode/",
-      "pushedAt": "2026-12-15T00:35:10Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate-brick",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate-brick",
-      "description": "Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: lossless 256-VS glyph codec, bounds-checked x86 mini-VM, FNV-1a 64 Merkle prover, and spec-valid WASM custom-section builder.",
-      "language": "Java",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/fraymus-ultimate-brick/",
-      "pushedAt": "2026-12-15T00:35:04Z",
       "defaultBranch": "main"
     },
     {
