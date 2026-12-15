@@ -3,6 +3,28 @@
   "totalPublicRepos": 177,
   "repos": [
     {
+      "name": "fraymus_ai_physics_engine",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus_ai_physics_engine",
+      "description": "An Object Oriented Approach To Agency",
+      "language": "Java",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T06:47:18Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "emoji-wasm-coder",
+      "htmlUrl": "https://github.com/eyeoverthink/emoji-wasm-coder",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/emoji-wasm-coder/",
+      "pushedAt": "2026-12-15T06:36:11Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "boardroom",
       "htmlUrl": "https://github.com/eyeoverthink/boardroom",
       "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
@@ -10,7 +32,18 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T06:17:50Z",
+      "pushedAt": "2026-12-15T06:19:53Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-15T06:18:22Z",
       "defaultBranch": "main"
     },
     {
@@ -154,17 +187,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
       "pushedAt": "2026-12-15T05:30:01Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T05:12:25Z",
       "defaultBranch": "main"
     },
     {
@@ -333,17 +355,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "fraymus_ai_physics_engine",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus_ai_physics_engine",
-      "description": "An Object Oriented Approach To Agency",
-      "language": "Java",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-10T17:14:18Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "sva-voice-shield",
       "htmlUrl": "https://github.com/eyeoverthink/sva-voice-shield",
       "description": "Real-time spoken PII redaction and SVA-ER/1 compliance receipts for Twilio ConversationRelay (Twilio Voice AI Hackathon)",
@@ -462,17 +473,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/frayvm-isa/",
       "pushedAt": "2026-12-09T01:47:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "emoji-wasm-coder",
-      "htmlUrl": "https://github.com/eyeoverthink/emoji-wasm-coder",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/emoji-wasm-coder/",
-      "pushedAt": "2026-12-09T01:47:35Z",
       "defaultBranch": "main"
     },
     {
