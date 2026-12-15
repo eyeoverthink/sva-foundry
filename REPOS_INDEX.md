@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-15T21:38:06Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T21:09:58Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T22:10:44Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 2 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-15T21:38:06Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
 | 3 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
 | 4 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-15T14:01:18Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
 | 5 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-15T06:47:18Z` | An Object Oriented Approach To Agency |
@@ -84,14 +84,14 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 | 78 | [Fraynix-Agent-Engine](https://github.com/eyeoverthink/Fraynix-Agent-Engine) | Java | 1 | — | `2026-10-28T11:31:32Z` | Java LWJGL + ImGui level editor and runtime |
 | 79 | [MyAIPartner](https://github.com/eyeoverthink/MyAIPartner) | JavaScript | 1 | — | `2026-10-28T08:41:00Z` | My AI Partner. A single-file chat partner, the starting point for the next build. |
 | 80 | [fraymus-prime-lock-lab](https://github.com/eyeoverthink/fraymus-prime-lock-lab) | HTML | 0 | — | `2026-10-26T00:36:46Z` | Fraymus Prime v2: browser demo of hash-to-prime semiprime locks, Pollard rho factoring,... |
-| 81 | [looseScrew](https://github.com/eyeoverthink/looseScrew) | HTML | 0 | — | `2026-10-22T03:09:17Z` | looseScrew // EyeOverthink Unified Music Channel, 60FPS Video Broadcast Deck, and Inter... |
+| 81 | [looseScrew](https://github.com/eyeoverthink/looseScrew) | HTML | 1 | — | `2026-10-22T03:09:17Z` | looseScrew // EyeOverthink Unified Music Channel, 60FPS Video Broadcast Deck, and Inter... |
 | 82 | [fraymus-ultimate-agent](https://github.com/eyeoverthink/fraymus-ultimate-agent) | Makefile | 1 | — | `2026-10-21T20:32:28Z` | Ultimate Money Maker Agent |
 | 83 | [Fraymus-Engine](https://github.com/eyeoverthink/Fraymus-Engine) | Java | 0 | — | `2026-10-21T07:14:33Z` | — |
 | 84 | [fraymus-brain](https://github.com/eyeoverthink/fraymus-brain) | JavaScript | 0 | — | `2026-10-20T20:21:58Z` | Fraymus brain kernel: Think, ternary weights, and the phi^75 scale ledger. |
 | 85 | [forge-agentic-studio](https://github.com/eyeoverthink/forge-agentic-studio) | HTML | 1 | — | `2026-10-16T10:59:37Z` | FORGE — Agentic Creative Studio where AI agents compete to pitch, build, protect, and d... |
 | 86 | [glyphsmith](https://github.com/eyeoverthink/glyphsmith) | HTML | 0 | — | `2026-10-16T03:22:40Z` | Variation selector steganography — hide any payload inside a single visible emoji glyph |
 | 87 | [babel-engine](https://github.com/eyeoverthink/babel-engine) | HTML | 0 | — | `2026-10-16T02:37:53Z` | Babel: pre-registered tests of a small emoji-meaning neural engine with functional trai... |
-| 88 | [fraymus-studio](https://github.com/eyeoverthink/fraymus-studio) | HTML | 0 | — | `2026-10-14T10:33:54Z` | FRAYMUS Transmutation Studio — 11 modules, Makefile, agent souls, recursive review. Pro... |
+| 88 | [fraymus-studio](https://github.com/eyeoverthink/fraymus-studio) | HTML | 1 | — | `2026-10-14T10:33:54Z` | FRAYMUS Transmutation Studio — 11 modules, Makefile, agent souls, recursive review. Pro... |
 | 89 | [fraymus-fleet-dashboard](https://github.com/eyeoverthink/fraymus-fleet-dashboard) | HTML | 0 | — | `2026-10-14T02:42:04Z` | FRAYMUS Fleet Dashboard — 9 sites, 41 skills, 55+ engine commands |
 | 90 | [fraymus-ebooks](https://github.com/eyeoverthink/fraymus-ebooks) | HTML | 0 | — | `2026-10-14T01:00:34Z` | FRAYMUS Ebooks Catalogue — Per Language Separate Products — Cyclic Compressor + DNA Pla... |
 | 91 | [fraymus-strategy](https://github.com/eyeoverthink/fraymus-strategy) | HTML | 0 | — | `2026-10-12T21:35:45Z` | FRAYMUS Monetization Strategy & Fleet Consultation |
@@ -149,14 +149,14 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 | 143 | [GratefulBisqueSpof](https://github.com/eyeoverthink/GratefulBisqueSpof) | - | 0 | — | `2025-03-08T10:25:08Z` | Oracle AI Circuit Generator with Physics Experiments |
 | 144 | [Fraymus_Instantly](https://github.com/eyeoverthink/Fraymus_Instantly) | Python | 0 | — | `2025-02-15T01:56:22Z` | This is a temporary share for AI to push. |
 | 145 | [podcast-blog-added](https://github.com/eyeoverthink/podcast-blog-added) | TypeScript | 0 | — | `2025-01-11T03:27:50Z` | — |
-| 146 | [ai-creator-studio](https://github.com/eyeoverthink/ai-creator-studio) | - | 0 | — | `2024-12-30T21:48:26Z` | Welcome to Ephless 🌟  Ephless is more than a brand—it’s a movement. Rooted in the phil... |
-| 147 | [castify](https://github.com/eyeoverthink/castify) | TypeScript | 0 | — | `2024-12-30T21:24:19Z` | Full-stack TypeScript studio for automated podcast synthesis, voice workflows, and AI v... |
+| 146 | [ai-creator-studio](https://github.com/eyeoverthink/ai-creator-studio) | - | 1 | — | `2024-12-30T21:48:26Z` | Welcome to Ephless 🌟  Ephless is more than a brand—it’s a movement. Rooted in the phil... |
+| 147 | [castify](https://github.com/eyeoverthink/castify) | TypeScript | 1 | — | `2024-12-30T21:24:19Z` | Full-stack TypeScript studio for automated podcast synthesis, voice workflows, and AI v... |
 | 148 | [podcastify](https://github.com/eyeoverthink/podcastify) | JavaScript | 0 | — | `2024-12-07T04:30:58Z` | cast remix.. |
 | 149 | [auth-start](https://github.com/eyeoverthink/auth-start) | - | 0 | — | `2024-12-06T18:02:50Z` | starting from auth instead of pages |
 | 150 | [scotty-fy-new](https://github.com/eyeoverthink/scotty-fy-new) | TypeScript | 0 | — | `2024-12-05T23:58:52Z` | our spotify ai mix. step one |
-| 151 | [ai-studio-three](https://github.com/eyeoverthink/ai-studio-three) | - | 0 | — | `2024-12-05T23:24:59Z` | my update. ai assistance sucks, so - i do now want to save over my docs. |
-| 152 | [ai-studio-two](https://github.com/eyeoverthink/ai-studio-two) | TypeScript | 0 | — | `2024-12-05T22:27:02Z` | ai-studio-two, a new version.. |
-| 153 | [creative-ai-studio](https://github.com/eyeoverthink/creative-ai-studio) | TypeScript | 0 | — | `2024-12-05T00:49:41Z` | an expansivemai generation site |
+| 151 | [ai-studio-three](https://github.com/eyeoverthink/ai-studio-three) | - | 1 | — | `2024-12-05T23:24:59Z` | my update. ai assistance sucks, so - i do now want to save over my docs. |
+| 152 | [ai-studio-two](https://github.com/eyeoverthink/ai-studio-two) | TypeScript | 1 | — | `2024-12-05T22:27:02Z` | ai-studio-two, a new version.. |
+| 153 | [creative-ai-studio](https://github.com/eyeoverthink/creative-ai-studio) | TypeScript | 1 | — | `2024-12-05T00:49:41Z` | an expansivemai generation site |
 | 154 | [scotty-fy-working](https://github.com/eyeoverthink/scotty-fy-working) | TypeScript | 0 | — | `2024-12-04T13:11:15Z` | my version of a fake spotify |
 | 155 | [ai-frame](https://github.com/eyeoverthink/ai-frame) | JavaScript | 0 | — | `2024-12-04T11:46:26Z` | pushing my ai program again |
 | 156 | [ai-backup-caster](https://github.com/eyeoverthink/ai-backup-caster) | TypeScript | 0 | — | `2024-12-04T10:02:23Z` | a backup working copy of ai help on my caster project.. it fails, a lot.. |
