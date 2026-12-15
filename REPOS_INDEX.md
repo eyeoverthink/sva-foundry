@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 0 | — | `2026-12-15T12:13:44Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T11:10:40Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-15T12:22:06Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-15T12:15:58Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 3 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-15T06:47:18Z` | An Object Oriented Approach To Agency |
 | 4 | [emoji-wasm-coder](https://github.com/eyeoverthink/emoji-wasm-coder) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/emoji-wasm-coder/) | `2026-12-15T06:36:11Z` | — |
 | 5 | [eyeoverRPG](https://github.com/eyeoverthink/eyeoverRPG) | - | 0 | — | `2026-12-15T05:48:56Z` | my test with windows |
@@ -70,7 +70,7 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 | 64 | [fraymus-band](https://github.com/eyeoverthink/fraymus-band) | Java | 1 | — | `2026-11-26T07:11:51Z` | — |
 | 65 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-11-26T05:14:29Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
 | 66 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-11-18T18:04:04Z` | Shaped video images |
-| 67 | [agent-factory-lite](https://github.com/eyeoverthink/agent-factory-lite) | TypeScript | 0 | — | `2026-11-14T09:13:50Z` | EyeOverThink Agent Factory Lite: hybrid on-device (Gemini Nano) + cloud agent roster wi... |
+| 67 | [agent-factory-lite](https://github.com/eyeoverthink/agent-factory-lite) | TypeScript | 1 | — | `2026-11-14T09:13:50Z` | EyeOverThink Agent Factory Lite: hybrid on-device (Gemini Nano) + cloud agent roster wi... |
 | 68 | [fraymus-real-engine](https://github.com/eyeoverthink/fraymus-real-engine) | - | 0 | — | `2026-11-12T23:23:11Z` | Unreal Engine mock-up version one. |
 | 69 | [fraynix](https://github.com/eyeoverthink/fraynix) | Java | 1 | — | `2026-11-06T03:37:08Z` | Local Java organism: Fraynix boot shell and browser operator surface. |
 | 70 | [QuantumAIBackup](https://github.com/eyeoverthink/QuantumAIBackup) | Python | 0 | — | `2026-11-04T02:46:26Z` | I need to get every file out of my Quantum AI System.. |
@@ -84,10 +84,10 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 | 78 | [MyAIPartner](https://github.com/eyeoverthink/MyAIPartner) | JavaScript | 1 | — | `2026-10-28T08:41:00Z` | My AI Partner. A single-file chat partner, the starting point for the next build. |
 | 79 | [fraymus-prime-lock-lab](https://github.com/eyeoverthink/fraymus-prime-lock-lab) | HTML | 0 | — | `2026-10-26T00:36:46Z` | Fraymus Prime v2: browser demo of hash-to-prime semiprime locks, Pollard rho factoring,... |
 | 80 | [looseScrew](https://github.com/eyeoverthink/looseScrew) | HTML | 0 | — | `2026-10-22T03:09:17Z` | looseScrew // EyeOverthink Unified Music Channel, 60FPS Video Broadcast Deck, and Inter... |
-| 81 | [fraymus-ultimate-agent](https://github.com/eyeoverthink/fraymus-ultimate-agent) | Makefile | 0 | — | `2026-10-21T20:32:28Z` | Ultimate Money Maker Agent |
+| 81 | [fraymus-ultimate-agent](https://github.com/eyeoverthink/fraymus-ultimate-agent) | Makefile | 1 | — | `2026-10-21T20:32:28Z` | Ultimate Money Maker Agent |
 | 82 | [Fraymus-Engine](https://github.com/eyeoverthink/Fraymus-Engine) | Java | 0 | — | `2026-10-21T07:14:33Z` | — |
 | 83 | [fraymus-brain](https://github.com/eyeoverthink/fraymus-brain) | JavaScript | 0 | — | `2026-10-20T20:21:58Z` | Fraymus brain kernel: Think, ternary weights, and the phi^75 scale ledger. |
-| 84 | [forge-agentic-studio](https://github.com/eyeoverthink/forge-agentic-studio) | HTML | 0 | — | `2026-10-16T10:59:37Z` | FORGE — Agentic Creative Studio where AI agents compete to pitch, build, protect, and d... |
+| 84 | [forge-agentic-studio](https://github.com/eyeoverthink/forge-agentic-studio) | HTML | 1 | — | `2026-10-16T10:59:37Z` | FORGE — Agentic Creative Studio where AI agents compete to pitch, build, protect, and d... |
 | 85 | [glyphsmith](https://github.com/eyeoverthink/glyphsmith) | HTML | 0 | — | `2026-10-16T03:22:40Z` | Variation selector steganography — hide any payload inside a single visible emoji glyph |
 | 86 | [babel-engine](https://github.com/eyeoverthink/babel-engine) | HTML | 0 | — | `2026-10-16T02:37:53Z` | Babel: pre-registered tests of a small emoji-meaning neural engine with functional trai... |
 | 87 | [fraymus-studio](https://github.com/eyeoverthink/fraymus-studio) | HTML | 0 | — | `2026-10-14T10:33:54Z` | FRAYMUS Transmutation Studio — 11 modules, Makefile, agent souls, recursive review. Pro... |
@@ -99,8 +99,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 | 93 | [fraymus-proofs](https://github.com/eyeoverthink/fraymus-proofs) | - | 0 | — | `2026-10-05T02:28:15Z` | FRAYMUS public proof ledger — verify my identity (Ed25519), the phi-seal, and the QHRC ... |
 | 94 | [meta-mind-backup](https://github.com/eyeoverthink/meta-mind-backup) | HTML | 0 | — | `2026-09-18T19:36:48Z` | — |
 | 95 | [Fraynix-Ultimate-Low-Level-Next-Level](https://github.com/eyeoverthink/Fraynix-Ultimate-Low-Level-Next-Level) | - | 0 | — | `2026-09-09T08:30:50Z` | Thhis is my app, Its based on using low level design, to speed up high level design, I ... |
-| 96 | [All-Of-My-Agents](https://github.com/eyeoverthink/All-Of-My-Agents) | - | 0 | — | `2026-09-08T04:49:49Z` | This is the meeting place, collaborations space - and mnedia and data exchange place. I... |
-| 97 | [hermes-agent](https://github.com/eyeoverthink/hermes-agent) | JavaScript | 0 | — | `2026-09-07T03:25:38Z` | My git for hermes backup |
+| 96 | [All-Of-My-Agents](https://github.com/eyeoverthink/All-Of-My-Agents) | - | 1 | — | `2026-09-08T04:49:49Z` | This is the meeting place, collaborations space - and mnedia and data exchange place. I... |
+| 97 | [hermes-agent](https://github.com/eyeoverthink/hermes-agent) | JavaScript | 1 | — | `2026-09-07T03:25:38Z` | My git for hermes backup |
 | 98 | [ai-data-order](https://github.com/eyeoverthink/ai-data-order) | - | 0 | — | `2026-09-05T20:49:38Z` | AI System and order step one. |
 | 99 | [MarioRemake](https://github.com/eyeoverthink/MarioRemake) | Java | 1 | — | `2026-09-05T11:48:54Z` | This is a game engine using the mario brothers sprites. It is fully changable for usgae... |
 | 100 | [fraymus_cloud](https://github.com/eyeoverthink/fraymus_cloud) | HTML | 0 | — | `2026-09-05T08:14:34Z` | This is my agent connection and database. |
