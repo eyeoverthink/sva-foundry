@@ -3,28 +3,6 @@
   "totalPublicRepos": 177,
   "repos": [
     {
-      "name": "jvm-hdops-bytecode",
-      "htmlUrl": "https://github.com/eyeoverthink/jvm-hdops-bytecode",
-      "description": "Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x lxor (0x83) hyperdimensional binding and Java 25 HotSpot benchmarks.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/jvm-hdops-bytecode/",
-      "pushedAt": "2026-12-15T05:11:03Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate-brick",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate-brick",
-      "description": "Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: lossless 256-VS glyph codec, bounds-checked x86 mini-VM, FNV-1a 64 Merkle prover, and spec-valid WASM custom-section builder.",
-      "language": "Java",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/fraymus-ultimate-brick/",
-      "pushedAt": "2026-12-15T05:10:58Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "boardroom",
       "htmlUrl": "https://github.com/eyeoverthink/boardroom",
       "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
@@ -32,40 +10,7 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T05:05:41Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T04:13:06Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T00:35:47Z",
-      "defaultBranch": "master"
-    },
-    {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T00:35:41Z",
+      "pushedAt": "2026-12-15T06:17:50Z",
       "defaultBranch": "main"
     },
     {
@@ -76,7 +21,40 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T00:34:52Z",
+      "pushedAt": "2026-12-15T05:48:56Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T05:47:42Z",
+      "defaultBranch": "master"
+    },
+    {
+      "name": "jvm-hdops-bytecode",
+      "htmlUrl": "https://github.com/eyeoverthink/jvm-hdops-bytecode",
+      "description": "Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x lxor (0x83) hyperdimensional binding and Java 25 HotSpot benchmarks.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/jvm-hdops-bytecode/",
+      "pushedAt": "2026-12-15T05:31:08Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate-brick",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate-brick",
+      "description": "Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: lossless 256-VS glyph codec, bounds-checked x86 mini-VM, FNV-1a 64 Merkle prover, and spec-valid WASM custom-section builder.",
+      "language": "Java",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/fraymus-ultimate-brick/",
+      "pushedAt": "2026-12-15T05:31:03Z",
       "defaultBranch": "main"
     },
     {
@@ -87,7 +65,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/boundary-box-sdk/",
-      "pushedAt": "2026-12-15T00:34:47Z",
+      "pushedAt": "2026-12-15T05:30:42Z",
       "defaultBranch": "main"
     },
     {
@@ -98,7 +76,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/moe-router-micro/",
-      "pushedAt": "2026-12-15T00:34:42Z",
+      "pushedAt": "2026-12-15T05:30:37Z",
       "defaultBranch": "main"
     },
     {
@@ -109,7 +87,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/ecs-data-security-studio/",
-      "pushedAt": "2026-12-15T00:34:36Z",
+      "pushedAt": "2026-12-15T05:30:32Z",
       "defaultBranch": "main"
     },
     {
@@ -120,7 +98,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T00:34:29Z",
+      "pushedAt": "2026-12-15T05:30:27Z",
       "defaultBranch": "main"
     },
     {
@@ -131,7 +109,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T00:34:24Z",
+      "pushedAt": "2026-12-15T05:30:21Z",
       "defaultBranch": "main"
     },
     {
@@ -142,7 +120,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/wasm-vhd-silicon/",
-      "pushedAt": "2026-12-15T00:34:18Z",
+      "pushedAt": "2026-12-15T05:30:16Z",
       "defaultBranch": "main"
     },
     {
@@ -153,7 +131,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/wat-wasm-bridge/",
-      "pushedAt": "2026-12-15T00:34:12Z",
+      "pushedAt": "2026-12-15T05:30:11Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T05:30:05Z",
       "defaultBranch": "main"
     },
     {
@@ -164,7 +153,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-forge-guard/",
-      "pushedAt": "2026-12-15T00:34:06Z",
+      "pushedAt": "2026-12-15T05:30:01Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-15T05:12:25Z",
       "defaultBranch": "main"
     },
     {
