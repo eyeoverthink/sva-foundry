@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T05:27:57Z` | Fraymus systems evolving to full agency. v1 |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T05:08:33Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T06:13:02Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 2 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T05:27:57Z` | Fraymus systems evolving to full agency. v1 |
 | 3 | [BUSY_BEAVER_STANDALONE](https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE) | Python | 0 | — | `2026-12-16T05:08:17Z` | Stand-alone application of busy beaver. |
 | 4 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T00:05:28Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
 | 5 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
