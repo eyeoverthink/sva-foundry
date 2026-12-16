@@ -4,12 +4,12 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-16T18:07:47Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
-| 2 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T18:06:56Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 3 | [writ-gate](https://github.com/eyeoverthink/writ-gate) | JavaScript | 0 | — | `2026-12-16T18:04:43Z` | Zero-dependency signed single-use writs for mutations: HMAC-SHA256 tokens bound to exac... |
-| 4 | [hdc-gate](https://github.com/eyeoverthink/hdc-gate) | JavaScript | 0 | — | `2026-12-16T18:04:41Z` | Zero-dependency hyperdimensional computing: deterministic binary hypervectors, XOR bind... |
-| 5 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-16T17:47:32Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 6 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T17:07:11Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-16T19:04:42Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
+| 2 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-16T19:04:01Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T18:09:31Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 4 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T18:06:56Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
+| 5 | [writ-gate](https://github.com/eyeoverthink/writ-gate) | JavaScript | 0 | — | `2026-12-16T18:04:43Z` | Zero-dependency signed single-use writs for mutations: HMAC-SHA256 tokens bound to exac... |
+| 6 | [hdc-gate](https://github.com/eyeoverthink/hdc-gate) | JavaScript | 0 | — | `2026-12-16T18:04:41Z` | Zero-dependency hyperdimensional computing: deterministic binary hypervectors, XOR bind... |
 | 7 | [BUSY_BEAVER_STANDALONE](https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE) | Python | 0 | — | `2026-12-16T10:05:58Z` | Stand-alone application of busy beaver. |
 | 8 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T07:44:23Z` | Fraymus systems evolving to full agency. v1 |
 | 9 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
