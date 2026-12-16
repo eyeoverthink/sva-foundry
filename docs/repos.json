@@ -3,17 +3,6 @@
   "totalPublicRepos": 179,
   "repos": [
     {
-      "name": "BUSY_BEAVER_STANDALONE",
-      "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
-      "description": "Stand-alone application of busy beaver.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-16T10:05:58Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "a0-native",
       "htmlUrl": "https://github.com/eyeoverthink/a0-native",
       "description": "Zero-container native agent daemon — single background service, operator-owned irreversibility, no Docker. The greater system standing on the agentic-os kernel layer.",
@@ -21,7 +10,7 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-16T09:53:59Z",
+      "pushedAt": "2026-12-16T11:06:02Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +21,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T09:09:26Z",
+      "pushedAt": "2026-12-16T10:08:39Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "BUSY_BEAVER_STANDALONE",
+      "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
+      "description": "Stand-alone application of busy beaver.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T10:05:58Z",
       "defaultBranch": "main"
     },
     {
