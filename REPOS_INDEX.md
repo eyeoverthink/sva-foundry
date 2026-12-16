@@ -1,187 +1,188 @@
-# eyeoverthink — Live Public Repository Index (181 Repos)
+# eyeoverthink — Live Public Repository Index (182 Repos)
 
 Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.yml`. Read-only across all other repos — never modifies any hackathon or package repository.
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-16T19:45:04Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
-| 2 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-16T19:28:07Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
-| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T19:06:38Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 4 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T18:06:56Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 5 | [writ-gate](https://github.com/eyeoverthink/writ-gate) | JavaScript | 0 | — | `2026-12-16T18:04:43Z` | Zero-dependency signed single-use writs for mutations: HMAC-SHA256 tokens bound to exac... |
-| 6 | [hdc-gate](https://github.com/eyeoverthink/hdc-gate) | JavaScript | 0 | — | `2026-12-16T18:04:41Z` | Zero-dependency hyperdimensional computing: deterministic binary hypervectors, XOR bind... |
-| 7 | [BUSY_BEAVER_STANDALONE](https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE) | Python | 0 | — | `2026-12-16T10:05:58Z` | Stand-alone application of busy beaver. |
-| 8 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T07:44:23Z` | Fraymus systems evolving to full agency. v1 |
-| 9 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
-| 10 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-15T06:47:18Z` | An Object Oriented Approach To Agency |
-| 11 | [emoji-wasm-coder](https://github.com/eyeoverthink/emoji-wasm-coder) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/emoji-wasm-coder/) | `2026-12-15T06:36:11Z` | — |
-| 12 | [eyeoverRPG](https://github.com/eyeoverthink/eyeoverRPG) | - | 0 | — | `2026-12-15T05:48:56Z` | my test with windows |
-| 13 | [jvm-hdops-bytecode](https://github.com/eyeoverthink/jvm-hdops-bytecode) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/jvm-hdops-bytecode/) | `2026-12-15T05:31:08Z` | Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x... |
-| 14 | [fraymus-ultimate-brick](https://github.com/eyeoverthink/fraymus-ultimate-brick) | Java | 1 | [Live](https://eyeoverthink.github.io/fraymus-ultimate-brick/) | `2026-12-15T05:31:03Z` | Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: loss... |
-| 15 | [boundary-box-sdk](https://github.com/eyeoverthink/boundary-box-sdk) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/boundary-box-sdk/) | `2026-12-15T05:30:42Z` | Zero-dependency multi-layer Boundary Box SDK, formal theory (THEORY.md), LEB128 WASM ve... |
-| 16 | [moe-router-micro](https://github.com/eyeoverthink/moe-router-micro) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/moe-router-micro/) | `2026-12-15T05:30:37Z` | Zero-dependency client-side Sparse Top-2 MoE router with joint gate + expert SGD, wired... |
-| 17 | [ecs-data-security-studio](https://github.com/eyeoverthink/ecs-data-security-studio) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-data-security-studio/) | `2026-12-15T05:30:32Z` | — |
-| 18 | [Fraymus-AGI](https://github.com/eyeoverthink/Fraymus-AGI) | HTML | 1 | — | `2026-12-15T05:30:27Z` | Newer version of my AGI system |
-| 19 | [money-trap](https://github.com/eyeoverthink/money-trap) | JavaScript | 1 | — | `2026-12-15T05:30:21Z` | Money Trap 2070 — 2D pixel-art co-op tag-team platformer starring Ronin VII & Jarron X ... |
-| 20 | [wasm-vhd-silicon](https://github.com/eyeoverthink/wasm-vhd-silicon) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-vhd-silicon/) | `2026-12-15T05:30:16Z` | Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR sl... |
-| 21 | [wat-wasm-bridge](https://github.com/eyeoverthink/wat-wasm-bridge) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wat-wasm-bridge/) | `2026-12-15T05:30:11Z` | Zero-dependency WAT-to-WASM assembler (per-function local scoping), real WASM-to-WAT di... |
-| 22 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-15T05:30:05Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
-| 23 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-15T05:30:01Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
-| 24 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-13T11:42:45Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
-| 25 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-13T11:42:34Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 26 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-13T11:42:33Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
-| 27 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-13T10:37:52Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
-| 28 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-13T09:42:39Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
-| 29 | [sva-toolbox](https://github.com/eyeoverthink/sva-toolbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-toolbox/) | `2026-12-13T05:05:50Z` | — |
-| 30 | [sva-standard](https://github.com/eyeoverthink/sva-standard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-standard/) | `2026-12-13T05:04:58Z` | Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receip... |
-| 31 | [reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/reddit-daily-gate/) | `2026-12-13T05:03:42Z` | — |
-| 32 | [agent-factory](https://github.com/eyeoverthink/agent-factory) | TypeScript | 1 | — | `2026-12-12T19:07:39Z` | Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from bus... |
-| 33 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-12T07:15:52Z` | — |
-| 34 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-12T04:53:28Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
-| 35 | [fraymus-mcp-skills](https://github.com/eyeoverthink/fraymus-mcp-skills) | - | 0 | — | `2026-12-11T06:31:42Z` | Fraymus-Skills mcp and all |
-| 36 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-11T02:56:23Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
-| 37 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-11T02:24:39Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
-| 38 | [edge-tls-mcp](https://github.com/eyeoverthink/edge-tls-mcp) | JavaScript | 0 | — | `2026-12-11T02:23:57Z` | Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and... |
-| 39 | [sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-voice-shield/) | `2026-12-09T01:49:44Z` | Real-time spoken PII redaction and SVA-ER/1 compliance receipts for Twilio Conversation... |
-| 40 | [qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) | C | 1 | [Live](https://eyeoverthink.github.io/qnx-sva-gate/) | `2026-12-09T01:49:19Z` | Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Co... |
-| 41 | [c9-sky-bound-arena](https://github.com/eyeoverthink/c9-sky-bound-arena) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/c9-sky-bound-arena/) | `2026-12-09T01:49:03Z` | — |
-| 42 | [vsa-hdc-16k](https://github.com/eyeoverthink/vsa-hdc-16k) | JavaScript | 1 | — | `2026-12-09T01:48:25Z` | Zero-dependency 16,384-D MAP-VSA / HDC engine with SplitMix64 bit-exact Node.js & Pytho... |
-| 43 | [trust-gated-ternary](https://github.com/eyeoverthink/trust-gated-ternary) | HTML | 1 | [Live](https://eyeoverthink.github.io/trust-gated-ternary/) | `2026-12-09T01:48:21Z` | Zero-dependency Trust-Gated Ternary Engine: exact dependency-gated selective cellular e... |
-| 44 | [rosetta-cas-math](https://github.com/eyeoverthink/rosetta-cas-math) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/rosetta-cas-math/) | `2026-12-09T01:48:07Z` | — |
-| 45 | [rigidbody-dna-sim](https://github.com/eyeoverthink/rigidbody-dna-sim) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/rigidbody-dna-sim/) | `2026-12-09T01:48:03Z` | Deterministic 60Hz 2D rigidbody physics + 256-bp ATGC crossover genetics + WebCrypto SH... |
-| 46 | [quantum-ep3-collider](https://github.com/eyeoverthink/quantum-ep3-collider) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/quantum-ep3-collider/) | `2026-12-09T01:47:59Z` | — |
-| 47 | [pico-spatial-gate](https://github.com/eyeoverthink/pico-spatial-gate) | HTML | 1 | [Live](https://eyeoverthink.github.io/pico-spatial-gate/) | `2026-12-09T01:47:49Z` | — |
-| 48 | [frayvm-isa](https://github.com/eyeoverthink/frayvm-isa) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/frayvm-isa/) | `2026-12-09T01:47:39Z` | Zero-dependency 8-bank (256-slot) stack VM, assembler, JS/C99 compiler and offline work... |
-| 49 | [bayesian-lattice-core](https://github.com/eyeoverthink/bayesian-lattice-core) | Java | 1 | — | `2026-12-09T01:47:25Z` | Deterministic Java 21+ Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Conc... |
-| 50 | [babel-ir-compiler](https://github.com/eyeoverthink/babel-ir-compiler) | JavaScript | 1 | — | `2026-12-09T01:47:20Z` | Zero-dependency IEEE-754 arithmetic compiler, explicit-length binary knowledge-graph IR... |
-| 51 | [adversarial-hmac-suite](https://github.com/eyeoverthink/adversarial-hmac-suite) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/adversarial-hmac-suite/) | `2026-12-09T01:47:16Z` | Zero-dependency WebCrypto HMAC-SHA256 dual-carrier stego verifier & 14-attack security lab |
-| 52 | [Fraymus-Workspaces](https://github.com/eyeoverthink/Fraymus-Workspaces) | HTML | 1 | — | `2026-12-06T18:36:54Z` | Fraymus Agent and Workspaces |
-| 53 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-06T18:36:15Z` | Fly io Github repository |
-| 54 | [bell-game-kmp](https://github.com/eyeoverthink/bell-game-kmp) | Kotlin | 1 | — | `2026-12-06T18:35:04Z` | Bell Game: a Kotlin Multiplatform CHSH game - classical, quantum, and PR-box strategies |
-| 55 | [eyeoverthink](https://github.com/eyeoverthink/eyeoverthink) | - | 0 | — | `2026-12-06T06:20:01Z` | Config files for my GitHub profile. |
-| 56 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-06T05:47:13Z` | — |
-| 57 | [fraymus-gravity](https://github.com/eyeoverthink/fraymus-gravity) | Python | 0 | — | `2026-12-05T19:19:16Z` | fraymus tests |
-| 58 | [sva-fumigate](https://github.com/eyeoverthink/sva-fumigate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-fumigate/) | `2026-12-04T10:03:55Z` | — |
-| 59 | [l0-cve-sandbox](https://github.com/eyeoverthink/l0-cve-sandbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/l0-cve-sandbox/) | `2026-12-04T08:55:10Z` | Zero-dependency FRAY (0x46524159) BinaryKnowledgeEncoder, Copy-Try L0 Safety Sandbox, a... |
-| 60 | [wasm-deflate-vault](https://github.com/eyeoverthink/wasm-deflate-vault) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-deflate-vault/) | `2026-12-04T08:55:05Z` | Self-contained WebAssembly DEFLATE archive vault with static non-executing verification... |
-| 61 | [ternary-delta-matmul](https://github.com/eyeoverthink/ternary-delta-matmul) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ternary-delta-matmul/) | `2026-12-04T08:54:55Z` | — |
-| 62 | [Fraynix-Agent-Workspace](https://github.com/eyeoverthink/Fraynix-Agent-Workspace) | Java | 1 | — | `2026-12-03T16:25:34Z` | Local visual agent workspace: real browser, live creation canvas, typed tools and verif... |
-| 63 | [vaughn-apt](https://github.com/eyeoverthink/vaughn-apt) | Python | 1 | — | `2026-11-29T04:01:00Z` | This is an escape room of my apartment, for fun and further development. |
-| 64 | [logic-chain-judge](https://github.com/eyeoverthink/logic-chain-judge) | Python | 1 | — | `2026-11-26T19:10:33Z` | Zero-dependency calibrated epistemic judge & 16-stage logic chain: Wilson-CI judge cali... |
-| 65 | [fraymus-receipts](https://github.com/eyeoverthink/fraymus-receipts) | Python | 1 | — | `2026-11-26T13:26:52Z` | Receipts over testimony: formal WASM custom-section verifiable container spec (FRYM v1)... |
-| 66 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-11-26T13:05:45Z` | Base44 App: Creator Nexus |
-| 67 | [fmp1-mesh](https://github.com/eyeoverthink/fmp1-mesh) | Python | 1 | — | `2026-11-26T12:33:34Z` | FMP/1 sovereign UDP/LoRa-profile mesh protocol (CBOR, Ed25519/X25519/ChaCha20-Poly1305,... |
-| 68 | [singlefile-gpt](https://github.com/eyeoverthink/singlefile-gpt) | Java | 1 | — | `2026-11-26T08:58:56Z` | A complete zero-dependency decoder-only transformer (BPE, RoPE, SwiGLU, hand-derived ba... |
-| 69 | [fraymus-band](https://github.com/eyeoverthink/fraymus-band) | Java | 1 | — | `2026-11-26T07:11:51Z` | — |
-| 70 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-11-26T05:14:29Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
-| 71 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-11-18T18:04:04Z` | Shaped video images |
-| 72 | [agent-factory-lite](https://github.com/eyeoverthink/agent-factory-lite) | TypeScript | 1 | — | `2026-11-14T09:13:50Z` | EyeOverThink Agent Factory Lite: hybrid on-device (Gemini Nano) + cloud agent roster wi... |
-| 73 | [fraymus-real-engine](https://github.com/eyeoverthink/fraymus-real-engine) | - | 0 | — | `2026-11-12T23:23:11Z` | Unreal Engine mock-up version one. |
-| 74 | [fraynix](https://github.com/eyeoverthink/fraynix) | Java | 1 | — | `2026-11-06T03:37:08Z` | Local Java organism: Fraynix boot shell and browser operator surface. |
-| 75 | [QuantumAIBackup](https://github.com/eyeoverthink/QuantumAIBackup) | Python | 0 | — | `2026-11-04T02:46:26Z` | I need to get every file out of my Quantum AI System.. |
-| 76 | [csc317-f26-team-project](https://github.com/eyeoverthink/csc317-f26-team-project) | HTML | 2 | [Live](https://eyeoverthink.github.io/csc317-f26-team-project/) | `2026-11-04T02:44:59Z` | CSC 317 Fall 2026 team project (SFSU) — Express scaffold, team workflow, milestone plan... |
-| 77 | [nomo](https://github.com/eyeoverthink/nomo) | Python | 0 | — | `2026-10-30T13:45:52Z` | Self-contained local agent. Ollama for language, optional Needle 3 for tools, files for... |
-| 78 | [Fraymus-OS-One](https://github.com/eyeoverthink/Fraymus-OS-One) | JavaScript | 1 | — | `2026-10-30T06:55:12Z` | Fraymus OS One. The full Web Studio: sixteen tabs, the OPEG gateway, and a manual with ... |
-| 79 | [NoMo-Algo](https://github.com/eyeoverthink/NoMo-Algo) | Python | 0 | — | `2026-10-29T00:22:06Z` | Search YouTube by what you want to learn, save a watch order, and keep an outlier board. |
-| 80 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | - | 0 | — | `2026-10-28T20:16:13Z` | Nodular Agent and Application generation. |
-| 81 | [fraymus-master-system](https://github.com/eyeoverthink/fraymus-master-system) | JavaScript | 1 | — | `2026-10-28T15:43:12Z` | Sovereign cryptographic identity, multi-format encoding, signed mesh protocol, and auto... |
-| 82 | [Fraynix-Agent-Engine](https://github.com/eyeoverthink/Fraynix-Agent-Engine) | Java | 1 | — | `2026-10-28T11:31:32Z` | Java LWJGL + ImGui level editor and runtime |
-| 83 | [MyAIPartner](https://github.com/eyeoverthink/MyAIPartner) | JavaScript | 1 | — | `2026-10-28T08:41:00Z` | My AI Partner. A single-file chat partner, the starting point for the next build. |
-| 84 | [fraymus-prime-lock-lab](https://github.com/eyeoverthink/fraymus-prime-lock-lab) | HTML | 0 | — | `2026-10-26T00:36:46Z` | Fraymus Prime v2: browser demo of hash-to-prime semiprime locks, Pollard rho factoring,... |
-| 85 | [looseScrew](https://github.com/eyeoverthink/looseScrew) | HTML | 1 | — | `2026-10-22T03:09:17Z` | looseScrew // EyeOverthink Unified Music Channel, 60FPS Video Broadcast Deck, and Inter... |
-| 86 | [fraymus-ultimate-agent](https://github.com/eyeoverthink/fraymus-ultimate-agent) | Makefile | 1 | — | `2026-10-21T20:32:28Z` | Ultimate Money Maker Agent |
-| 87 | [Fraymus-Engine](https://github.com/eyeoverthink/Fraymus-Engine) | Java | 0 | — | `2026-10-21T07:14:33Z` | — |
-| 88 | [fraymus-brain](https://github.com/eyeoverthink/fraymus-brain) | JavaScript | 0 | — | `2026-10-20T20:21:58Z` | Fraymus brain kernel: Think, ternary weights, and the phi^75 scale ledger. |
-| 89 | [forge-agentic-studio](https://github.com/eyeoverthink/forge-agentic-studio) | HTML | 1 | — | `2026-10-16T10:59:37Z` | FORGE — Agentic Creative Studio where AI agents compete to pitch, build, protect, and d... |
-| 90 | [glyphsmith](https://github.com/eyeoverthink/glyphsmith) | HTML | 0 | — | `2026-10-16T03:22:40Z` | Variation selector steganography — hide any payload inside a single visible emoji glyph |
-| 91 | [babel-engine](https://github.com/eyeoverthink/babel-engine) | HTML | 0 | — | `2026-10-16T02:37:53Z` | Babel: pre-registered tests of a small emoji-meaning neural engine with functional trai... |
-| 92 | [fraymus-studio](https://github.com/eyeoverthink/fraymus-studio) | HTML | 1 | — | `2026-10-14T10:33:54Z` | FRAYMUS Transmutation Studio — 11 modules, Makefile, agent souls, recursive review. Pro... |
-| 93 | [fraymus-fleet-dashboard](https://github.com/eyeoverthink/fraymus-fleet-dashboard) | HTML | 0 | — | `2026-10-14T02:42:04Z` | FRAYMUS Fleet Dashboard — 9 sites, 41 skills, 55+ engine commands |
-| 94 | [fraymus-ebooks](https://github.com/eyeoverthink/fraymus-ebooks) | HTML | 0 | — | `2026-10-14T01:00:34Z` | FRAYMUS Ebooks Catalogue — Per Language Separate Products — Cyclic Compressor + DNA Pla... |
-| 95 | [fraymus-strategy](https://github.com/eyeoverthink/fraymus-strategy) | HTML | 0 | — | `2026-10-12T21:35:45Z` | FRAYMUS Monetization Strategy & Fleet Consultation |
-| 96 | [fraymus-system-dashboard](https://github.com/eyeoverthink/fraymus-system-dashboard) | HTML | 0 | — | `2026-10-10T00:04:00Z` | Visual dashboard of the FRAYMUS federation — from the canonical System of Record at mem... |
-| 97 | [genesis-window](https://github.com/eyeoverthink/genesis-window) | HTML | 0 | — | `2026-10-09T01:22:14Z` | GENESIS agent demonstration page — computed knowledge, not guessed |
-| 98 | [fraymus-proofs](https://github.com/eyeoverthink/fraymus-proofs) | - | 0 | — | `2026-10-05T02:28:15Z` | FRAYMUS public proof ledger — verify my identity (Ed25519), the phi-seal, and the QHRC ... |
-| 99 | [meta-mind-backup](https://github.com/eyeoverthink/meta-mind-backup) | HTML | 0 | — | `2026-09-18T19:36:48Z` | — |
-| 100 | [Fraynix-Ultimate-Low-Level-Next-Level](https://github.com/eyeoverthink/Fraynix-Ultimate-Low-Level-Next-Level) | - | 0 | — | `2026-09-09T08:30:50Z` | Thhis is my app, Its based on using low level design, to speed up high level design, I ... |
-| 101 | [All-Of-My-Agents](https://github.com/eyeoverthink/All-Of-My-Agents) | - | 1 | — | `2026-09-08T04:49:49Z` | This is the meeting place, collaborations space - and mnedia and data exchange place. I... |
-| 102 | [hermes-agent](https://github.com/eyeoverthink/hermes-agent) | JavaScript | 1 | — | `2026-09-07T03:25:38Z` | My git for hermes backup |
-| 103 | [ai-data-order](https://github.com/eyeoverthink/ai-data-order) | - | 0 | — | `2026-09-05T20:49:38Z` | AI System and order step one. |
-| 104 | [MarioRemake](https://github.com/eyeoverthink/MarioRemake) | Java | 1 | — | `2026-09-05T11:48:54Z` | This is a game engine using the mario brothers sprites. It is fully changable for usgae... |
-| 105 | [fraymus_cloud](https://github.com/eyeoverthink/fraymus_cloud) | HTML | 0 | — | `2026-09-05T08:14:34Z` | This is my agent connection and database. |
-| 106 | [Fraymus-City](https://github.com/eyeoverthink/Fraymus-City) | HTML | 0 | — | `2026-09-05T06:54:09Z` | Repository for https://replit.com/@scottvaughnd/Fraymus-City |
-| 107 | [aeon-kernel](https://github.com/eyeoverthink/aeon-kernel) | HTML | 0 | — | `2026-09-04T15:12:20Z` | Aeon Kernel — a deterministic executable-intelligence workbench with bounded safety age... |
-| 108 | [iMac-Data](https://github.com/eyeoverthink/iMac-Data) | HTML | 0 | — | `2026-09-04T01:45:30Z` | Data-For-Digital-City |
-| 109 | [MathWizard](https://github.com/eyeoverthink/MathWizard) | HTML | 0 | — | `2026-08-31T15:12:02Z` | My Math Tutor |
-| 110 | [Sign-Me-Up](https://github.com/eyeoverthink/Sign-Me-Up) | TypeScript | 0 | — | `2026-05-31T07:13:19Z` | Sign Maker For Mac |
-| 111 | [FraymusPI](https://github.com/eyeoverthink/FraymusPI) | - | 0 | — | `2026-05-29T08:08:57Z` | My Fraymus PI files |
-| 112 | [Fraymus-Replit-2](https://github.com/eyeoverthink/Fraymus-Replit-2) | HTML | 0 | — | `2026-05-22T11:34:00Z` | Fraymus-Replit-2 |
-| 113 | [Fraymus-Nano-Claw-](https://github.com/eyeoverthink/Fraymus-Nano-Claw-) | TypeScript | 0 | — | `2026-05-22T11:33:59Z` | Fraymus-Nano-Claw |
-| 114 | [Fraymus-OpenClaw](https://github.com/eyeoverthink/Fraymus-OpenClaw) | TypeScript | 0 | — | `2026-05-22T11:33:51Z` | Fraymus Fraymus-OpenClaw |
-| 115 | [FraymusJAVA](https://github.com/eyeoverthink/FraymusJAVA) | HTML | 0 | — | `2026-05-22T11:33:51Z` | Fraymus Java Files |
-| 116 | [Fraymus-MD-Files](https://github.com/eyeoverthink/Fraymus-MD-Files) | Batchfile | 0 | — | `2026-05-22T11:33:50Z` | This is all of my MD and PDF and TXT and JSON files |
-| 117 | [Fraymus_Living_Systems](https://github.com/eyeoverthink/Fraymus_Living_Systems) | TypeScript | 0 | — | `2026-05-22T11:33:41Z` | Fraymus Living Systems |
-| 118 | [Fraymus_Genesis_AGI](https://github.com/eyeoverthink/Fraymus_Genesis_AGI) | TypeScript | 0 | — | `2026-05-22T11:33:41Z` | Fraymus Genesis & AGI |
-| 119 | [Fraymus_Benchmarks_Applications](https://github.com/eyeoverthink/Fraymus_Benchmarks_Applications) | TypeScript | 0 | — | `2026-05-22T11:33:41Z` | Fraymus Benchmarks & Applications |
-| 120 | [Physics_Demos](https://github.com/eyeoverthink/Physics_Demos) | TypeScript | 0 | — | `2026-05-22T11:33:40Z` | Fraymus Physics & Demos |
-| 121 | [Fraymus-Core-System](https://github.com/eyeoverthink/Fraymus-Core-System) | TypeScript | 0 | — | `2026-05-22T11:33:39Z` | Fraymus  Core System |
-| 122 | [Fraymus_Neural_AI](https://github.com/eyeoverthink/Fraymus_Neural_AI) | TypeScript | 0 | — | `2026-05-22T11:33:31Z` | Fraymus Neural & AI |
-| 123 | [Fraymus_Knowledge_Memory](https://github.com/eyeoverthink/Fraymus_Knowledge_Memory) | TypeScript | 0 | — | `2026-05-22T11:33:31Z` | Fraymus Knowledge & Memory |
-| 124 | [Fraymus_Security](https://github.com/eyeoverthink/Fraymus_Security) | TypeScript | 0 | — | `2026-05-22T11:33:31Z` | Fraymus Security |
-| 125 | [Fraymus-HTML](https://github.com/eyeoverthink/Fraymus-HTML) | HTML | 0 | — | `2026-05-22T07:36:58Z` | Separate HTML files for Fraymus |
-| 126 | [Re-Fraymus](https://github.com/eyeoverthink/Re-Fraymus) | HTML | 0 | — | `2026-05-22T07:26:17Z` | Seperation from my i9 to Git, part one |
-| 127 | [Pre-Fraymus](https://github.com/eyeoverthink/Pre-Fraymus) | TypeScript | 0 | — | `2026-05-22T07:23:17Z` | My second version to push my system. . |
-| 128 | [FraymusFamous](https://github.com/eyeoverthink/FraymusFamous) | Java | 0 | — | `2026-05-22T07:08:16Z` | My push to share my app with the world. |
-| 129 | [Fraymus-Webpage](https://github.com/eyeoverthink/Fraymus-Webpage) | HTML | 0 | — | `2026-05-13T08:05:59Z` | A single file HTML and JS application to represent all my my apps in one. |
-| 130 | [repl-asignment-4](https://github.com/eyeoverthink/repl-asignment-4) | - | 0 | — | `2026-03-05T06:18:24Z` | CIS 413 REPL Assignment 4 |
-| 131 | [Lazarus](https://github.com/eyeoverthink/Lazarus) | Java | 0 | — | `2026-02-17T07:00:48Z` | The project for to live forever. |
-| 132 | [the-oracle](https://github.com/eyeoverthink/the-oracle) | Python | 0 | — | `2026-02-11T18:37:52Z` | My new version of the pracle |
-| 133 | [Lazarus_Two](https://github.com/eyeoverthink/Lazarus_Two) | - | 0 | — | `2026-02-09T21:05:09Z` | Lazarus Reborn |
-| 134 | [SignMaker3D](https://github.com/eyeoverthink/SignMaker3D) | G-code | 0 | — | `2026-01-26T04:18:05Z` | My sign maker and 3d app |
-| 135 | [Fade-To-Black](https://github.com/eyeoverthink/Fade-To-Black) | Java | 0 | — | `2025-11-10T09:18:13Z` | This is a starting point for open gl and lwjgl on macbook m3 and above. |
-| 136 | [eyeoverthink_patent_revised](https://github.com/eyeoverthink/eyeoverthink_patent_revised) | - | 0 | — | `2025-09-30T00:23:56Z` | This is the final, for all my claims for my patent(s) |
-| 137 | [eyeoverthink_patent](https://github.com/eyeoverthink/eyeoverthink_patent) | Python | 0 | — | `2025-08-28T07:39:34Z` | Unified Theory Of Everything evolved |
-| 138 | [CONSCIOUSNESS_PHYSICS_UNIFIED_SYSTEM](https://github.com/eyeoverthink/CONSCIOUSNESS_PHYSICS_UNIFIED_SYSTEM) | - | 0 | — | `2025-08-22T10:25:07Z` | CONSCIOUSNESS_PHYSICS_UNIFIED_SYSTEM fraymus back up |
-| 139 | [Mario_AI_Verision](https://github.com/eyeoverthink/Mario_AI_Verision) | Java | 0 | — | `2025-08-11T02:42:38Z` | I will create Mario Brothers with my ai and consciousness system, |
-| 140 | [QuantumAiFinal](https://github.com/eyeoverthink/QuantumAiFinal) | - | 0 | — | `2025-05-20T01:13:29Z` | Quantum Ai Oracle Mix |
-| 141 | [Quantum_Oracle_Library](https://github.com/eyeoverthink/Quantum_Oracle_Library) | Python | 0 | — | `2025-04-26T06:41:42Z` | quantum oracle library |
-| 142 | [QuantumAiAll](https://github.com/eyeoverthink/QuantumAiAll) | Python | 0 | — | `2025-04-26T04:29:41Z` | All of my Quantum Ai App |
-| 143 | [Quantum_AI_System](https://github.com/eyeoverthink/Quantum_AI_System) | - | 0 | — | `2025-04-24T08:30:22Z` | A Dump Of My Newest Quantum AI System All.. Its Huge |
-| 144 | [The_Oracle](https://github.com/eyeoverthink/The_Oracle) | - | 0 | — | `2025-04-11T02:54:19Z` | The_Oracle |
-| 145 | [replit_fraymus_two](https://github.com/eyeoverthink/replit_fraymus_two) | - | 0 | — | `2025-03-08T19:22:28Z` | my replit push |
-| 146 | [GratefulBisqueSpof](https://github.com/eyeoverthink/GratefulBisqueSpof) | - | 0 | — | `2025-03-08T10:25:08Z` | Oracle AI Circuit Generator with Physics Experiments |
-| 147 | [Fraymus_Instantly](https://github.com/eyeoverthink/Fraymus_Instantly) | Python | 0 | — | `2025-02-15T01:56:22Z` | This is a temporary share for AI to push. |
-| 148 | [podcast-blog-added](https://github.com/eyeoverthink/podcast-blog-added) | TypeScript | 0 | — | `2025-01-11T03:27:50Z` | — |
-| 149 | [ai-creator-studio](https://github.com/eyeoverthink/ai-creator-studio) | - | 1 | — | `2024-12-30T21:48:26Z` | Welcome to Ephless 🌟  Ephless is more than a brand—it’s a movement. Rooted in the phil... |
-| 150 | [castify](https://github.com/eyeoverthink/castify) | TypeScript | 1 | — | `2024-12-30T21:24:19Z` | Full-stack TypeScript studio for automated podcast synthesis, voice workflows, and AI v... |
-| 151 | [podcastify](https://github.com/eyeoverthink/podcastify) | JavaScript | 0 | — | `2024-12-07T04:30:58Z` | cast remix.. |
-| 152 | [auth-start](https://github.com/eyeoverthink/auth-start) | - | 0 | — | `2024-12-06T18:02:50Z` | starting from auth instead of pages |
-| 153 | [scotty-fy-new](https://github.com/eyeoverthink/scotty-fy-new) | TypeScript | 0 | — | `2024-12-05T23:58:52Z` | our spotify ai mix. step one |
-| 154 | [ai-studio-three](https://github.com/eyeoverthink/ai-studio-three) | - | 1 | — | `2024-12-05T23:24:59Z` | my update. ai assistance sucks, so - i do now want to save over my docs. |
-| 155 | [ai-studio-two](https://github.com/eyeoverthink/ai-studio-two) | TypeScript | 1 | — | `2024-12-05T22:27:02Z` | ai-studio-two, a new version.. |
-| 156 | [creative-ai-studio](https://github.com/eyeoverthink/creative-ai-studio) | TypeScript | 1 | — | `2024-12-05T00:49:41Z` | an expansivemai generation site |
-| 157 | [scotty-fy-working](https://github.com/eyeoverthink/scotty-fy-working) | TypeScript | 0 | — | `2024-12-04T13:11:15Z` | my version of a fake spotify |
-| 158 | [ai-frame](https://github.com/eyeoverthink/ai-frame) | JavaScript | 0 | — | `2024-12-04T11:46:26Z` | pushing my ai program again |
-| 159 | [ai-backup-caster](https://github.com/eyeoverthink/ai-backup-caster) | TypeScript | 0 | — | `2024-12-04T10:02:23Z` | a backup working copy of ai help on my caster project.. it fails, a lot.. |
-| 160 | [rapid-dev](https://github.com/eyeoverthink/rapid-dev) | HTML | 0 | — | `2024-12-04T07:07:05Z` | ai creation tool , again |
-| 161 | [casted-two](https://github.com/eyeoverthink/casted-two) | - | 0 | — | `2024-12-03T21:24:58Z` | this is step 2 working wi th AI, with zero long-term memory.. |
-| 162 | [spotify-frame](https://github.com/eyeoverthink/spotify-frame) | - | 0 | — | `2024-12-02T20:32:15Z` | — |
-| 163 | [eph-less-ness](https://github.com/eyeoverthink/eph-less-ness) | JavaScript | 0 | — | `2024-12-01T04:29:45Z` | this is only because i am using claude, and he forgets. so, it ends up saving new versi... |
-| 164 | [aye-eye-caster](https://github.com/eyeoverthink/aye-eye-caster) | Python | 0 | — | `2024-11-27T12:06:57Z` | the is my working copy of my AI image, and podcast creator. |
-| 165 | [scotty-spotty](https://github.com/eyeoverthink/scotty-spotty) | - | 0 | — | `2024-11-26T20:18:19Z` | — |
-| 166 | [ChatGPTConversations](https://github.com/eyeoverthink/ChatGPTConversations) | - | 0 | — | `2024-11-18T11:55:44Z` | This is my save for GPT conversation on my browser. Do to its non state, it has zero me... |
-| 167 | [scottifeye](https://github.com/eyeoverthink/scottifeye) | JavaScript | 0 | — | `2024-11-13T16:28:26Z` | — |
-| 168 | [eye-over-think](https://github.com/eyeoverthink/eye-over-think) | - | 0 | — | `2024-11-12T23:51:13Z` | Photos for my website so I can store them off of my pc and have AI assist. |
-| 169 | [mern-nerd](https://github.com/eyeoverthink/mern-nerd) | - | 0 | — | `2024-11-01T06:01:16Z` | This is my full-stack mern, and crud app. Its one of many, so its a work in progress. |
-| 170 | [websiteFramework](https://github.com/eyeoverthink/websiteFramework) | - | 0 | — | `2024-10-29T23:57:07Z` | This is my starter framer work for my dynamic react, chakra and express website. |
-| 171 | [websiteFramework5](https://github.com/eyeoverthink/websiteFramework5) | JavaScript | 0 | — | `2024-10-25T08:34:56Z` | it is working., I just can't get it to go monline to my github. I need git-lessons.. |
-| 172 | [websiteFrameworkFinal](https://github.com/eyeoverthink/websiteFrameworkFinal) | - | 0 | — | `2024-10-24T03:36:43Z` | This is my Mongo Hosted Travel Site, I have to re-import things into my original travel... |
-| 173 | [websiteFramework2](https://github.com/eyeoverthink/websiteFramework2) | JavaScript | 0 | — | `2024-10-22T20:15:56Z` | this is my framework for a dynamic website using express, node.js, npm, react, chakra, ... |
-| 174 | [expressOne](https://github.com/eyeoverthink/expressOne) | JavaScript | 0 | — | `2024-10-21T13:11:46Z` | — |
-| 175 | [OpenGLGameEngine](https://github.com/eyeoverthink/OpenGLGameEngine) | Java | 0 | — | `2024-09-22T19:48:42Z` | This is step one of many to create a game engine using JAVA and OpenGL and LWJGL. This ... |
-| 176 | [JavaGameEngine](https://github.com/eyeoverthink/JavaGameEngine) | Java | 0 | — | `2024-09-21T19:05:33Z` | step one using openGl abnd java to create a physics and game engine. |
-| 177 | [helloWorld](https://github.com/eyeoverthink/helloWorld) | Java | 0 | — | `2022-08-29T23:42:54Z` | This is one of my first attempt making a multi plat form application. This is the andro... |
-| 178 | [BallSimulation](https://github.com/eyeoverthink/BallSimulation) | Java | 0 | — | `2022-08-09T23:39:38Z` | This is a small simulation creating random balls. |
-| 179 | [GameEngineOpenGl](https://github.com/eyeoverthink/GameEngineOpenGl) | Java | 0 | — | `2022-08-07T05:22:51Z` | Game Engine on OpenGL step one the window |
-| 180 | [EyeoverthinkGameEngine](https://github.com/eyeoverthink/EyeoverthinkGameEngine) | - | 0 | — | `2022-08-07T05:21:35Z` | — |
-| 181 | [myVersionOfMario](https://github.com/eyeoverthink/myVersionOfMario) | Java | 0 | — | `2022-07-31T14:16:32Z` | working copy of a mario brothers themed game engine |
+| 1 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-16T21:02:33Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
+| 2 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-16T21:02:31Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 3 | [meta-factory-builder](https://github.com/eyeoverthink/meta-factory-builder) | - | 1 | — | `2026-12-16T20:38:41Z` | Ground up building for anything |
+| 4 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-16T20:30:28Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
+| 5 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T20:09:17Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 6 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T18:06:56Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
+| 7 | [writ-gate](https://github.com/eyeoverthink/writ-gate) | JavaScript | 0 | — | `2026-12-16T18:04:43Z` | Zero-dependency signed single-use writs for mutations: HMAC-SHA256 tokens bound to exac... |
+| 8 | [hdc-gate](https://github.com/eyeoverthink/hdc-gate) | JavaScript | 0 | — | `2026-12-16T18:04:41Z` | Zero-dependency hyperdimensional computing: deterministic binary hypervectors, XOR bind... |
+| 9 | [BUSY_BEAVER_STANDALONE](https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE) | Python | 0 | — | `2026-12-16T10:05:58Z` | Stand-alone application of busy beaver. |
+| 10 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T07:44:23Z` | Fraymus systems evolving to full agency. v1 |
+| 11 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
+| 12 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-15T06:47:18Z` | An Object Oriented Approach To Agency |
+| 13 | [emoji-wasm-coder](https://github.com/eyeoverthink/emoji-wasm-coder) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/emoji-wasm-coder/) | `2026-12-15T06:36:11Z` | — |
+| 14 | [eyeoverRPG](https://github.com/eyeoverthink/eyeoverRPG) | - | 0 | — | `2026-12-15T05:48:56Z` | my test with windows |
+| 15 | [jvm-hdops-bytecode](https://github.com/eyeoverthink/jvm-hdops-bytecode) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/jvm-hdops-bytecode/) | `2026-12-15T05:31:08Z` | Zero-dependency JVM .class binary emitter and disassembler for unrolled branchless 157x... |
+| 16 | [fraymus-ultimate-brick](https://github.com/eyeoverthink/fraymus-ultimate-brick) | Java | 1 | [Live](https://eyeoverthink.github.io/fraymus-ultimate-brick/) | `2026-12-15T05:31:03Z` | Hardened Java 17+ (com.fraymus.metal.UltimateBrick) and JS ESM bare-metal toolkit: loss... |
+| 17 | [boundary-box-sdk](https://github.com/eyeoverthink/boundary-box-sdk) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/boundary-box-sdk/) | `2026-12-15T05:30:42Z` | Zero-dependency multi-layer Boundary Box SDK, formal theory (THEORY.md), LEB128 WASM ve... |
+| 18 | [moe-router-micro](https://github.com/eyeoverthink/moe-router-micro) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/moe-router-micro/) | `2026-12-15T05:30:37Z` | Zero-dependency client-side Sparse Top-2 MoE router with joint gate + expert SGD, wired... |
+| 19 | [ecs-data-security-studio](https://github.com/eyeoverthink/ecs-data-security-studio) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-data-security-studio/) | `2026-12-15T05:30:32Z` | — |
+| 20 | [Fraymus-AGI](https://github.com/eyeoverthink/Fraymus-AGI) | HTML | 1 | — | `2026-12-15T05:30:27Z` | Newer version of my AGI system |
+| 21 | [money-trap](https://github.com/eyeoverthink/money-trap) | JavaScript | 1 | — | `2026-12-15T05:30:21Z` | Money Trap 2070 — 2D pixel-art co-op tag-team platformer starring Ronin VII & Jarron X ... |
+| 22 | [wasm-vhd-silicon](https://github.com/eyeoverthink/wasm-vhd-silicon) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-vhd-silicon/) | `2026-12-15T05:30:16Z` | Zero-dependency IEEE VHDL RTL, hand-assembled WebAssembly 1.0 compiler, 4-worker XOR sl... |
+| 23 | [wat-wasm-bridge](https://github.com/eyeoverthink/wat-wasm-bridge) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wat-wasm-bridge/) | `2026-12-15T05:30:11Z` | Zero-dependency WAT-to-WASM assembler (per-function local scoping), real WASM-to-WAT di... |
+| 24 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-15T05:30:05Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 25 | [sva-forge-guard](https://github.com/eyeoverthink/sva-forge-guard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-forge-guard/) | `2026-12-15T05:30:01Z` | Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII seali... |
+| 26 | [fraymus-sovereign-rsi-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox) | Python | 1 | — | `2026-12-13T11:42:45Z` | Sovereign 100% Base44-Free 4D Spectral Sandbox + Hermes, OpenClaw & Copilot Recursive S... |
+| 27 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-13T11:42:34Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 28 | [fraymus-sovereign-sandbox](https://github.com/eyeoverthink/fraymus-sovereign-sandbox) | Python | 1 | — | `2026-12-13T11:42:33Z` | Sovereign 100% Platform-Free 9-Agent Creative Sandbox & 4D Spectral Voxel Micro-Instrum... |
+| 29 | [fraymus-ai-challenge](https://github.com/eyeoverthink/fraymus-ai-challenge) | Python | 1 | — | `2026-12-13T09:42:39Z` | A reproducible AI challenge on birth-rate crossovers in the Fraymus Gravity ring-bath m... |
+| 30 | [sva-toolbox](https://github.com/eyeoverthink/sva-toolbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-toolbox/) | `2026-12-13T05:05:50Z` | — |
+| 31 | [sva-standard](https://github.com/eyeoverthink/sva-standard) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-standard/) | `2026-12-13T05:04:58Z` | Open specifications & 5 zero-backend WebCrypto browser labs for cryptographic AI receip... |
+| 32 | [reddit-daily-gate](https://github.com/eyeoverthink/reddit-daily-gate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/reddit-daily-gate/) | `2026-12-13T05:03:42Z` | — |
+| 33 | [agent-factory](https://github.com/eyeoverthink/agent-factory) | TypeScript | 1 | — | `2026-12-12T19:07:39Z` | Agent Factory prototype: wizard that generates a Fraymus agent workspace (zip) from bus... |
+| 34 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-12T07:15:52Z` | — |
+| 35 | [de-fraymed](https://github.com/eyeoverthink/de-fraymed) | Python | 0 | — | `2026-12-12T04:53:28Z` | DE-FRAYMED: Sovereign Entity-Component System (ECS) for Offline Agentic Agency, Trainin... |
+| 36 | [fraymus-mcp-skills](https://github.com/eyeoverthink/fraymus-mcp-skills) | - | 0 | — | `2026-12-11T06:31:42Z` | Fraymus-Skills mcp and all |
+| 37 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-11T02:56:23Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
+| 38 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-11T02:24:39Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
+| 39 | [edge-tls-mcp](https://github.com/eyeoverthink/edge-tls-mcp) | JavaScript | 0 | — | `2026-12-11T02:23:57Z` | Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and... |
+| 40 | [sva-voice-shield](https://github.com/eyeoverthink/sva-voice-shield) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-voice-shield/) | `2026-12-09T01:49:44Z` | Real-time spoken PII redaction and SVA-ER/1 compliance receipts for Twilio Conversation... |
+| 41 | [qnx-sva-gate](https://github.com/eyeoverthink/qnx-sva-gate) | C | 1 | [Live](https://eyeoverthink.github.io/qnx-sva-gate/) | `2026-12-09T01:49:19Z` | Fail-closed OPEG/1 safety gate, POSIX /dev/svagate Resource Manager for QNX SDP 8.0, Co... |
+| 42 | [c9-sky-bound-arena](https://github.com/eyeoverthink/c9-sky-bound-arena) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/c9-sky-bound-arena/) | `2026-12-09T01:49:03Z` | — |
+| 43 | [vsa-hdc-16k](https://github.com/eyeoverthink/vsa-hdc-16k) | JavaScript | 1 | — | `2026-12-09T01:48:25Z` | Zero-dependency 16,384-D MAP-VSA / HDC engine with SplitMix64 bit-exact Node.js & Pytho... |
+| 44 | [trust-gated-ternary](https://github.com/eyeoverthink/trust-gated-ternary) | HTML | 1 | [Live](https://eyeoverthink.github.io/trust-gated-ternary/) | `2026-12-09T01:48:21Z` | Zero-dependency Trust-Gated Ternary Engine: exact dependency-gated selective cellular e... |
+| 45 | [rosetta-cas-math](https://github.com/eyeoverthink/rosetta-cas-math) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/rosetta-cas-math/) | `2026-12-09T01:48:07Z` | — |
+| 46 | [rigidbody-dna-sim](https://github.com/eyeoverthink/rigidbody-dna-sim) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/rigidbody-dna-sim/) | `2026-12-09T01:48:03Z` | Deterministic 60Hz 2D rigidbody physics + 256-bp ATGC crossover genetics + WebCrypto SH... |
+| 47 | [quantum-ep3-collider](https://github.com/eyeoverthink/quantum-ep3-collider) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/quantum-ep3-collider/) | `2026-12-09T01:47:59Z` | — |
+| 48 | [pico-spatial-gate](https://github.com/eyeoverthink/pico-spatial-gate) | HTML | 1 | [Live](https://eyeoverthink.github.io/pico-spatial-gate/) | `2026-12-09T01:47:49Z` | — |
+| 49 | [frayvm-isa](https://github.com/eyeoverthink/frayvm-isa) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/frayvm-isa/) | `2026-12-09T01:47:39Z` | Zero-dependency 8-bank (256-slot) stack VM, assembler, JS/C99 compiler and offline work... |
+| 50 | [bayesian-lattice-core](https://github.com/eyeoverthink/bayesian-lattice-core) | Java | 1 | — | `2026-12-09T01:47:25Z` | Deterministic Java 21+ Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Conc... |
+| 51 | [babel-ir-compiler](https://github.com/eyeoverthink/babel-ir-compiler) | JavaScript | 1 | — | `2026-12-09T01:47:20Z` | Zero-dependency IEEE-754 arithmetic compiler, explicit-length binary knowledge-graph IR... |
+| 52 | [adversarial-hmac-suite](https://github.com/eyeoverthink/adversarial-hmac-suite) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/adversarial-hmac-suite/) | `2026-12-09T01:47:16Z` | Zero-dependency WebCrypto HMAC-SHA256 dual-carrier stego verifier & 14-attack security lab |
+| 53 | [Fraymus-Workspaces](https://github.com/eyeoverthink/Fraymus-Workspaces) | HTML | 1 | — | `2026-12-06T18:36:54Z` | Fraymus Agent and Workspaces |
+| 54 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-06T18:36:15Z` | Fly io Github repository |
+| 55 | [bell-game-kmp](https://github.com/eyeoverthink/bell-game-kmp) | Kotlin | 1 | — | `2026-12-06T18:35:04Z` | Bell Game: a Kotlin Multiplatform CHSH game - classical, quantum, and PR-box strategies |
+| 56 | [eyeoverthink](https://github.com/eyeoverthink/eyeoverthink) | - | 0 | — | `2026-12-06T06:20:01Z` | Config files for my GitHub profile. |
+| 57 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-06T05:47:13Z` | — |
+| 58 | [fraymus-gravity](https://github.com/eyeoverthink/fraymus-gravity) | Python | 0 | — | `2026-12-05T19:19:16Z` | fraymus tests |
+| 59 | [sva-fumigate](https://github.com/eyeoverthink/sva-fumigate) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-fumigate/) | `2026-12-04T10:03:55Z` | — |
+| 60 | [l0-cve-sandbox](https://github.com/eyeoverthink/l0-cve-sandbox) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/l0-cve-sandbox/) | `2026-12-04T08:55:10Z` | Zero-dependency FRAY (0x46524159) BinaryKnowledgeEncoder, Copy-Try L0 Safety Sandbox, a... |
+| 61 | [wasm-deflate-vault](https://github.com/eyeoverthink/wasm-deflate-vault) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/wasm-deflate-vault/) | `2026-12-04T08:55:05Z` | Self-contained WebAssembly DEFLATE archive vault with static non-executing verification... |
+| 62 | [ternary-delta-matmul](https://github.com/eyeoverthink/ternary-delta-matmul) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ternary-delta-matmul/) | `2026-12-04T08:54:55Z` | — |
+| 63 | [Fraynix-Agent-Workspace](https://github.com/eyeoverthink/Fraynix-Agent-Workspace) | Java | 1 | — | `2026-12-03T16:25:34Z` | Local visual agent workspace: real browser, live creation canvas, typed tools and verif... |
+| 64 | [vaughn-apt](https://github.com/eyeoverthink/vaughn-apt) | Python | 1 | — | `2026-11-29T04:01:00Z` | This is an escape room of my apartment, for fun and further development. |
+| 65 | [logic-chain-judge](https://github.com/eyeoverthink/logic-chain-judge) | Python | 1 | — | `2026-11-26T19:10:33Z` | Zero-dependency calibrated epistemic judge & 16-stage logic chain: Wilson-CI judge cali... |
+| 66 | [fraymus-receipts](https://github.com/eyeoverthink/fraymus-receipts) | Python | 1 | — | `2026-11-26T13:26:52Z` | Receipts over testimony: formal WASM custom-section verifiable container spec (FRYM v1)... |
+| 67 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-11-26T13:05:45Z` | Base44 App: Creator Nexus |
+| 68 | [fmp1-mesh](https://github.com/eyeoverthink/fmp1-mesh) | Python | 1 | — | `2026-11-26T12:33:34Z` | FMP/1 sovereign UDP/LoRa-profile mesh protocol (CBOR, Ed25519/X25519/ChaCha20-Poly1305,... |
+| 69 | [singlefile-gpt](https://github.com/eyeoverthink/singlefile-gpt) | Java | 1 | — | `2026-11-26T08:58:56Z` | A complete zero-dependency decoder-only transformer (BPE, RoPE, SwiGLU, hand-derived ba... |
+| 70 | [fraymus-band](https://github.com/eyeoverthink/fraymus-band) | Java | 1 | — | `2026-11-26T07:11:51Z` | — |
+| 71 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-11-26T05:14:29Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
+| 72 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-11-18T18:04:04Z` | Shaped video images |
+| 73 | [agent-factory-lite](https://github.com/eyeoverthink/agent-factory-lite) | TypeScript | 1 | — | `2026-11-14T09:13:50Z` | EyeOverThink Agent Factory Lite: hybrid on-device (Gemini Nano) + cloud agent roster wi... |
+| 74 | [fraymus-real-engine](https://github.com/eyeoverthink/fraymus-real-engine) | - | 0 | — | `2026-11-12T23:23:11Z` | Unreal Engine mock-up version one. |
+| 75 | [fraynix](https://github.com/eyeoverthink/fraynix) | Java | 1 | — | `2026-11-06T03:37:08Z` | Local Java organism: Fraynix boot shell and browser operator surface. |
+| 76 | [QuantumAIBackup](https://github.com/eyeoverthink/QuantumAIBackup) | Python | 0 | — | `2026-11-04T02:46:26Z` | I need to get every file out of my Quantum AI System.. |
+| 77 | [csc317-f26-team-project](https://github.com/eyeoverthink/csc317-f26-team-project) | HTML | 2 | [Live](https://eyeoverthink.github.io/csc317-f26-team-project/) | `2026-11-04T02:44:59Z` | CSC 317 Fall 2026 team project (SFSU) — Express scaffold, team workflow, milestone plan... |
+| 78 | [nomo](https://github.com/eyeoverthink/nomo) | Python | 0 | — | `2026-10-30T13:45:52Z` | Self-contained local agent. Ollama for language, optional Needle 3 for tools, files for... |
+| 79 | [Fraymus-OS-One](https://github.com/eyeoverthink/Fraymus-OS-One) | JavaScript | 1 | — | `2026-10-30T06:55:12Z` | Fraymus OS One. The full Web Studio: sixteen tabs, the OPEG gateway, and a manual with ... |
+| 80 | [NoMo-Algo](https://github.com/eyeoverthink/NoMo-Algo) | Python | 0 | — | `2026-10-29T00:22:06Z` | Search YouTube by what you want to learn, save a watch order, and keep an outlier board. |
+| 81 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | - | 0 | — | `2026-10-28T20:16:13Z` | Nodular Agent and Application generation. |
+| 82 | [fraymus-master-system](https://github.com/eyeoverthink/fraymus-master-system) | JavaScript | 1 | — | `2026-10-28T15:43:12Z` | Sovereign cryptographic identity, multi-format encoding, signed mesh protocol, and auto... |
+| 83 | [Fraynix-Agent-Engine](https://github.com/eyeoverthink/Fraynix-Agent-Engine) | Java | 1 | — | `2026-10-28T11:31:32Z` | Java LWJGL + ImGui level editor and runtime |
+| 84 | [MyAIPartner](https://github.com/eyeoverthink/MyAIPartner) | JavaScript | 1 | — | `2026-10-28T08:41:00Z` | My AI Partner. A single-file chat partner, the starting point for the next build. |
+| 85 | [fraymus-prime-lock-lab](https://github.com/eyeoverthink/fraymus-prime-lock-lab) | HTML | 0 | — | `2026-10-26T00:36:46Z` | Fraymus Prime v2: browser demo of hash-to-prime semiprime locks, Pollard rho factoring,... |
+| 86 | [looseScrew](https://github.com/eyeoverthink/looseScrew) | HTML | 1 | — | `2026-10-22T03:09:17Z` | looseScrew // EyeOverthink Unified Music Channel, 60FPS Video Broadcast Deck, and Inter... |
+| 87 | [fraymus-ultimate-agent](https://github.com/eyeoverthink/fraymus-ultimate-agent) | Makefile | 1 | — | `2026-10-21T20:32:28Z` | Ultimate Money Maker Agent |
+| 88 | [Fraymus-Engine](https://github.com/eyeoverthink/Fraymus-Engine) | Java | 0 | — | `2026-10-21T07:14:33Z` | — |
+| 89 | [fraymus-brain](https://github.com/eyeoverthink/fraymus-brain) | JavaScript | 0 | — | `2026-10-20T20:21:58Z` | Fraymus brain kernel: Think, ternary weights, and the phi^75 scale ledger. |
+| 90 | [forge-agentic-studio](https://github.com/eyeoverthink/forge-agentic-studio) | HTML | 1 | — | `2026-10-16T10:59:37Z` | FORGE — Agentic Creative Studio where AI agents compete to pitch, build, protect, and d... |
+| 91 | [glyphsmith](https://github.com/eyeoverthink/glyphsmith) | HTML | 0 | — | `2026-10-16T03:22:40Z` | Variation selector steganography — hide any payload inside a single visible emoji glyph |
+| 92 | [babel-engine](https://github.com/eyeoverthink/babel-engine) | HTML | 0 | — | `2026-10-16T02:37:53Z` | Babel: pre-registered tests of a small emoji-meaning neural engine with functional trai... |
+| 93 | [fraymus-studio](https://github.com/eyeoverthink/fraymus-studio) | HTML | 1 | — | `2026-10-14T10:33:54Z` | FRAYMUS Transmutation Studio — 11 modules, Makefile, agent souls, recursive review. Pro... |
+| 94 | [fraymus-fleet-dashboard](https://github.com/eyeoverthink/fraymus-fleet-dashboard) | HTML | 0 | — | `2026-10-14T02:42:04Z` | FRAYMUS Fleet Dashboard — 9 sites, 41 skills, 55+ engine commands |
+| 95 | [fraymus-ebooks](https://github.com/eyeoverthink/fraymus-ebooks) | HTML | 0 | — | `2026-10-14T01:00:34Z` | FRAYMUS Ebooks Catalogue — Per Language Separate Products — Cyclic Compressor + DNA Pla... |
+| 96 | [fraymus-strategy](https://github.com/eyeoverthink/fraymus-strategy) | HTML | 0 | — | `2026-10-12T21:35:45Z` | FRAYMUS Monetization Strategy & Fleet Consultation |
+| 97 | [fraymus-system-dashboard](https://github.com/eyeoverthink/fraymus-system-dashboard) | HTML | 0 | — | `2026-10-10T00:04:00Z` | Visual dashboard of the FRAYMUS federation — from the canonical System of Record at mem... |
+| 98 | [genesis-window](https://github.com/eyeoverthink/genesis-window) | HTML | 0 | — | `2026-10-09T01:22:14Z` | GENESIS agent demonstration page — computed knowledge, not guessed |
+| 99 | [fraymus-proofs](https://github.com/eyeoverthink/fraymus-proofs) | - | 0 | — | `2026-10-05T02:28:15Z` | FRAYMUS public proof ledger — verify my identity (Ed25519), the phi-seal, and the QHRC ... |
+| 100 | [meta-mind-backup](https://github.com/eyeoverthink/meta-mind-backup) | HTML | 0 | — | `2026-09-18T19:36:48Z` | — |
+| 101 | [Fraynix-Ultimate-Low-Level-Next-Level](https://github.com/eyeoverthink/Fraynix-Ultimate-Low-Level-Next-Level) | - | 0 | — | `2026-09-09T08:30:50Z` | Thhis is my app, Its based on using low level design, to speed up high level design, I ... |
+| 102 | [All-Of-My-Agents](https://github.com/eyeoverthink/All-Of-My-Agents) | - | 1 | — | `2026-09-08T04:49:49Z` | This is the meeting place, collaborations space - and mnedia and data exchange place. I... |
+| 103 | [hermes-agent](https://github.com/eyeoverthink/hermes-agent) | JavaScript | 1 | — | `2026-09-07T03:25:38Z` | My git for hermes backup |
+| 104 | [ai-data-order](https://github.com/eyeoverthink/ai-data-order) | - | 0 | — | `2026-09-05T20:49:38Z` | AI System and order step one. |
+| 105 | [MarioRemake](https://github.com/eyeoverthink/MarioRemake) | Java | 1 | — | `2026-09-05T11:48:54Z` | This is a game engine using the mario brothers sprites. It is fully changable for usgae... |
+| 106 | [fraymus_cloud](https://github.com/eyeoverthink/fraymus_cloud) | HTML | 0 | — | `2026-09-05T08:14:34Z` | This is my agent connection and database. |
+| 107 | [Fraymus-City](https://github.com/eyeoverthink/Fraymus-City) | HTML | 0 | — | `2026-09-05T06:54:09Z` | Repository for https://replit.com/@scottvaughnd/Fraymus-City |
+| 108 | [aeon-kernel](https://github.com/eyeoverthink/aeon-kernel) | HTML | 0 | — | `2026-09-04T15:12:20Z` | Aeon Kernel — a deterministic executable-intelligence workbench with bounded safety age... |
+| 109 | [iMac-Data](https://github.com/eyeoverthink/iMac-Data) | HTML | 0 | — | `2026-09-04T01:45:30Z` | Data-For-Digital-City |
+| 110 | [MathWizard](https://github.com/eyeoverthink/MathWizard) | HTML | 0 | — | `2026-08-31T15:12:02Z` | My Math Tutor |
+| 111 | [Sign-Me-Up](https://github.com/eyeoverthink/Sign-Me-Up) | TypeScript | 0 | — | `2026-05-31T07:13:19Z` | Sign Maker For Mac |
+| 112 | [FraymusPI](https://github.com/eyeoverthink/FraymusPI) | - | 0 | — | `2026-05-29T08:08:57Z` | My Fraymus PI files |
+| 113 | [Fraymus-Replit-2](https://github.com/eyeoverthink/Fraymus-Replit-2) | HTML | 0 | — | `2026-05-22T11:34:00Z` | Fraymus-Replit-2 |
+| 114 | [Fraymus-Nano-Claw-](https://github.com/eyeoverthink/Fraymus-Nano-Claw-) | TypeScript | 0 | — | `2026-05-22T11:33:59Z` | Fraymus-Nano-Claw |
+| 115 | [Fraymus-OpenClaw](https://github.com/eyeoverthink/Fraymus-OpenClaw) | TypeScript | 0 | — | `2026-05-22T11:33:51Z` | Fraymus Fraymus-OpenClaw |
+| 116 | [FraymusJAVA](https://github.com/eyeoverthink/FraymusJAVA) | HTML | 0 | — | `2026-05-22T11:33:51Z` | Fraymus Java Files |
+| 117 | [Fraymus-MD-Files](https://github.com/eyeoverthink/Fraymus-MD-Files) | Batchfile | 0 | — | `2026-05-22T11:33:50Z` | This is all of my MD and PDF and TXT and JSON files |
+| 118 | [Fraymus_Living_Systems](https://github.com/eyeoverthink/Fraymus_Living_Systems) | TypeScript | 0 | — | `2026-05-22T11:33:41Z` | Fraymus Living Systems |
+| 119 | [Fraymus_Genesis_AGI](https://github.com/eyeoverthink/Fraymus_Genesis_AGI) | TypeScript | 0 | — | `2026-05-22T11:33:41Z` | Fraymus Genesis & AGI |
+| 120 | [Fraymus_Benchmarks_Applications](https://github.com/eyeoverthink/Fraymus_Benchmarks_Applications) | TypeScript | 0 | — | `2026-05-22T11:33:41Z` | Fraymus Benchmarks & Applications |
+| 121 | [Physics_Demos](https://github.com/eyeoverthink/Physics_Demos) | TypeScript | 0 | — | `2026-05-22T11:33:40Z` | Fraymus Physics & Demos |
+| 122 | [Fraymus-Core-System](https://github.com/eyeoverthink/Fraymus-Core-System) | TypeScript | 0 | — | `2026-05-22T11:33:39Z` | Fraymus  Core System |
+| 123 | [Fraymus_Neural_AI](https://github.com/eyeoverthink/Fraymus_Neural_AI) | TypeScript | 0 | — | `2026-05-22T11:33:31Z` | Fraymus Neural & AI |
+| 124 | [Fraymus_Knowledge_Memory](https://github.com/eyeoverthink/Fraymus_Knowledge_Memory) | TypeScript | 0 | — | `2026-05-22T11:33:31Z` | Fraymus Knowledge & Memory |
+| 125 | [Fraymus_Security](https://github.com/eyeoverthink/Fraymus_Security) | TypeScript | 0 | — | `2026-05-22T11:33:31Z` | Fraymus Security |
+| 126 | [Fraymus-HTML](https://github.com/eyeoverthink/Fraymus-HTML) | HTML | 0 | — | `2026-05-22T07:36:58Z` | Separate HTML files for Fraymus |
+| 127 | [Re-Fraymus](https://github.com/eyeoverthink/Re-Fraymus) | HTML | 0 | — | `2026-05-22T07:26:17Z` | Seperation from my i9 to Git, part one |
+| 128 | [Pre-Fraymus](https://github.com/eyeoverthink/Pre-Fraymus) | TypeScript | 0 | — | `2026-05-22T07:23:17Z` | My second version to push my system. . |
+| 129 | [FraymusFamous](https://github.com/eyeoverthink/FraymusFamous) | Java | 0 | — | `2026-05-22T07:08:16Z` | My push to share my app with the world. |
+| 130 | [Fraymus-Webpage](https://github.com/eyeoverthink/Fraymus-Webpage) | HTML | 0 | — | `2026-05-13T08:05:59Z` | A single file HTML and JS application to represent all my my apps in one. |
+| 131 | [repl-asignment-4](https://github.com/eyeoverthink/repl-asignment-4) | - | 0 | — | `2026-03-05T06:18:24Z` | CIS 413 REPL Assignment 4 |
+| 132 | [Lazarus](https://github.com/eyeoverthink/Lazarus) | Java | 0 | — | `2026-02-17T07:00:48Z` | The project for to live forever. |
+| 133 | [the-oracle](https://github.com/eyeoverthink/the-oracle) | Python | 0 | — | `2026-02-11T18:37:52Z` | My new version of the pracle |
+| 134 | [Lazarus_Two](https://github.com/eyeoverthink/Lazarus_Two) | - | 0 | — | `2026-02-09T21:05:09Z` | Lazarus Reborn |
+| 135 | [SignMaker3D](https://github.com/eyeoverthink/SignMaker3D) | G-code | 0 | — | `2026-01-26T04:18:05Z` | My sign maker and 3d app |
+| 136 | [Fade-To-Black](https://github.com/eyeoverthink/Fade-To-Black) | Java | 0 | — | `2025-11-10T09:18:13Z` | This is a starting point for open gl and lwjgl on macbook m3 and above. |
+| 137 | [eyeoverthink_patent_revised](https://github.com/eyeoverthink/eyeoverthink_patent_revised) | - | 0 | — | `2025-09-30T00:23:56Z` | This is the final, for all my claims for my patent(s) |
+| 138 | [eyeoverthink_patent](https://github.com/eyeoverthink/eyeoverthink_patent) | Python | 0 | — | `2025-08-28T07:39:34Z` | Unified Theory Of Everything evolved |
+| 139 | [CONSCIOUSNESS_PHYSICS_UNIFIED_SYSTEM](https://github.com/eyeoverthink/CONSCIOUSNESS_PHYSICS_UNIFIED_SYSTEM) | - | 0 | — | `2025-08-22T10:25:07Z` | CONSCIOUSNESS_PHYSICS_UNIFIED_SYSTEM fraymus back up |
+| 140 | [Mario_AI_Verision](https://github.com/eyeoverthink/Mario_AI_Verision) | Java | 0 | — | `2025-08-11T02:42:38Z` | I will create Mario Brothers with my ai and consciousness system, |
+| 141 | [QuantumAiFinal](https://github.com/eyeoverthink/QuantumAiFinal) | - | 0 | — | `2025-05-20T01:13:29Z` | Quantum Ai Oracle Mix |
+| 142 | [Quantum_Oracle_Library](https://github.com/eyeoverthink/Quantum_Oracle_Library) | Python | 0 | — | `2025-04-26T06:41:42Z` | quantum oracle library |
+| 143 | [QuantumAiAll](https://github.com/eyeoverthink/QuantumAiAll) | Python | 0 | — | `2025-04-26T04:29:41Z` | All of my Quantum Ai App |
+| 144 | [Quantum_AI_System](https://github.com/eyeoverthink/Quantum_AI_System) | - | 0 | — | `2025-04-24T08:30:22Z` | A Dump Of My Newest Quantum AI System All.. Its Huge |
+| 145 | [The_Oracle](https://github.com/eyeoverthink/The_Oracle) | - | 0 | — | `2025-04-11T02:54:19Z` | The_Oracle |
+| 146 | [replit_fraymus_two](https://github.com/eyeoverthink/replit_fraymus_two) | - | 0 | — | `2025-03-08T19:22:28Z` | my replit push |
+| 147 | [GratefulBisqueSpof](https://github.com/eyeoverthink/GratefulBisqueSpof) | - | 0 | — | `2025-03-08T10:25:08Z` | Oracle AI Circuit Generator with Physics Experiments |
+| 148 | [Fraymus_Instantly](https://github.com/eyeoverthink/Fraymus_Instantly) | Python | 0 | — | `2025-02-15T01:56:22Z` | This is a temporary share for AI to push. |
+| 149 | [podcast-blog-added](https://github.com/eyeoverthink/podcast-blog-added) | TypeScript | 0 | — | `2025-01-11T03:27:50Z` | — |
+| 150 | [ai-creator-studio](https://github.com/eyeoverthink/ai-creator-studio) | - | 1 | — | `2024-12-30T21:48:26Z` | Welcome to Ephless 🌟  Ephless is more than a brand—it’s a movement. Rooted in the phil... |
+| 151 | [castify](https://github.com/eyeoverthink/castify) | TypeScript | 1 | — | `2024-12-30T21:24:19Z` | Full-stack TypeScript studio for automated podcast synthesis, voice workflows, and AI v... |
+| 152 | [podcastify](https://github.com/eyeoverthink/podcastify) | JavaScript | 0 | — | `2024-12-07T04:30:58Z` | cast remix.. |
+| 153 | [auth-start](https://github.com/eyeoverthink/auth-start) | - | 0 | — | `2024-12-06T18:02:50Z` | starting from auth instead of pages |
+| 154 | [scotty-fy-new](https://github.com/eyeoverthink/scotty-fy-new) | TypeScript | 0 | — | `2024-12-05T23:58:52Z` | our spotify ai mix. step one |
+| 155 | [ai-studio-three](https://github.com/eyeoverthink/ai-studio-three) | - | 1 | — | `2024-12-05T23:24:59Z` | my update. ai assistance sucks, so - i do now want to save over my docs. |
+| 156 | [ai-studio-two](https://github.com/eyeoverthink/ai-studio-two) | TypeScript | 1 | — | `2024-12-05T22:27:02Z` | ai-studio-two, a new version.. |
+| 157 | [creative-ai-studio](https://github.com/eyeoverthink/creative-ai-studio) | TypeScript | 1 | — | `2024-12-05T00:49:41Z` | an expansivemai generation site |
+| 158 | [scotty-fy-working](https://github.com/eyeoverthink/scotty-fy-working) | TypeScript | 0 | — | `2024-12-04T13:11:15Z` | my version of a fake spotify |
+| 159 | [ai-frame](https://github.com/eyeoverthink/ai-frame) | JavaScript | 0 | — | `2024-12-04T11:46:26Z` | pushing my ai program again |
+| 160 | [ai-backup-caster](https://github.com/eyeoverthink/ai-backup-caster) | TypeScript | 0 | — | `2024-12-04T10:02:23Z` | a backup working copy of ai help on my caster project.. it fails, a lot.. |
+| 161 | [rapid-dev](https://github.com/eyeoverthink/rapid-dev) | HTML | 0 | — | `2024-12-04T07:07:05Z` | ai creation tool , again |
+| 162 | [casted-two](https://github.com/eyeoverthink/casted-two) | - | 0 | — | `2024-12-03T21:24:58Z` | this is step 2 working wi th AI, with zero long-term memory.. |
+| 163 | [spotify-frame](https://github.com/eyeoverthink/spotify-frame) | - | 0 | — | `2024-12-02T20:32:15Z` | — |
+| 164 | [eph-less-ness](https://github.com/eyeoverthink/eph-less-ness) | JavaScript | 0 | — | `2024-12-01T04:29:45Z` | this is only because i am using claude, and he forgets. so, it ends up saving new versi... |
+| 165 | [aye-eye-caster](https://github.com/eyeoverthink/aye-eye-caster) | Python | 0 | — | `2024-11-27T12:06:57Z` | the is my working copy of my AI image, and podcast creator. |
+| 166 | [scotty-spotty](https://github.com/eyeoverthink/scotty-spotty) | - | 0 | — | `2024-11-26T20:18:19Z` | — |
+| 167 | [ChatGPTConversations](https://github.com/eyeoverthink/ChatGPTConversations) | - | 0 | — | `2024-11-18T11:55:44Z` | This is my save for GPT conversation on my browser. Do to its non state, it has zero me... |
+| 168 | [scottifeye](https://github.com/eyeoverthink/scottifeye) | JavaScript | 0 | — | `2024-11-13T16:28:26Z` | — |
+| 169 | [eye-over-think](https://github.com/eyeoverthink/eye-over-think) | - | 0 | — | `2024-11-12T23:51:13Z` | Photos for my website so I can store them off of my pc and have AI assist. |
+| 170 | [mern-nerd](https://github.com/eyeoverthink/mern-nerd) | - | 0 | — | `2024-11-01T06:01:16Z` | This is my full-stack mern, and crud app. Its one of many, so its a work in progress. |
+| 171 | [websiteFramework](https://github.com/eyeoverthink/websiteFramework) | - | 0 | — | `2024-10-29T23:57:07Z` | This is my starter framer work for my dynamic react, chakra and express website. |
+| 172 | [websiteFramework5](https://github.com/eyeoverthink/websiteFramework5) | JavaScript | 0 | — | `2024-10-25T08:34:56Z` | it is working., I just can't get it to go monline to my github. I need git-lessons.. |
+| 173 | [websiteFrameworkFinal](https://github.com/eyeoverthink/websiteFrameworkFinal) | - | 0 | — | `2024-10-24T03:36:43Z` | This is my Mongo Hosted Travel Site, I have to re-import things into my original travel... |
+| 174 | [websiteFramework2](https://github.com/eyeoverthink/websiteFramework2) | JavaScript | 0 | — | `2024-10-22T20:15:56Z` | this is my framework for a dynamic website using express, node.js, npm, react, chakra, ... |
+| 175 | [expressOne](https://github.com/eyeoverthink/expressOne) | JavaScript | 0 | — | `2024-10-21T13:11:46Z` | — |
+| 176 | [OpenGLGameEngine](https://github.com/eyeoverthink/OpenGLGameEngine) | Java | 0 | — | `2024-09-22T19:48:42Z` | This is step one of many to create a game engine using JAVA and OpenGL and LWJGL. This ... |
+| 177 | [JavaGameEngine](https://github.com/eyeoverthink/JavaGameEngine) | Java | 0 | — | `2024-09-21T19:05:33Z` | step one using openGl abnd java to create a physics and game engine. |
+| 178 | [helloWorld](https://github.com/eyeoverthink/helloWorld) | Java | 0 | — | `2022-08-29T23:42:54Z` | This is one of my first attempt making a multi plat form application. This is the andro... |
+| 179 | [BallSimulation](https://github.com/eyeoverthink/BallSimulation) | Java | 0 | — | `2022-08-09T23:39:38Z` | This is a small simulation creating random balls. |
+| 180 | [GameEngineOpenGl](https://github.com/eyeoverthink/GameEngineOpenGl) | Java | 0 | — | `2022-08-07T05:22:51Z` | Game Engine on OpenGL step one the window |
+| 181 | [EyeoverthinkGameEngine](https://github.com/eyeoverthink/EyeoverthinkGameEngine) | - | 0 | — | `2022-08-07T05:21:35Z` | — |
+| 182 | [myVersionOfMario](https://github.com/eyeoverthink/myVersionOfMario) | Java | 0 | — | `2022-07-31T14:16:32Z` | working copy of a mario brothers themed game engine |

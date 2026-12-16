@@ -1,6 +1,6 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 181,
+  "totalPublicRepos": 182,
   "repos": [
     {
       "name": "a0-native",
@@ -10,7 +10,7 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-16T19:45:04Z",
+      "pushedAt": "2026-12-16T21:02:33Z",
       "defaultBranch": "main"
     },
     {
@@ -21,8 +21,30 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-16T19:28:07Z",
+      "pushedAt": "2026-12-16T21:02:31Z",
       "defaultBranch": "master"
+    },
+    {
+      "name": "meta-factory-builder",
+      "htmlUrl": "https://github.com/eyeoverthink/meta-factory-builder",
+      "description": "Ground up building for anything",
+      "language": "-",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T20:38:41Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T20:30:28Z",
+      "defaultBranch": "main"
     },
     {
       "name": "sva-foundry",
@@ -32,7 +54,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T19:06:38Z",
+      "pushedAt": "2026-12-16T20:09:17Z",
       "defaultBranch": "main"
     },
     {
@@ -286,17 +308,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-13T11:42:33Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-13T10:37:52Z",
       "defaultBranch": "main"
     },
     {
