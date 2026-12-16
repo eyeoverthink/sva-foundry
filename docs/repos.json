@@ -1,18 +1,7 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 178,
+  "totalPublicRepos": 179,
   "repos": [
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-15T22:10:44Z",
-      "defaultBranch": "main"
-    },
     {
       "name": "boardroom",
       "htmlUrl": "https://github.com/eyeoverthink/boardroom",
@@ -21,7 +10,29 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-15T21:38:06Z",
+      "pushedAt": "2026-12-16T00:05:28Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "omni-fraymus-os",
+      "htmlUrl": "https://github.com/eyeoverthink/omni-fraymus-os",
+      "description": "Fraymus systems evolving to full agency. v1",
+      "language": "-",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-15T23:20:27Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-15T23:10:02Z",
       "defaultBranch": "main"
     },
     {
