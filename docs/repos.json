@@ -1,6 +1,6 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 179,
+  "totalPublicRepos": 181,
   "repos": [
     {
       "name": "a0-native",
@@ -10,8 +10,52 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-16T16:56:23Z",
+      "pushedAt": "2026-12-16T18:07:47Z",
       "defaultBranch": "main"
+    },
+    {
+      "name": "boardroom",
+      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
+      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T18:06:56Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "writ-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/writ-gate",
+      "description": "Zero-dependency signed single-use writs for mutations: HMAC-SHA256 tokens bound to exact tools and exact arguments, expiring quickly, burning on use - the human disposes exactly once",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T18:04:43Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "hdc-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/hdc-gate",
+      "description": "Zero-dependency hyperdimensional computing: deterministic binary hypervectors, XOR binding, majority bundling, Hamming similarity, n-gram text encoding, few-shot classification with honest confidence margins",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T18:04:41Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "chandra-fraymus",
+      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
+      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T17:47:32Z",
+      "defaultBranch": "master"
     },
     {
       "name": "sva-foundry",
@@ -21,7 +65,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T16:08:27Z",
+      "pushedAt": "2026-12-16T17:07:11Z",
       "defaultBranch": "main"
     },
     {
@@ -44,17 +88,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-16T07:44:23Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "boardroom",
-      "htmlUrl": "https://github.com/eyeoverthink/boardroom",
-      "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-16T00:05:28Z",
       "defaultBranch": "main"
     },
     {
@@ -100,17 +133,6 @@
       "pagesUrl": "",
       "pushedAt": "2026-12-15T05:48:56Z",
       "defaultBranch": "main"
-    },
-    {
-      "name": "chandra-fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/chandra-fraymus",
-      "description": "Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state architecture, and hybrid local/cloud compute dispatch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T05:47:42Z",
-      "defaultBranch": "master"
     },
     {
       "name": "jvm-hdops-bytecode",
