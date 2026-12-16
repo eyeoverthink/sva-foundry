@@ -4,12 +4,12 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T08:13:22Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 2 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T07:44:23Z` | Fraymus systems evolving to full agency. v1 |
-| 3 | [BUSY_BEAVER_STANDALONE](https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE) | Python | 0 | — | `2026-12-16T05:08:17Z` | Stand-alone application of busy beaver. |
-| 4 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T00:05:28Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
-| 5 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
-| 6 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-15T14:01:18Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
+| 1 | [BUSY_BEAVER_STANDALONE](https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE) | Python | 0 | — | `2026-12-16T10:05:58Z` | Stand-alone application of busy beaver. |
+| 2 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-16T09:53:59Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
+| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-16T09:09:26Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 4 | [omni-fraymus-os](https://github.com/eyeoverthink/omni-fraymus-os) | JavaScript | 0 | — | `2026-12-16T07:44:23Z` | Fraymus systems evolving to full agency. v1 |
+| 5 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T00:05:28Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
+| 6 | [sva-agentic-web](https://github.com/eyeoverthink/sva-agentic-web) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-agentic-web/) | `2026-12-15T20:58:34Z` | Open Agentic Web MVP Profile 0.3 + MIT NANDA AgentFacts + Mozilla BYOK verification nod... |
 | 7 | [fraymus_ai_physics_engine](https://github.com/eyeoverthink/fraymus_ai_physics_engine) | Java | 0 | — | `2026-12-15T06:47:18Z` | An Object Oriented Approach To Agency |
 | 8 | [emoji-wasm-coder](https://github.com/eyeoverthink/emoji-wasm-coder) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/emoji-wasm-coder/) | `2026-12-15T06:36:11Z` | — |
 | 9 | [eyeoverRPG](https://github.com/eyeoverthink/eyeoverRPG) | - | 0 | — | `2026-12-15T05:48:56Z` | my test with windows |

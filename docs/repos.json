@@ -3,6 +3,28 @@
   "totalPublicRepos": 179,
   "repos": [
     {
+      "name": "BUSY_BEAVER_STANDALONE",
+      "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
+      "description": "Stand-alone application of busy beaver.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T10:05:58Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "a0-native",
+      "htmlUrl": "https://github.com/eyeoverthink/a0-native",
+      "description": "Zero-container native agent daemon — single background service, operator-owned irreversibility, no Docker. The greater system standing on the agentic-os kernel layer.",
+      "language": "TypeScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T09:53:59Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
       "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
@@ -10,7 +32,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T08:13:22Z",
+      "pushedAt": "2026-12-16T09:09:26Z",
       "defaultBranch": "main"
     },
     {
@@ -22,17 +44,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-16T07:44:23Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "BUSY_BEAVER_STANDALONE",
-      "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
-      "description": "Stand-alone application of busy beaver.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-16T05:08:17Z",
       "defaultBranch": "main"
     },
     {
@@ -55,17 +66,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-agentic-web/",
       "pushedAt": "2026-12-15T20:58:34Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "a0-native",
-      "htmlUrl": "https://github.com/eyeoverthink/a0-native",
-      "description": "Zero-container native agent daemon — single background service, operator-owned irreversibility, no Docker. The greater system standing on the agentic-os kernel layer.",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T14:01:18Z",
       "defaultBranch": "main"
     },
     {
