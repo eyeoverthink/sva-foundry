@@ -3,6 +3,17 @@
   "totalPublicRepos": 179,
   "repos": [
     {
+      "name": "BUSY_BEAVER_STANDALONE",
+      "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
+      "description": "Stand-alone application of busy beaver.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T01:38:56Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
       "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T00:23:10Z",
+      "pushedAt": "2026-12-16T01:08:25Z",
       "defaultBranch": "main"
     },
     {
@@ -1507,17 +1518,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2025-05-20T01:13:29Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "BUSY_BEAVER_STANDALONE",
-      "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
-      "description": "Stand-alone application of busy beaver.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2025-05-08T01:38:06Z",
       "defaultBranch": "main"
     },
     {
