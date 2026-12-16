@@ -3,6 +3,28 @@
   "totalPublicRepos": 179,
   "repos": [
     {
+      "name": "omni-fraymus-os",
+      "htmlUrl": "https://github.com/eyeoverthink/omni-fraymus-os",
+      "description": "Fraymus systems evolving to full agency. v1",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T05:27:57Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-16T05:08:33Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "BUSY_BEAVER_STANDALONE",
       "htmlUrl": "https://github.com/eyeoverthink/BUSY_BEAVER_STANDALONE",
       "description": "Stand-alone application of busy beaver.",
@@ -14,17 +36,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T04:09:25Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "boardroom",
       "htmlUrl": "https://github.com/eyeoverthink/boardroom",
       "description": "Plug-and-play executive team interface: six seated AI officers, dual-pane operations room, physical autonomy over any web surface, every session recorded as footage.",
@@ -33,17 +44,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-16T00:05:28Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "omni-fraymus-os",
-      "htmlUrl": "https://github.com/eyeoverthink/omni-fraymus-os",
-      "description": "Fraymus systems evolving to full agency. v1",
-      "language": "-",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T23:20:27Z",
       "defaultBranch": "main"
     },
     {
