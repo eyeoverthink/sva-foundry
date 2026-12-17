@@ -1,7 +1,51 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 183,
+  "totalPublicRepos": 184,
   "repos": [
+    {
+      "name": "unceeded",
+      "htmlUrl": "https://github.com/eyeoverthink/unceeded",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T20:52:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T20:34:43Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-de-fraymed",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-de-fraymed",
+      "description": "A push of projects, I was working on and haven't been updated.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T20:30:15Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-17T20:07:58Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "a0-native",
       "htmlUrl": "https://github.com/eyeoverthink/a0-native",
@@ -25,17 +69,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-17T19:34:04Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "fraymus-100-components",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-100-components",
       "description": "FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator Engine",
@@ -44,17 +77,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-17T19:32:49Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-17T19:07:12Z",
       "defaultBranch": "main"
     },
     {
@@ -429,17 +451,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-12T19:07:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "unceeded",
-      "htmlUrl": "https://github.com/eyeoverthink/unceeded",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-12T07:15:52Z",
       "defaultBranch": "main"
     },
     {
