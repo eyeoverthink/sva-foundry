@@ -10,7 +10,40 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-17T19:03:21Z",
+      "pushedAt": "2026-12-17T19:51:03Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-gate",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-gate",
+      "description": "Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle receipts, PII sealing, and fail-closed gates) for Node & Python.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T19:38:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-logic-agent",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
+      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T19:34:04Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-100-components",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-100-components",
+      "description": "FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator Engine",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T19:32:49Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +54,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-17T18:08:13Z",
+      "pushedAt": "2026-12-17T19:07:12Z",
       "defaultBranch": "main"
     },
     {
@@ -311,17 +344,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "fraymus-logic-agent",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
-      "description": "Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV consensus, provider-agnostic AI, and @eyeoverthink/sva-gate verification.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-15T05:30:05Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "sva-forge-guard",
       "htmlUrl": "https://github.com/eyeoverthink/sva-forge-guard",
       "description": "Fail-closed Atlassian Forge, Rovo Agent, and MCP DevSecOps guard: split-token PII sealing, Unicode stego defense, SVA-ER/1 receipts, and SVA-JEV/1 RFC audits.",
@@ -440,28 +462,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-11T06:31:42Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-100-components",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-100-components",
-      "description": "FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator Engine",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-11T02:56:23Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-gate",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-gate",
-      "description": "Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle receipts, PII sealing, and fail-closed gates) for Node & Python.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-11T02:24:39Z",
       "defaultBranch": "main"
     },
     {
