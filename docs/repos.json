@@ -1,6 +1,6 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 182,
+  "totalPublicRepos": 183,
   "repos": [
     {
       "name": "a0-native",
@@ -10,7 +10,18 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-16T22:41:42Z",
+      "pushedAt": "2026-12-17T00:18:26Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate-next",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate-next",
+      "description": "fraymus-ultimate-next level 2",
+      "language": "TypeScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-16T23:16:15Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +32,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-16T22:07:44Z",
+      "pushedAt": "2026-12-16T23:07:03Z",
       "defaultBranch": "main"
     },
     {
