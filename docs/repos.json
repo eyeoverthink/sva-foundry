@@ -10,7 +10,29 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-17T04:07:05Z",
+      "pushedAt": "2026-12-17T04:57:32Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-nodular-system",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-nodular-system",
+      "description": "Nodular Agent and Application generation.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-17T04:54:56Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-17T04:09:45Z",
       "defaultBranch": "main"
     },
     {
@@ -33,17 +55,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-17T03:40:16Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-17T03:09:31Z",
       "defaultBranch": "main"
     },
     {
@@ -902,17 +913,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-10-29T00:22:06Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-nodular-system",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-nodular-system",
-      "description": "Nodular Agent and Application generation.",
-      "language": "-",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-10-28T20:16:13Z",
       "defaultBranch": "main"
     },
     {
