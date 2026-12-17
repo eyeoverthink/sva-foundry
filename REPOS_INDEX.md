@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-17T08:00:45Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-17T07:09:04Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-17T08:58:17Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-17T08:11:22Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 3 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-12-17T05:38:52Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
 | 4 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | JavaScript | 0 | — | `2026-12-17T04:54:56Z` | Nodular Agent and Application generation. |
 | 5 | [fraymus-master-system](https://github.com/eyeoverthink/fraymus-master-system) | JavaScript | 1 | — | `2026-12-17T03:40:47Z` | Sovereign cryptographic identity, multi-format encoding, signed mesh protocol, and auto... |
