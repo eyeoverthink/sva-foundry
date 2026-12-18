@@ -4,7 +4,7 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-18T03:09:53Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-18T04:09:28Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 2 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-17T22:25:27Z` | Base44 App: Creator Nexus |
 | 3 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-17T20:52:32Z` | — |
 | 4 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-17T20:34:43Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
@@ -13,7 +13,7 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 | 7 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-17T19:38:32Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
 | 8 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-17T19:32:49Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
 | 9 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-12-17T05:38:52Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
-| 10 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | JavaScript | 0 | — | `2026-12-17T04:54:56Z` | Nodular Agent and Application generation. |
+| 10 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | JavaScript | 1 | — | `2026-12-17T04:54:56Z` | Nodular Agent and Application generation. |
 | 11 | [fraymus-master-system](https://github.com/eyeoverthink/fraymus-master-system) | JavaScript | 1 | — | `2026-12-17T03:40:47Z` | Sovereign cryptographic identity, multi-format encoding, signed mesh protocol, and auto... |
 | 12 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-17T03:40:16Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
 | 13 | [fraymus-ultimate-next](https://github.com/eyeoverthink/fraymus-ultimate-next) | TypeScript | 1 | — | `2026-12-16T23:16:15Z` | fraymus-ultimate-next level 2 |
