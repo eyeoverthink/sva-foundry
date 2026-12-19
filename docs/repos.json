@@ -1,16 +1,16 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 185,
+  "totalPublicRepos": 186,
   "repos": [
     {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
-      "stars": 1,
+      "name": "fraymus-realistic-agent-studio",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-realistic-agent-studio",
+      "description": "Another build of my agentic studio system.",
+      "language": "JavaScript",
+      "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-19T08:02:33Z",
+      "pushedAt": "2026-12-19T08:48:34Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +21,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-19T07:08:11Z",
+      "pushedAt": "2026-12-19T08:09:23Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-19T08:02:33Z",
       "defaultBranch": "main"
     },
     {
