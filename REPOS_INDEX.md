@@ -4,9 +4,9 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [fraymus-realistic-agent-studio](https://github.com/eyeoverthink/fraymus-realistic-agent-studio) | HTML | 0 | — | `2026-12-19T10:03:53Z` | Another build of my agentic studio system. |
-| 2 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-19T09:34:11Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
-| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-19T09:07:41Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [fraymus-realistic-agent-studio](https://github.com/eyeoverthink/fraymus-realistic-agent-studio) | HTML | 0 | — | `2026-12-19T10:55:59Z` | Another build of my agentic studio system. |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-19T10:06:59Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 3 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-19T09:34:11Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
 | 4 | [mcp-university](https://github.com/eyeoverthink/mcp-university) | JavaScript | 0 | — | `2026-12-19T01:32:30Z` | A college for AI agents over MCP |
 | 5 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-19T01:19:24Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
 | 6 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-18T12:25:09Z` | — |
