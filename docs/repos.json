@@ -3,6 +3,17 @@
   "totalPublicRepos": 186,
   "repos": [
     {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-19T17:06:13Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "circuit-club-rehearsal",
       "htmlUrl": "https://github.com/eyeoverthink/circuit-club-rehearsal",
       "description": "EyeOverThink • Circuit Club — Try a silent stream alert and rehearse your tournament broadcast.",
@@ -11,17 +22,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/circuit-club-rehearsal/",
       "pushedAt": "2026-12-19T16:45:31Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-19T16:08:11Z",
       "defaultBranch": "main"
     },
     {
