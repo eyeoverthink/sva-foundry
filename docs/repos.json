@@ -1,18 +1,7 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 186,
+  "totalPublicRepos": 185,
   "repos": [
-    {
-      "name": "fraymus-realistic-agent-studio",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-realistic-agent-studio",
-      "description": "Another build of my agentic studio system.",
-      "language": "HTML",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-19T10:55:59Z",
-      "defaultBranch": "main"
-    },
     {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
@@ -21,7 +10,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-19T10:06:59Z",
+      "pushedAt": "2026-12-19T11:06:30Z",
       "defaultBranch": "main"
     },
     {
