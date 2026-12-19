@@ -1,7 +1,18 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 185,
+  "totalPublicRepos": 186,
   "repos": [
+    {
+      "name": "circuit-club-rehearsal",
+      "htmlUrl": "https://github.com/eyeoverthink/circuit-club-rehearsal",
+      "description": "EyeOverThink • Circuit Club — Try a silent stream alert and rehearse your tournament broadcast.",
+      "language": "HTML",
+      "stars": 0,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/circuit-club-rehearsal/",
+      "pushedAt": "2026-12-19T16:45:31Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-19T15:07:03Z",
+      "pushedAt": "2026-12-19T16:08:11Z",
       "defaultBranch": "main"
     },
     {
