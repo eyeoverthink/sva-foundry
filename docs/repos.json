@@ -1,7 +1,29 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 184,
+  "totalPublicRepos": 185,
   "repos": [
+    {
+      "name": "fraymus-ultimate",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
+      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-19T02:00:17Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "mcp-university",
+      "htmlUrl": "https://github.com/eyeoverthink/mcp-university",
+      "description": "A college for AI agents over MCP",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-19T01:32:30Z",
+      "defaultBranch": "master"
+    },
     {
       "name": "fraymus-logic-agent",
       "htmlUrl": "https://github.com/eyeoverthink/fraymus-logic-agent",
@@ -10,7 +32,7 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-19T00:23:38Z",
+      "pushedAt": "2026-12-19T01:19:24Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +43,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-19T00:19:11Z",
+      "pushedAt": "2026-12-19T01:07:44Z",
       "defaultBranch": "main"
     },
     {
@@ -176,17 +198,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-16T20:38:41Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-ultimate",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-ultimate",
-      "description": "Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD (Apache-2.0)",
-      "language": "TypeScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-16T20:30:28Z",
       "defaultBranch": "main"
     },
     {
