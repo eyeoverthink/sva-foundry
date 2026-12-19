@@ -4,7 +4,7 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-18T22:07:10Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-18T23:06:53Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
 | 2 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-18T12:50:13Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
 | 3 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-18T12:25:09Z` | — |
 | 4 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-17T22:25:27Z` | Base44 App: Creator Nexus |
