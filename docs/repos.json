@@ -3,17 +3,6 @@
   "totalPublicRepos": 190,
   "repos": [
     {
-      "name": "unified-agentic-system",
-      "htmlUrl": "https://github.com/eyeoverthink/unified-agentic-system",
-      "description": "Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Devin, OpenBot, Kwant, EyeOverThink Agency, MCP Apps, Ed25519 receipts, and Scott OS PWA.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-21T19:00:37Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "kwant-workspace-backup",
       "htmlUrl": "https://github.com/eyeoverthink/kwant-workspace-backup",
       "description": "My kwant system repo link",
@@ -21,7 +10,18 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-21T18:56:16Z",
+      "pushedAt": "2026-12-21T20:06:14Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "OpenCinema",
+      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
+      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T19:42:59Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +32,18 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-21T18:10:09Z",
+      "pushedAt": "2026-12-21T19:06:49Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "unified-agentic-system",
+      "htmlUrl": "https://github.com/eyeoverthink/unified-agentic-system",
+      "description": "Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Devin, OpenBot, Kwant, EyeOverThink Agency, MCP Apps, Ed25519 receipts, and Scott OS PWA.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T19:00:37Z",
       "defaultBranch": "main"
     },
     {
@@ -55,17 +66,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-21T16:56:19Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "OpenCinema",
-      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
-      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-21T16:52:46Z",
       "defaultBranch": "main"
     },
     {
