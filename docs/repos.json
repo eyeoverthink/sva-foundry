@@ -1,7 +1,18 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 189,
+  "totalPublicRepos": 190,
   "repos": [
+    {
+      "name": "unified-agentic-system",
+      "htmlUrl": "https://github.com/eyeoverthink/unified-agentic-system",
+      "description": "Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Devin, OpenBot, Kwant, EyeOverThink Agency, MCP Apps, Ed25519 receipts, and Scott OS PWA.",
+      "language": "JavaScript",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T19:00:37Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "kwant-workspace-backup",
       "htmlUrl": "https://github.com/eyeoverthink/kwant-workspace-backup",
@@ -10,7 +21,7 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-21T18:08:47Z",
+      "pushedAt": "2026-12-21T18:56:16Z",
       "defaultBranch": "main"
     },
     {
@@ -21,7 +32,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-21T17:07:42Z",
+      "pushedAt": "2026-12-21T18:10:09Z",
       "defaultBranch": "main"
     },
     {
