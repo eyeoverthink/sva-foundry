@@ -4,9 +4,9 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-21T20:48:43Z` | My kwant system repo link |
-| 2 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-21T20:23:00Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
-| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-21T20:08:08Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-21T22:02:25Z` | My kwant system repo link |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-21T21:07:53Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 3 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-21T20:23:00Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
 | 4 | [unified-agentic-system](https://github.com/eyeoverthink/unified-agentic-system) | JavaScript | 0 | — | `2026-12-21T19:00:37Z` | Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Dev... |
 | 5 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-12-21T17:03:10Z` | Shaped video images |
 | 6 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-21T16:56:19Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
