@@ -1,7 +1,18 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 186,
+  "totalPublicRepos": 187,
   "repos": [
+    {
+      "name": "OpenCinema",
+      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
+      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T14:08:45Z",
+      "defaultBranch": "main"
+    },
     {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-21T12:11:37Z",
+      "pushedAt": "2026-12-21T13:09:06Z",
       "defaultBranch": "main"
     },
     {
