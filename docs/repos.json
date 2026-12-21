@@ -1,38 +1,16 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 188,
+  "totalPublicRepos": 189,
   "repos": [
     {
-      "name": "fraymus-avatar-face-studio",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-avatar-face-studio",
-      "description": "",
+      "name": "Shaped-player",
+      "htmlUrl": "https://github.com/eyeoverthink/Shaped-player",
+      "description": "Shaped video images",
       "language": "HTML",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-21T15:46:57Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "OpenCinema",
-      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
-      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
-      "language": "Python",
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-21T15:38:03Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-21T15:08:02Z",
+      "pushedAt": "2026-12-21T17:03:10Z",
       "defaultBranch": "main"
     },
     {
@@ -43,7 +21,51 @@
       "stars": 1,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-20T16:32:54Z",
+      "pushedAt": "2026-12-21T16:56:19Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "OpenCinema",
+      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
+      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T16:52:46Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "kwant-workspace-backup",
+      "htmlUrl": "https://github.com/eyeoverthink/kwant-workspace-backup",
+      "description": "My kwant system repo link",
+      "language": "HTML",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T16:29:37Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-21T16:08:48Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "fraymus-avatar-face-studio",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-avatar-face-studio",
+      "description": "",
+      "language": "HTML",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T15:46:57Z",
       "defaultBranch": "main"
     },
     {
@@ -869,17 +891,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-11-26T07:11:51Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Shaped-player",
-      "htmlUrl": "https://github.com/eyeoverthink/Shaped-player",
-      "description": "Shaped video images",
-      "language": "HTML",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-11-18T18:04:04Z",
       "defaultBranch": "main"
     },
     {
