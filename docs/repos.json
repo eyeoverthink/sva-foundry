@@ -3,6 +3,17 @@
   "totalPublicRepos": 188,
   "repos": [
     {
+      "name": "fraymus-avatar-face-studio",
+      "htmlUrl": "https://github.com/eyeoverthink/fraymus-avatar-face-studio",
+      "description": "",
+      "language": "HTML",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T15:46:57Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "OpenCinema",
       "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
       "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
@@ -10,18 +21,7 @@
       "stars": 0,
       "hasPages": false,
       "pagesUrl": "",
-      "pushedAt": "2026-12-21T14:34:14Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "fraymus-avatar-face-studio",
-      "htmlUrl": "https://github.com/eyeoverthink/fraymus-avatar-face-studio",
-      "description": "",
-      "language": "HTML",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-21T14:29:38Z",
+      "pushedAt": "2026-12-21T15:38:03Z",
       "defaultBranch": "main"
     },
     {
@@ -32,7 +32,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-21T14:08:59Z",
+      "pushedAt": "2026-12-21T15:08:02Z",
       "defaultBranch": "main"
     },
     {
