@@ -3,6 +3,28 @@
   "totalPublicRepos": 189,
   "repos": [
     {
+      "name": "kwant-workspace-backup",
+      "htmlUrl": "https://github.com/eyeoverthink/kwant-workspace-backup",
+      "description": "My kwant system repo link",
+      "language": "HTML",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-21T18:08:47Z",
+      "defaultBranch": "main"
+    },
+    {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-21T17:07:42Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "Shaped-player",
       "htmlUrl": "https://github.com/eyeoverthink/Shaped-player",
       "description": "Shaped video images",
@@ -33,28 +55,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-21T16:52:46Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "kwant-workspace-backup",
-      "htmlUrl": "https://github.com/eyeoverthink/kwant-workspace-backup",
-      "description": "My kwant system repo link",
-      "language": "HTML",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-21T16:29:37Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-21T16:08:48Z",
       "defaultBranch": "main"
     },
     {
