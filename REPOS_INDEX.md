@@ -4,8 +4,8 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-22T21:46:28Z` | Base44 App: Creator Nexus |
-| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-22T21:07:04Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-22T22:07:46Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 2 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-22T21:46:28Z` | Base44 App: Creator Nexus |
 | 3 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-22T16:51:32Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
 | 4 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-22T16:51:18Z` | Fly io Github repository |
 | 5 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-22T03:10:02Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
