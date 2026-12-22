@@ -4,13 +4,13 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-22T15:08:22Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 2 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-22T03:10:02Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
-| 3 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-22T02:14:43Z` | My kwant system repo link |
-| 4 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-21T23:52:51Z` | Fly io Github repository |
-| 5 | [unified-agentic-system](https://github.com/eyeoverthink/unified-agentic-system) | JavaScript | 0 | — | `2026-12-21T19:00:37Z` | Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Dev... |
-| 6 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-12-21T17:03:10Z` | Shaped video images |
-| 7 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-21T16:56:19Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 1 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-22T16:51:32Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 2 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-22T16:51:18Z` | Fly io Github repository |
+| 3 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-22T16:09:03Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 4 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-22T03:10:02Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
+| 5 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-22T02:14:43Z` | My kwant system repo link |
+| 6 | [unified-agentic-system](https://github.com/eyeoverthink/unified-agentic-system) | JavaScript | 0 | — | `2026-12-21T19:00:37Z` | Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Dev... |
+| 7 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-12-21T17:03:10Z` | Shaped video images |
 | 8 | [fraymus-avatar-face-studio](https://github.com/eyeoverthink/fraymus-avatar-face-studio) | HTML | 1 | — | `2026-12-21T15:46:57Z` | — |
 | 9 | [circuit-club-rehearsal](https://github.com/eyeoverthink/circuit-club-rehearsal) | HTML | 0 | [Live](https://eyeoverthink.github.io/circuit-club-rehearsal/) | `2026-12-19T16:45:31Z` | EyeOverThink • Circuit Club — Try a silent stream alert and rehearse your tournament br... |
 | 10 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-19T09:34:11Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
