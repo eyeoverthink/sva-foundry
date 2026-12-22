@@ -3,6 +3,17 @@
   "totalPublicRepos": 190,
   "repos": [
     {
+      "name": "creator-nexus",
+      "htmlUrl": "https://github.com/eyeoverthink/creator-nexus",
+      "description": "Base44 App: Creator Nexus",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-22T21:46:28Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
       "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-22T20:08:16Z",
+      "pushedAt": "2026-12-22T21:07:04Z",
       "defaultBranch": "main"
     },
     {
@@ -132,17 +143,6 @@
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/ecs-app/",
       "pushedAt": "2026-12-18T12:25:09Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "creator-nexus",
-      "htmlUrl": "https://github.com/eyeoverthink/creator-nexus",
-      "description": "Base44 App: Creator Nexus",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-17T22:25:27Z",
       "defaultBranch": "main"
     },
     {
