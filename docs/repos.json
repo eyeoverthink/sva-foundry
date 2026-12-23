@@ -3,6 +3,17 @@
   "totalPublicRepos": 168,
   "repos": [
     {
+      "name": "OpenCinema",
+      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
+      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
+      "language": "Python",
+      "stars": 0,
+      "hasPages": false,
+      "pagesUrl": "",
+      "pushedAt": "2026-12-23T03:04:34Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "sva-foundry",
       "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
       "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
@@ -10,7 +21,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-23T01:09:01Z",
+      "pushedAt": "2026-12-23T02:11:19Z",
       "defaultBranch": "main"
     },
     {
@@ -55,17 +66,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-22T16:51:18Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "OpenCinema",
-      "htmlUrl": "https://github.com/eyeoverthink/OpenCinema",
-      "description": "Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQLite, Ollama, 46-move camera vault, 3D physics, MCP server, Blender 8K & ComfyUI adapters, and FFmpeg MP4 compositor.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-12-22T03:10:02Z",
       "defaultBranch": "main"
     },
     {
