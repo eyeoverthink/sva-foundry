@@ -1,6 +1,6 @@
 {
   "owner": "eyeoverthink",
-  "totalPublicRepos": 190,
+  "totalPublicRepos": 168,
   "repos": [
     {
       "name": "sva-foundry",
@@ -10,7 +10,7 @@
       "stars": 1,
       "hasPages": true,
       "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-22T22:07:46Z",
+      "pushedAt": "2026-12-22T23:07:31Z",
       "defaultBranch": "main"
     },
     {
@@ -927,17 +927,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "fraynix",
-      "htmlUrl": "https://github.com/eyeoverthink/fraynix",
-      "description": "Local Java organism: Fraynix boot shell and browser operator surface.",
-      "language": "Java",
-      "stars": 1,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-11-06T03:37:08Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "QuantumAIBackup",
       "htmlUrl": "https://github.com/eyeoverthink/QuantumAIBackup",
       "description": "I need to get every file out of my Quantum AI System..",
@@ -979,17 +968,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-10-30T06:55:12Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "NoMo-Algo",
-      "htmlUrl": "https://github.com/eyeoverthink/NoMo-Algo",
-      "description": "Search YouTube by what you want to learn, save a watch order, and keep an outlier board.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-10-29T00:22:06Z",
       "defaultBranch": "main"
     },
     {
@@ -1378,94 +1356,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "Fraymus_Living_Systems",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus_Living_Systems",
-      "description": "Fraymus Living Systems",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:41Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus_Genesis_AGI",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus_Genesis_AGI",
-      "description": "Fraymus Genesis & AGI",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:41Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus_Benchmarks_Applications",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus_Benchmarks_Applications",
-      "description": "Fraymus Benchmarks & Applications",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:41Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Physics_Demos",
-      "htmlUrl": "https://github.com/eyeoverthink/Physics_Demos",
-      "description": "Fraymus Physics & Demos",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:40Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus-Core-System",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus-Core-System",
-      "description": "Fraymus  Core System",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:39Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus_Neural_AI",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus_Neural_AI",
-      "description": "Fraymus Neural & AI",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:31Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus_Knowledge_Memory",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus_Knowledge_Memory",
-      "description": "Fraymus Knowledge & Memory",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:31Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Fraymus_Security",
-      "htmlUrl": "https://github.com/eyeoverthink/Fraymus_Security",
-      "description": "Fraymus Security",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T11:33:31Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "Fraymus-HTML",
       "htmlUrl": "https://github.com/eyeoverthink/Fraymus-HTML",
       "description": "Separate HTML files for Fraymus",
@@ -1488,28 +1378,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "Pre-Fraymus",
-      "htmlUrl": "https://github.com/eyeoverthink/Pre-Fraymus",
-      "description": "My second version to push my system. .",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T07:23:17Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "FraymusFamous",
-      "htmlUrl": "https://github.com/eyeoverthink/FraymusFamous",
-      "description": "My push to share my app with the world.",
-      "language": "Java",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-05-22T07:08:16Z",
-      "defaultBranch": "clean-main"
-    },
-    {
       "name": "Fraymus-Webpage",
       "htmlUrl": "https://github.com/eyeoverthink/Fraymus-Webpage",
       "description": "A single file HTML and JS application to represent all my my apps in one.",
@@ -1529,17 +1397,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-03-05T06:18:24Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "Lazarus",
-      "htmlUrl": "https://github.com/eyeoverthink/Lazarus",
-      "description": "The project for to live forever.",
-      "language": "Java",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2026-02-17T07:00:48Z",
       "defaultBranch": "main"
     },
     {
@@ -1752,39 +1609,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "podcastify",
-      "htmlUrl": "https://github.com/eyeoverthink/podcastify",
-      "description": "cast remix..",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-12-07T04:30:58Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "auth-start",
-      "htmlUrl": "https://github.com/eyeoverthink/auth-start",
-      "description": "starting from auth instead of pages",
-      "language": "-",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-12-06T18:02:50Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "scotty-fy-new",
-      "htmlUrl": "https://github.com/eyeoverthink/scotty-fy-new",
-      "description": "our spotify ai mix. step one",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-12-05T23:58:52Z",
-      "defaultBranch": "main"
-    },
-    {
       "name": "ai-studio-three",
       "htmlUrl": "https://github.com/eyeoverthink/ai-studio-three",
       "description": "my update. ai assistance sucks, so - i do now want to save over my docs.",
@@ -1826,28 +1650,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2024-12-04T13:11:15Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "ai-frame",
-      "htmlUrl": "https://github.com/eyeoverthink/ai-frame",
-      "description": "pushing my ai program again",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-12-04T11:46:26Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "ai-backup-caster",
-      "htmlUrl": "https://github.com/eyeoverthink/ai-backup-caster",
-      "description": "a backup working copy of ai help on my caster project.. it fails, a lot..",
-      "language": "TypeScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-12-04T10:02:23Z",
       "defaultBranch": "main"
     },
     {
@@ -1895,17 +1697,6 @@
       "defaultBranch": "clean-branch"
     },
     {
-      "name": "aye-eye-caster",
-      "htmlUrl": "https://github.com/eyeoverthink/aye-eye-caster",
-      "description": "the is my working copy of my AI image, and podcast creator.",
-      "language": "Python",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-11-27T12:06:57Z",
-      "defaultBranch": "master"
-    },
-    {
       "name": "scotty-spotty",
       "htmlUrl": "https://github.com/eyeoverthink/scotty-spotty",
       "description": "",
@@ -1925,17 +1716,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2024-11-18T11:55:44Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "scottifeye",
-      "htmlUrl": "https://github.com/eyeoverthink/scottifeye",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-11-13T16:28:26Z",
       "defaultBranch": "main"
     },
     {
@@ -1972,17 +1752,6 @@
       "defaultBranch": "master"
     },
     {
-      "name": "websiteFramework5",
-      "htmlUrl": "https://github.com/eyeoverthink/websiteFramework5",
-      "description": "it is working., I just can't get it to go monline to my github. I need git-lessons..",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-10-25T08:34:56Z",
-      "defaultBranch": "master"
-    },
-    {
       "name": "websiteFrameworkFinal",
       "htmlUrl": "https://github.com/eyeoverthink/websiteFrameworkFinal",
       "description": "This is my Mongo Hosted Travel Site, I have to re-import things into my original traveller site or my teacher won't be able to see my hoework.",
@@ -1991,17 +1760,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2024-10-24T03:36:43Z",
-      "defaultBranch": "master"
-    },
-    {
-      "name": "websiteFramework2",
-      "htmlUrl": "https://github.com/eyeoverthink/websiteFramework2",
-      "description": "this is my framework for a dynamic website using express, node.js, npm, react, chakra, css, mongo and javascript.",
-      "language": "JavaScript",
-      "stars": 0,
-      "hasPages": false,
-      "pagesUrl": "",
-      "pushedAt": "2024-10-22T20:15:56Z",
       "defaultBranch": "master"
     },
     {
