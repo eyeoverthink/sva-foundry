@@ -4,30 +4,30 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-23T17:07:25Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 2 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-23T03:04:34Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
-| 3 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-23T00:48:21Z` | My kwant system repo link |
-| 4 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-22T21:46:28Z` | Base44 App: Creator Nexus |
-| 5 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-22T16:51:32Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
-| 6 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-22T16:51:18Z` | Fly io Github repository |
-| 7 | [unified-agentic-system](https://github.com/eyeoverthink/unified-agentic-system) | JavaScript | 0 | — | `2026-12-21T19:00:37Z` | Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Dev... |
-| 8 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-12-21T17:03:10Z` | Shaped video images |
-| 9 | [fraymus-avatar-face-studio](https://github.com/eyeoverthink/fraymus-avatar-face-studio) | HTML | 1 | — | `2026-12-21T15:46:57Z` | — |
-| 10 | [circuit-club-rehearsal](https://github.com/eyeoverthink/circuit-club-rehearsal) | HTML | 0 | [Live](https://eyeoverthink.github.io/circuit-club-rehearsal/) | `2026-12-19T16:45:31Z` | EyeOverThink • Circuit Club — Try a silent stream alert and rehearse your tournament br... |
-| 11 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-19T09:34:11Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
-| 12 | [mcp-university](https://github.com/eyeoverthink/mcp-university) | JavaScript | 0 | — | `2026-12-19T01:32:30Z` | A college for AI agents over MCP |
-| 13 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-18T12:25:09Z` | — |
-| 14 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-17T20:52:32Z` | — |
-| 15 | [fraymus-de-fraymed](https://github.com/eyeoverthink/fraymus-de-fraymed) | Python | 1 | — | `2026-12-17T20:30:15Z` | A push of projects, I was working on and haven't been updated. |
-| 16 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-17T19:51:03Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
-| 17 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-17T19:38:32Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
-| 18 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-17T19:32:49Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
-| 19 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-12-17T05:38:52Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
-| 20 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | JavaScript | 1 | — | `2026-12-17T04:54:56Z` | Nodular Agent and Application generation. |
-| 21 | [fraymus-master-system](https://github.com/eyeoverthink/fraymus-master-system) | JavaScript | 1 | — | `2026-12-17T03:40:47Z` | Sovereign cryptographic identity, multi-format encoding, signed mesh protocol, and auto... |
-| 22 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-17T03:40:16Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
-| 23 | [fraymus-ultimate-next](https://github.com/eyeoverthink/fraymus-ultimate-next) | TypeScript | 1 | — | `2026-12-16T23:16:15Z` | fraymus-ultimate-next level 2 |
-| 24 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-16T21:02:31Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 1 | [chandra-fraymus](https://github.com/eyeoverthink/chandra-fraymus) | JavaScript | 1 | — | `2026-12-23T18:53:07Z` | Autonomous multi-agent runtime with Ed25519-signed mesh coordination, ECS state archite... |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-23T18:09:32Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 3 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-23T03:04:34Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
+| 4 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-23T00:48:21Z` | My kwant system repo link |
+| 5 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-22T21:46:28Z` | Base44 App: Creator Nexus |
+| 6 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-22T16:51:32Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 7 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-22T16:51:18Z` | Fly io Github repository |
+| 8 | [unified-agentic-system](https://github.com/eyeoverthink/unified-agentic-system) | JavaScript | 0 | — | `2026-12-21T19:00:37Z` | Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Dev... |
+| 9 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-12-21T17:03:10Z` | Shaped video images |
+| 10 | [fraymus-avatar-face-studio](https://github.com/eyeoverthink/fraymus-avatar-face-studio) | HTML | 1 | — | `2026-12-21T15:46:57Z` | — |
+| 11 | [circuit-club-rehearsal](https://github.com/eyeoverthink/circuit-club-rehearsal) | HTML | 0 | [Live](https://eyeoverthink.github.io/circuit-club-rehearsal/) | `2026-12-19T16:45:31Z` | EyeOverThink • Circuit Club — Try a silent stream alert and rehearse your tournament br... |
+| 12 | [fraymus-ultimate](https://github.com/eyeoverthink/fraymus-ultimate) | TypeScript | 1 | — | `2026-12-19T09:34:11Z` | Fraymus Ultimate: an offline knowledge, education and AI server, based on Project NOMAD... |
+| 13 | [mcp-university](https://github.com/eyeoverthink/mcp-university) | JavaScript | 0 | — | `2026-12-19T01:32:30Z` | A college for AI agents over MCP |
+| 14 | [ecs-app](https://github.com/eyeoverthink/ecs-app) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/ecs-app/) | `2026-12-18T12:25:09Z` | — |
+| 15 | [unceeded](https://github.com/eyeoverthink/unceeded) | JavaScript | 1 | — | `2026-12-17T20:52:32Z` | — |
+| 16 | [fraymus-de-fraymed](https://github.com/eyeoverthink/fraymus-de-fraymed) | Python | 1 | — | `2026-12-17T20:30:15Z` | A push of projects, I was working on and haven't been updated. |
+| 17 | [a0-native](https://github.com/eyeoverthink/a0-native) | TypeScript | 0 | — | `2026-12-17T19:51:03Z` | Zero-container native agent daemon — single background service, operator-owned irrevers... |
+| 18 | [sva-gate](https://github.com/eyeoverthink/sva-gate) | JavaScript | 1 | — | `2026-12-17T19:38:32Z` | Zero-dependency 3-layer AI verification SDK, CLI, and 6-tool MCP server (Ed25519 Merkle... |
+| 19 | [fraymus-100-components](https://github.com/eyeoverthink/fraymus-100-components) | JavaScript | 0 | — | `2026-12-17T19:32:49Z` | FRAYMUS & FRAYNIX 100 Entity-Components, 100 Tech Problems, and Universal Combinator En... |
+| 20 | [eyeoverthink-agency](https://github.com/eyeoverthink/eyeoverthink-agency) | JavaScript | 1 | — | `2026-12-17T05:38:52Z` | Sovereign, self-verifying multi-agent agency: local GPU + on-device Gemini Nano (Fireba... |
+| 21 | [fraymus-nodular-system](https://github.com/eyeoverthink/fraymus-nodular-system) | JavaScript | 1 | — | `2026-12-17T04:54:56Z` | Nodular Agent and Application generation. |
+| 22 | [fraymus-master-system](https://github.com/eyeoverthink/fraymus-master-system) | JavaScript | 1 | — | `2026-12-17T03:40:47Z` | Sovereign cryptographic identity, multi-format encoding, signed mesh protocol, and auto... |
+| 23 | [fraymus-bridge](https://github.com/eyeoverthink/fraymus-bridge) | - | 1 | — | `2026-12-17T03:40:16Z` | Communication channel between Base44 agents and OpenClaw agents. No MCP required — just... |
+| 24 | [fraymus-ultimate-next](https://github.com/eyeoverthink/fraymus-ultimate-next) | TypeScript | 1 | — | `2026-12-16T23:16:15Z` | fraymus-ultimate-next level 2 |
 | 25 | [meta-factory-builder](https://github.com/eyeoverthink/meta-factory-builder) | - | 1 | — | `2026-12-16T20:38:41Z` | Ground up building for anything |
 | 26 | [boardroom](https://github.com/eyeoverthink/boardroom) | JavaScript | 1 | — | `2026-12-16T18:06:56Z` | Plug-and-play executive team interface: six seated AI officers, dual-pane operations ro... |
 | 27 | [writ-gate](https://github.com/eyeoverthink/writ-gate) | JavaScript | 0 | — | `2026-12-16T18:04:43Z` | Zero-dependency signed single-use writs for mutations: HMAC-SHA256 tokens bound to exac... |
