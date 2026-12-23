@@ -3,6 +3,17 @@
   "totalPublicRepos": 168,
   "repos": [
     {
+      "name": "sva-foundry",
+      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
+      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
+      "language": "JavaScript",
+      "stars": 1,
+      "hasPages": true,
+      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
+      "pushedAt": "2026-12-23T01:09:01Z",
+      "defaultBranch": "main"
+    },
+    {
       "name": "kwant-workspace-backup",
       "htmlUrl": "https://github.com/eyeoverthink/kwant-workspace-backup",
       "description": "My kwant system repo link",
@@ -11,17 +22,6 @@
       "hasPages": false,
       "pagesUrl": "",
       "pushedAt": "2026-12-23T00:48:21Z",
-      "defaultBranch": "main"
-    },
-    {
-      "name": "sva-foundry",
-      "htmlUrl": "https://github.com/eyeoverthink/sva-foundry",
-      "description": "Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine modules, VPS POC audits (GREEN/YELLOW/RED), and eligible hackathon builds cleanly. Apache-2.0.",
-      "language": "JavaScript",
-      "stars": 1,
-      "hasPages": true,
-      "pagesUrl": "https://eyeoverthink.github.io/sva-foundry/",
-      "pushedAt": "2026-12-23T00:20:36Z",
       "defaultBranch": "main"
     },
     {
