@@ -4,12 +4,12 @@ Auto-synced hourly from the public GitHub API by `.github/workflows/sync-repos.y
 
 | # | Repository | Language | Stars | Live Pages | Last Pushed (UTC) | Description |
 | :---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-22T23:07:31Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
-| 2 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-22T21:46:28Z` | Base44 App: Creator Nexus |
-| 3 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-22T16:51:32Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
-| 4 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-22T16:51:18Z` | Fly io Github repository |
-| 5 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-22T03:10:02Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
-| 6 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-22T02:14:43Z` | My kwant system repo link |
+| 1 | [kwant-workspace-backup](https://github.com/eyeoverthink/kwant-workspace-backup) | HTML | 0 | — | `2026-12-23T00:48:21Z` | My kwant system repo link |
+| 2 | [sva-foundry](https://github.com/eyeoverthink/sva-foundry) | JavaScript | 1 | [Live](https://eyeoverthink.github.io/sva-foundry/) | `2026-12-23T00:20:36Z` | Data-Driven Entity-Component System (ECS) Mission Hub: coordinates verified SVA engine ... |
+| 3 | [creator-nexus](https://github.com/eyeoverthink/creator-nexus) | JavaScript | 1 | — | `2026-12-22T21:46:28Z` | Base44 App: Creator Nexus |
+| 4 | [fraymus-logic-agent](https://github.com/eyeoverthink/fraymus-logic-agent) | JavaScript | 1 | — | `2026-12-22T16:51:32Z` | Standalone FRAYMUS / Chandra Logic Chain agentic engine with local SQLite, weighted JEV... |
+| 5 | [fraymus-fly-io](https://github.com/eyeoverthink/fraymus-fly-io) | TypeScript | 1 | — | `2026-12-22T16:51:18Z` | Fly io Github repository |
+| 6 | [OpenCinema](https://github.com/eyeoverthink/OpenCinema) | Python | 0 | — | `2026-12-22T03:10:02Z` | Fully local, open-source hybrid AI movie production studio — React/Three.js, FastAPI/SQ... |
 | 7 | [unified-agentic-system](https://github.com/eyeoverthink/unified-agentic-system) | JavaScript | 0 | — | `2026-12-21T19:00:37Z` | Sovereign, zero-dependency local-first multi-agent OS with clean-room parity across Dev... |
 | 8 | [Shaped-player](https://github.com/eyeoverthink/Shaped-player) | HTML | 0 | — | `2026-12-21T17:03:10Z` | Shaped video images |
 | 9 | [fraymus-avatar-face-studio](https://github.com/eyeoverthink/fraymus-avatar-face-studio) | HTML | 1 | — | `2026-12-21T15:46:57Z` | — |
